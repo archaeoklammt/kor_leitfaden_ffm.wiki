@@ -1,8 +1,16 @@
-# **Leitfaden ConedaKOR**
+# **Tutorial: ConedaKOR für Anwender_innen**
 
-# Grundlagen
+Dieses Tutorial richtet sich an Nutzer_innen, die ihre Daten mit der Software ConedaKOR erfassen, verwalten und speichern möchten. Eine erste Übersicht zu Struktur und Funktionen von ConedaKOR bieten außerdem diese Videos:
 
-ConedaKOR wurde für die Archivierung, Verwaltung und Recherche von Bild- und Metadaten auf einer gemeinsamen webbasierten Oberfläche entwickelt und ist konzeptuell als Graphdatenbanksystem realisiert worden. Der Datengraph stellt sich dabei als ein Netzwerk aus virtuellen Entitäten und deren Verknüpfungen zueinander dar und ein Graph besteht somit im Wesentlichen aus Knoten und Beziehungen (Kanten), die jeweils zwei der Knoten miteinander verbinden. Im von ConedaKOR realisierten Graphenmodell sind diese Knoten und Kanten typisiert, d.h. übergeordneten Typen zugeordnet, über welche die möglichen Verknüpfungen im Graphen eingeschränkt werden können. Durch weitere freie Attribute können die Knoten zusätzlich näher bestimmt werden.
+* [Link]() A
+* [LINK]() B
+* [LINK]() C
+
+Um ConedaKOR einmal auszuprobieren bietet sich ein Betrieb in einem Dockercontainer an. Dies wird im Video A erläutert. Für den regulären Betrieb mit mehreren Nutzer-Accounts ist die Installation notwendig. Diese wird in der [Dokumentation für Admins]() erläutert.
+
+## Was ist die Grundidee von ConedaKOR? Eine kurze Übersicht
+
+ConedaKOR ist eine Software für die Archivierung, Verwaltung und Recherche von Bild- und Metadaten auf einer gemeinsamen webbasierten Oberfläche. Konzeptuell ist ConedaKOR als Graphdatenbanksystem realisiert. Das bedeutet in der Datenbank werden die eingegebenen Informationen als Entitäten und Beziehungen der Entitäten zueinander verwaltet. Dabei sind die Entitäten Knoten und die Bezihungen Kanten in einem gemeinsamen Graph. Der Vorteil dieser Struktur liegt in einer größeren Flexibilität, die auch nach Beginn der Eingabe der Daten Veränderungen am Datenmodell ermöglicht. Im Graphmodell von ConedaKOR sind diese Knoten und Kanten typisiert, d.h. übergeordneten Typen zugeordnet. Dadurch können die möglichen Verknüpfungen im Graphen so gesteuert werden, dass keine unlogischen, fehlerhaften Angaben die spätere Nutzung erschweren. Dank weiterer freie Attribute können die Knoten , also die Entitäten, mit weiteren Informationen angereichert werden. Auch die Referenzierung auf kontrollierte Vokabulare, Normdaten oder Wikidata ist möglich.
 
 ## **System** 
 
