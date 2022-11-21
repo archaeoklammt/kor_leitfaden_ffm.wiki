@@ -20,6 +20,10 @@ Dank dieser Struktur kann sehr einfach z.B. zwischen einem Objekt als eine Entit
 
 Im Graphmodell von ConedaKOR sind diese Entitäten und Relationen typisiert, d. h. übergeordneten Typen zugeordnet. Dadurch können die möglichen Verknüpfungen im Graphen so gesteuert werden, dass keine unlogischen, fehlerhaften Angaben die spätere Nutzung erschweren. Dank weiterer freier Attribute können die Entitäten, mit zusätzlichen Informationen angereichert werden. Auch die Referenzierung auf kontrollierte Vokabulare, Normdaten oder Wikidata ist möglich (Video $C).
 
+## Erste Orientierung GUI
+
+
+
 ## Die Struktur der Datenbank anlegen
 
 ### Strukturelemente
@@ -27,6 +31,8 @@ Im Graphmodell von ConedaKOR sind diese Entitäten und Relationen typisiert, d. 
 Als Graphdatenbank verwaltet ConedaKOR die Informationen als Knoten (Entitäten) und Kanten (Beziehungen). Die Entitäten können verschiedenen Entitätstypen zugeordnet werden, für die jeweils ein spezifisches Set von Eigenschaften festgelegt wird. Die Verwendung der einzelnen Beziehungen kann ebenfalls auf bestimmte Entitätstypen eingeschränkt werden. Auf diese Weise wird die Eingabe der Daten mit Regeln versehen und entsprechend ihre spätere Abfrage erleichtert.
 
 ### Entität und Entitätstyp
+
+#### Definition und Erklärung
 
 In ConedaKOR entsprechen die Entitäten den virtuellen Erscheinungsformen der auch real voneinander zu unterscheidenden Gegenstände oder Kategorien wissenschaftlicher Arbeit (z. B. Werk, Abbildung, Urheber_in, Sekundärliteratur).
 
@@ -36,23 +42,25 @@ Entitäten sind die Träger von Informationen, die auf zweierlei Art und Weise a
 
 Mit dem Entitätstyp werden in CondeaKOR die Entitäten typisiert. Das Verhältnis zwischen Entitätstyp und Entität entspricht somit dem einer Formatvorlage und dem konkreten Text. 
 
+#### Entitätstyp anlegen
 
-### **Verknüpfung**
-Wie schon angedeutet, besteht ein Großteil der Informationen zu den
-verschiedenen Entitäten darin, dass sie in Bezug zu anderen Entitäten
-gesetzt werden. Es werden dabei immer zwei Entitäten miteinander
-verknüpft. Beide Entitäten erhalten somit eine Verknüpfung zur jeweils
-anderen Entität. Die Art der Relation wird durch die Benennung der jeweiligen
-Verknüpfung mit einer anderen Entität deutlich und die Kennzeichnung der Relationstypen ist frei konfigurierbar.
-Wird in der Frankfurter ConedaKOR-Installation zum Beispiel ein Werk mit einem
-Künstler verknüpft, erscheint beim Werk der Künstlername unter der Benennung
-‚wurde geschaffen von‘, während beim Künstler das Werk unter der Benennung
-‚hat geschaffen‘ aufgeführt wird. Wird ein Werk mit einer Institution (z.B. einem Museum) verknüpft, erscheint in der Ansicht der Entität ‚Werk‘ der Name der Institution unter der Benennung ‚befindet sich in‘, während in der
-Ansicht der Entität ‚Institution‘ das Werk unter der Benennung ‚bewahrt auf‘
-verknüpft ist. Ein und dieselbe Verknüpfung zweier Entitäten trägt also in der
-Ansicht einer der beiden entsprechend miteinander verknüpften
-Entitäten nicht eine identische Benennung, sondern diese richtet sich
-nach der jeweiligen Perspektive der Entität.
+* Grundlegened
+
+* Normdaten 
+
+* Hinweis auf Wikidata LookUp
+
+#### Entität anlegen
+
+### Beziehungen
+
+#### Definition und Erklärung
+
+In ConedaKOR wird ein bedeutender Anteil der Informationen in der Datenbank über die inhaltliche Verknüpfung der Entitäten mittels der Beziehungen angelegt. Es werden dabei immer zwei Entitäten miteinander verknüpft. Diese können müssen aber nicht unterschiedlichen Typen angehören (so können zwei Objekte gleichen Typs zusammengehören oder Teil eines dritten Objekts sein). Auch die Beziehungen sind in ConedaKOR typoisiert. Das bedeutet, sie werden einmal als Typ angelegt, um dann in beliebiger Anzahl in der Datenbank angewedent zu werden.
+
+Die Beziehungen sind stets reversiv, das bedeutet die Verknüpfung der Entität A zu B kann ebenso von B zu A führen. Dies erfordert beim Anlegen der Datenbank sprachliche Anpassungen, damit es verständlich bleibt (z: B. "ist Teil von" entspricht "hat Teil"). Ein und dieselbe Verknüpfung zweier Entitäten trägt also in der Ansicht einer der beiden entsprechend miteinander verknüpften Entitäten nicht eine identische Benennung, sondern diese richtet sich nach der jeweiligen Perspektive der Entität.
+
+#### Beziehungen anlegen
 
 
 # Benutzeroberfläche
