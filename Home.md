@@ -1,6 +1,8 @@
-# **Tutorial: ConedaKOR für Anwender_innen**
+# Leitfaden: Mit der Datenbanksoftware ConedaKOR Daten erfassen, verwalten und durchsuchen
 
-Dieses Tutorial richtet sich an Nutzer_innen, die ihre Daten mit der Software ConedaKOR erfassen, verwalten und speichern möchten. CondeaKOR erlaubt ein granulares Rechtemanagment, das zwischen der Administration, dem Eingeben und Editieren von weiteren Datensätzen sowie schließlich der Suche in der Datenbank unterscheidet.
+## Zielgruppe des Leitfadens
+
+Dieser Leitfaden richtet sich an Nutzer_innen, die ihre Daten mit der Software ConedaKOR erfassen, verwalten und speichern möchten. CondeaKOR erlaubt ein granulares Rechtemanagment, das zwischen der Administration, dem Eingeben und Editieren von weiteren Datensätzen sowie schließlich der Suche in der Datenbank unterscheidet.
 
 Eine erste Übersicht zu Struktur und Funktionen von ConedaKOR bieten außerdem diese Videos:
 
@@ -14,22 +16,28 @@ Um ConedaKOR zunächst einmal auszuprobieren, bietet sich ein Betrieb in einem D
 
 ConedaKOR ist eine Software für die Archivierung, Verwaltung und Recherche von Bild- und Metadaten auf einer gemeinsamen, webbasierten Oberfläche. Konzeptuell ist ConedaKOR als Graphdatenbanksystem realisiert. Das bedeutet, in der Datenbank werden die eingegebenen Informationen als Entitäten und Beziehungen zwischen Entitäten verwaltet. Dabei sind die Entitäten Knoten und die Beziehungen Kanten in einem gemeinsamen Graph. 
 
-Dank dieser Struktur kann sehr einfach z.B. zwischen einem Objekt als eine Entität eines Typs und z.B. den verschiedenen Abbildungen dieses Objekts als Entitäten eines weiteren Typs unterschieden werden. Ebenso können ein Konzept (z.B. ein Theaterstück, ein Typus, ein Motiv) und seine Realisierungen (Aufführungen eines Theaterstücks, Belegexemplare eines Typus, Anwendung des Motivs in einer Geschichte, einem Bild) getrennt angelegt und verwaltet werden. Die Entitäten werden dann mit einer Beziehung so verbunden, dass ihr Zusammenhang klar wird (etwa: B zeigt A, B gehört dem Typ A an; B ist Teil von A). Durch die Hinzunahme weoiterer Entitäten und Entitätstypen entsteht so ein Geflecht aus Beziehungen, das nicht nur Informationen zur einzelnen Entität liefert,sondern auch ein interaktives Navigieren durch die Datenbank ermöglicht. Die Datenbank ConedaKOR basiert also auf einem System virtueller Entitäten, die durch Relationen miteinander verbunden sind.
+Dank dieser Struktur kann sehr einfach z.B. zwischen einem Objekt als eine Entität eines Typs und z.B. den verschiedenen Abbildungen dieses Objekts als Entitäten eines weiteren Typs unterschieden werden. Ebenso können ein Konzept (z.B. ein Theaterstück, ein Typus, ein Motiv) und seine Realisierungen (Aufführungen eines Theaterstücks, Belegexemplare eines Typus, Anwendung des Motivs in einer Geschichte, einem Bild) getrennt angelegt und verwaltet werden. Die Entitäten werden dann mit einer Beziehung so verbunden, dass ihr Zusammenhang klar wird (etwa: B zeigt A, B gehört dem Typ A an; B ist Teil von A). Durch die Hinzunahme weiterer Entitäten und Entitätstypen entsteht so ein Geflecht aus Beziehungen, das nicht nur Informationen zur einzelnen Entität liefert, sondern auch ein interaktives Navigieren durch die Datenbank ermöglicht. Die Datenbank ConedaKOR basiert also auf einem System virtueller Entitäten, die durch Relationen miteinander verbunden sind.
 
-Im Graphmodell von ConedaKOR sind diese Entitäten und Relationen typisiert, d.h. übergeordneten Typen zugeordnet. Dadurch können die möglichen Verknüpfungen im Graphen so gesteuert werden, dass keine unlogischen, fehlerhaften Angaben die spätere Nutzung erschweren. Dank weiterer freier Attribute können die Entitäten, mit zusätzlichen Informationen angereichert werden. Auch die Referenzierung auf kontrollierte Vokabulare, Normdaten oder Wikidata ist möglich (Video $C).
+Im Graphmodell von ConedaKOR sind diese Entitäten und Relationen typisiert, d. h. übergeordneten Typen zugeordnet. Dadurch können die möglichen Verknüpfungen im Graphen so gesteuert werden, dass keine unlogischen, fehlerhaften Angaben die spätere Nutzung erschweren. Dank weiterer freier Attribute können die Entitäten, mit zusätzlichen Informationen angereichert werden. Auch die Referenzierung auf kontrollierte Vokabulare, Normdaten oder Wikidata ist möglich (Video $C).
+
+## Die Struktur der Datenbank anlegen
+
+### Strukturelemente
+
+Als Graphdatenbank verwaltet ConedaKOR die Informationen als Knoten (Entitäten) und Kanten (Beziehungen). Die Entitäten können verschiedenen Entitätstypen zugeordnet werden, für die jeweils ein spezifisches Set von Eigenschaften festgelegt wird. Die Verwendung der einzelnen Beziehungen kann ebenfalls auf bestimmte Entitätstypen eingeschränkt werden. Auf diese Weise wird die Eingabe der Daten mit Regeln versehen und entsprechend ihre spätere Abfrage erleichtert.
+
+### Entität und Entitätstyp
+
+In ConedaKOR entsprechen die Entitäten den virtuellen Erscheinungsformen der auch real voneinander zu unterscheidenden Gegenstände oder Kategorien wissenschaftlicher Arbeit (z. B. Werk, Abbildung, Urheber_in, Sekundärliteratur).
+
+Entitäten sind die Träger von Informationen, die auf zweierlei Art und Weise angezeigt werden: 
+* I. als Eigenschaften der einzelnen Entität (hier kann man auch von Metadaten sprechen)
+* II. durch die Verknüpfungen zu anderen Entitäten
+
+Mit dem Entitätstyp werden in CondeaKOR die Entitäten typisiert. Das Verhältnis zwischen Entitätstyp und Entität entspricht somit dem einer Formatvorlage und dem konkreten Text. 
 
 
-## **Entität**
-In ConedaKOR entsprechen die Entitäten den virtuellen Erscheinungsformen der auch real voneinander zu unterscheidenden Gegenstände oder Kategorien wissenschaftlicher, kunsthistorischer Arbeit (Werk/Original, Abbildung/Reproduktion, Künstler, Aufbewahrungsort, Literatur, etc.).
-Die wichtigsten – in der ConedaKOR-Installation des Frankfurter Kunstgeschichtlichen Instituts vorhandenen – Entitätstypen heißen: ‚Werk‘, ‚Medium‘, ‚Person‘, ‚Institution‘, ‚Ort‘ und ‚Literatur‘. Daneben finden sich hier auch noch die Entitätstypen ‚Ausstellung‘, ‚Personengruppe‘ und ‚Text‘.<br/>
-Die Entitäten sind die Träger von Informationen, die auf zweierlei Art und Weise angezeigt werden: 
-* I. Metadaten der einzelnen Entität 
-* II. Verknüpfungen zu anderen Entitäten
-
-Beim Entitätstyp *Werk* wären die Angaben unter ‚Synonyme‘ (alternative Werktitel), ‚Datierung‘, ‚Material und Technik‘
-oder ‚Maße‘ Beispiele für Fall 1. Unter die zweite Kategorie fielen hier beispielsweise die Verknüpfungen ‚Basisdaten zum Werk aus‘ (Angabe der Literatur, aus welcher die Informationen zum Werk entnommen sind), ‚befindet sich in‘ oder auch ‚wurde geschaffen von‘.
-
-## **Verknüpfung**
+### **Verknüpfung**
 Wie schon angedeutet, besteht ein Großteil der Informationen zu den
 verschiedenen Entitäten darin, dass sie in Bezug zu anderen Entitäten
 gesetzt werden. Es werden dabei immer zwei Entitäten miteinander
