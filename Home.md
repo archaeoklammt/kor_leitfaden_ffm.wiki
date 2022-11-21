@@ -1,46 +1,23 @@
 # **Tutorial: ConedaKOR für Anwender_innen**
 
-Dieses Tutorial richtet sich an Nutzer_innen, die ihre Daten mit der Software ConedaKOR erfassen, verwalten und speichern möchten. Eine erste Übersicht zu Struktur und Funktionen von ConedaKOR bieten außerdem diese Videos:
+Dieses Tutorial richtet sich an Nutzer_innen, die ihre Daten mit der Software ConedaKOR erfassen, verwalten und speichern möchten. CondeaKOR erlaubt ein granulares Rechtemanagment, das zwischen der Administration, dem Eingeben und Editieren von weiteren Datensätzen sowie schließlich der Suche in der Datenbank unterscheidet.
+
+Eine erste Übersicht zu Struktur und Funktionen von ConedaKOR bieten außerdem diese Videos:
 
 * [Link]() A
 * [LINK]() B
 * [LINK]() C
 
-Um ConedaKOR zunächst einmal auszuprobieren, bietet sich ein Betrieb in einem Dockercontainer und nur für einen Single-Account an. Dies wird im Video &A erläutert. Für den regulären Betrieb mit mehreren Nutzer-Accounts ist jedoch die Installation notwendig. Sie wird in der [Dokumentation für Admins]() erläutert.
+Um ConedaKOR zunächst einmal auszuprobieren, bietet sich ein Betrieb in einem Dockercontainer und nur für einen Single-Account an. Dies wird im Video &A erläutert. Für den regulären Betrieb mit mehreren Nutzer-Accounts ist jedoch die Installation notwendig. Sie wird in der [Dokumentation für $Admins]() erläutert.
 
-## Was ist die Grundidee von ConedaKOR? Eine kurze Übersicht
+## Was ist die Idee von ConedaKOR?
 
 ConedaKOR ist eine Software für die Archivierung, Verwaltung und Recherche von Bild- und Metadaten auf einer gemeinsamen, webbasierten Oberfläche. Konzeptuell ist ConedaKOR als Graphdatenbanksystem realisiert. Das bedeutet, in der Datenbank werden die eingegebenen Informationen als Entitäten und Beziehungen zwischen Entitäten verwaltet. Dabei sind die Entitäten Knoten und die Beziehungen Kanten in einem gemeinsamen Graph. 
 
-Dank dieser Struktur kann sehr einfach z.B. zwischen einem Objekt als eine Entität eines Typs und den verschiedenen Abbildungen dieses Objekts als weitere Entitäten eines weiteren Typs unterschieden werden. Die Entitäten, also das Objekt und seine verschiedenen Abbildungen, werden dann mit einer Beziehung so verbunden, dass ihr Zusammenhang (A "zeigt" B) klar wird. Die Abbildungen des Objekts können von verschiedenen Institutionen aufbewahrt werden, die wiederum als weitere Entitäten angelegt sind. So entsteht ein Geflecht aus Beziehungen zwischen den einzelnen Entitäten, das nicht nur mehr Informationen zur einzelnen Entität liefert,sondern auch ein interaktives Navigieren durch die Datenbank ermöglicht. Die Datenbank ConedaKOR basiert also auf einem System virtueller Entitäten, die durch Relationen miteinander verbunden sind.
+Dank dieser Struktur kann sehr einfach z.B. zwischen einem Objekt als eine Entität eines Typs und z.B. den verschiedenen Abbildungen dieses Objekts als Entitäten eines weiteren Typs unterschieden werden. Ebenso können ein Konzept (z.B. ein Theaterstück, ein Typus, ein Motiv) und seine Realisierungen (Aufführungen eines Theaterstücks, Belegexemplare eines Typus, Anwendung des Motivs in einer Geschichte, einem Bild) getrennt angelegt und verwaltet werden. Die Entitäten werden dann mit einer Beziehung so verbunden, dass ihr Zusammenhang klar wird (etwa: B zeigt A, B gehört dem Typ A an; B ist Teil von A). Durch die Hinzunahme weoiterer Entitäten und Entitätstypen entsteht so ein Geflecht aus Beziehungen, das nicht nur Informationen zur einzelnen Entität liefert,sondern auch ein interaktives Navigieren durch die Datenbank ermöglicht. Die Datenbank ConedaKOR basiert also auf einem System virtueller Entitäten, die durch Relationen miteinander verbunden sind.
 
-Im Graphmodell von ConedaKOR sind diese Entitäten und Relationen typisiert, d.h. übergeordneten Typen zugeordnet. Dadurch können die möglichen Verknüpfungen im Graphen so gesteuert werden, dass keine unlogischen, fehlerhaften Angaben die spätere Nutzung erschweren. Dank weiterer freier Attribute können die Entitäten, mit zusätzlichen Informationen angereichert werden. Auch die Referenzierung auf kontrollierte Vokabulare, Normdaten oder Wikidata ist möglich.
+Im Graphmodell von ConedaKOR sind diese Entitäten und Relationen typisiert, d.h. übergeordneten Typen zugeordnet. Dadurch können die möglichen Verknüpfungen im Graphen so gesteuert werden, dass keine unlogischen, fehlerhaften Angaben die spätere Nutzung erschweren. Dank weiterer freier Attribute können die Entitäten, mit zusätzlichen Informationen angereichert werden. Auch die Referenzierung auf kontrollierte Vokabulare, Normdaten oder Wikidata ist möglich (Video $C).
 
-~## **System**~ 
-
-___
-![Schema-Systemstruktur](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/kor-system2.jpg)<br/>
-
-~Dieses Schema soll das grundsätziche Vorgehen im Datenbanksystem KOR veranschaulichen. In diesem Fall ist eine Entität ```Bilddatei (Medium)``` (die das Werk „Die Entführung der Helena“ zeigt) mit der Entität ```„Die Entführung der Helena“ (Werk)``` verbunden, welches geschaffen wurde durch ```„Guido Reni“ (Person)```, in Auftrag gegeben von ```„König Philipp IV. von Spanien“ (Person)``` und aufbewahrt wird im ```Louvre (Institution)```, welcher sich in ```Paris (Ort)``` befindet. Die Vorlage für die Bilddatei stammt aus dem Ausstellungskatalog ```„Roma 1630. Il trionfo del pennello“ (Literatur)```, geschrieben von ```Olivier Bonfait (Person)``` und verlegt in ```Mailand (Ort)```.
-Zusätzlich zu den Verknüpfungen hat jede Entität auch Metadaten, die weitere Informationen (hier als „Basisinformation“ bezeichnet) zur Entität liefern, bspw. zeitliche Angaben (Datierung, Lebensdaten, Erscheinungsjahr, etc.). Auf der Übersichtsseite einer Entität finden sich sowohl eine Übersicht der Metadaten als auch alle existierenden Verknüpfungen.~
-___
-
-~Die Datenbank ConedaKOR basiert also auf einem System virtueller Entitäten,
-die durch Relationen miteinander verbunden sind. Eine Bilddatei wird nicht
-allein mit einzelnen Metadaten (Werk, Künstler, Aufbewahrungsort, etc.)
-versehen. Die Bilddatei selbst ist als Entität, als eigenständige Einheit,
-mit anderen Entitäten verknüpft, die wiederum mit weiteren Entitäten verbunden
-sind. So entsteht ein Geflecht aus Beziehungen zwischen den einzelnen
-Entitäten, das nicht nur mehr Informationen zur einzelnen Entität liefert,
-sondern auch ein interaktives Navigieren durch die Datenbank ermöglicht.~
-
-## **Verschiedene Typen von Accounts**
-ConedaKOR unterstützt das Management der Zugriffsrechte, die drei Nutzeransprüchen entsprechen :
-* A. Nutzer*innen, die in einer mit ConedaKOR erstellten datenbank recherchieren möchten;
-* B. Editor*innen, die Daten ind ie datenbank eingeben und pflegen möchten  in die Datenbank einpflegen;
-* C. Administrator*innen, die die Accounts verwalten, Sammlungen erstellen und verwalten können sowie Zugriff auf Fehlerberichte und Statistiken haben.  
-
-~Im Weiteren wird die Bezeichnung „Nutzer A“, „Nutzer B“ und „Nutzer C“ zur Differenzierung benutzt, da sich u.a. die Oberfläche von ConedaKOR für diese drei Nutzerarten aufgrund von unterschiedlichen Berechtigungen signifikant unterscheidet.~
 
 ## **Entität**
 In ConedaKOR entsprechen die Entitäten den virtuellen Erscheinungsformen der auch real voneinander zu unterscheidenden Gegenstände oder Kategorien wissenschaftlicher, kunsthistorischer Arbeit (Werk/Original, Abbildung/Reproduktion, Künstler, Aufbewahrungsort, Literatur, etc.).
