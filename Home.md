@@ -20,8 +20,59 @@ Dank dieser Struktur kann sehr einfach z.B. zwischen einem Objekt als eine Entit
 
 Im Graphmodell von ConedaKOR sind diese Entitäten und Relationen typisiert, d. h. übergeordneten Typen zugeordnet. Dadurch können die möglichen Verknüpfungen im Graphen so gesteuert werden, dass keine unlogischen, fehlerhaften Angaben die spätere Nutzung erschweren. Dank weiterer freier Attribute können die Entitäten, mit zusätzlichen Informationen angereichert werden. Auch die Referenzierung auf kontrollierte Vokabulare, Normdaten oder Wikidata ist möglich (Video $C).
 
-## Erste Orientierung GUI
+## Erste Orientierung GUI und Grundfunktionen
 
+Das GUI von KOR setzt sich zusammen aus dem Navigationsmenü am linken Bildschirmrand und dem Hauptfenster der jeweils ausgewählten Funktion im
+zentralen Bildschirmbereich. Oben rechts über dem Hauptfenster befindet sich die Anmeldung. Die Zusammensetzung der Funktionen im linken Bildschirmbereich richtet sich danach, über welche Rechte man verfügt (Adminstrator_in, Editor_in oder User_in). Allen gemeinsam ist die Steuerung der Suchen und die Möglichkeit, das eigene Profil anzupassen.
+
+Dazu stehen folgende Menüpunkte zur Verfügung:
+
+* Profil bearbeiten - Nach dem Einloggen kann über ein Icon neben dem Usernamen oen rechts im Bildschirm ein Menü aufgerufen werden, das die Anpassung und Ergänzung des eigenen Profils ermöglicht.
+
+* Zwischenablage - Am linken Bildschirmrand können unter Clipboard / Zwischenablage während der Suche aber auch der Eingabe in der Datenbank Einträge zwischengespeichert werden. 
+
+* Neue Einträge - Diese Funktion bietet Zugriff auf die zuletzt in der Datenbank eingegebenen Entitäten
+Einfache Suche Hier befindet sich die Ein-Feld-Suchmaske.
+Expertensuche Die erweiterte Suchmaske dient spezielleren Suchanfragen.
+<br/>![Start-Oberfläche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-user1.png)<br/>
+*Startseite der Datenbank nach Anmeldung als Nutzer A. Im Zentrum und leicht hervorgehoben, das Hauptfenster. Links das Navigationsmenü. Oben der Sitzungsbereich [Nur bis Version 3.0.0].*
+
+## Das Navigationsmenü
+
+#### Für Nutzer A, B und C sichtbar:
+
+**Profil bearbeiten** Hier können die Benutzerinformationen (Email, Passwort, etc.) angepasst werden.
+<br/>**Zwischenablage** In der Zwischenablage kann man Entitäten zwischenspeichern, um sie leichter wiederzufinden. Die Zwischenablage dient besonders auch als „Zwischenstation“ für sämtliche Aktionen, in denen mehrer Entitäten gesammelt be- und verarbeitet werden können.
+
+**Neue Einträge** Hier besteht Zugriff zu den zuletzt in die Datenbank hochgeladenen Abbildungen.
+<br/>**Einfache Suche** Hier befindet sich die Ein-Feld-Suchmaske.
+<br/>**Expertensuche** Die erweiterte Suchmaske dient spezielleren Suchanfragen.
+
+**Gruppen**
+<br/>
+* **Globale** Globale Gruppen sind für alle Benutzer*innen zugänglich. Abbildungen, die für Veranstaltungen eingegeben werden, können unter einer globalen Gruppe zusammengefasst werden.
+* **Eigene** Persönliche Zusammenstellungen von Entitäten können als eigene Gruppe gespeichert werden. Beim Dateiupload legt das System eine ‚Eigene Gruppe‘ mit den hochgeladenen Abbildungen an. Auf der Uploadseite kann sowohl der Name eingegeben (standardmäßig das aktuelle Datum) als auch eine Freigabe (als Freigegebene Gruppe) erteilt werden.
+* **Freigegebene** Eigene Gruppen können freigegeben und für andere Benutzer*innen der KOR-Installation zugänglich gemacht werden. Insbesondere beim gemeinsamen Arbeiten bei der Dateneingabe empfiehlt sich die Nutzung einer freigegebenen Gruppe. Diese Gruppen erscheinen dann unter diesem Menüpunkt. 
+* **Veröffentlichte** Eine Gruppe kann für eine bestimmte Zeit ‚veröffentlicht‘ werden. Über einen Link ist sie dann im Internet frei verfügbar ohne dass für den Zugriff eine Anmeldung bei KOR notwendig ist. Über das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png) können Sie eine eigene Gruppe veröffentlichen und einen seperaten Namen eingeben. Die Gruppe erscheint daraufhin in der Liste dem frei zugänglichen Link und der Angabe der Gültigkeitsdauer. Das ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) beendet die Veröffentlichung der Gruppe.
+
+
+#### Nur für Nutzer B und C sichtbar:
+
+**Entität anlegen** Über das Dropdownmenü wählt man die gewünschte neue Entität.<br/>
+**Multiupload** Hierüber kann neues Bildmaterial in die Datenbank hochgeladen werden.
+
+**Ungültige Entitäten** Eine Liste der als ungültig eingestuften Entitäten.
+<br/>**Neue Entitäten** Eine Übersicht über neu angelegte Entitäten in chronologischer Reihenfolge.
+<br/>**Isolierte Entitäten** Hier lassen sich sämtliche unverknüpfte Entitäten finden.
+<br/>
+
+<br/>![Start-Oberfläche-A](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-user1a.png)<br/>
+*Startseite der Datenbank nach Anmeldung als Nutzer B.*
+
+### Sitzungsbereich<br/> [Nur bis Version 3.0.0]
+Rechts oben befindet sich der Button für den Sitzungsbereich. Über einen Klick lässt er sich auf- und wieder zuklappen. Im Sitzungsbereich werden die letzten 5 Entitäten aufgelistet, die man zuletzt als ‚Aktuelle Entität‘ markiert hat. Ein Klick auf eine der Entitäten im Sitzungsbereich markiert die gewählte Entität wieder als ‚Aktuelle Entität‘ (man gelangt jedoch nicht zur Ansichtsseite der Entität). Der Sitzungsbereich lässt sich vor allem für folgende Möglichkeiten nutzen:
+  * Für den Fall, dass Sie versehentlich eine andere Entität als ‚Aktuelle Entität‘ markiert haben, lässt sich dieser Fehler schnell im Sitzungsbereich über einen Klick auf die vorherige Entität beheben, ohne dass die gewünschte Entität neu gesucht werden muss.
+  * Wenn Sie wissen, dass Sie eine Entität in einem späteren Arbeitsvorgang als ‚Aktuelle Entität‘ benötigen, können Sie diese gleich markieren und wieder zurückwechseln. So landet die Entität automatisch im Sitzungsbereich und ist in dem späteren Vorgang schnell abrufbar.
 
 
 ## Die Struktur der Datenbank anlegen
@@ -63,53 +114,7 @@ Die Beziehungen sind stets reversiv, das bedeutet die Verknüpfung der Entität 
 #### Beziehungen anlegen
 
 
-# Benutzeroberfläche
 
-
-Die Oberfläche von KOR setzt sich zusammen aus dem Navigationsmenü am linken
-Bildschirmrand und dem Hauptfenster der jeweils ausgewählten Funktion im
-zentralen Bildschirmbereich. Am oberen Bildschirmrand rechts befindet sich die Anmeldung und lässt sich der
-Sitzungsbereich aufklappen.
-
-<br/>![Start-Oberfläche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-user1.png)<br/>
-*Startseite der Datenbank nach Anmeldung als Nutzer A. Im Zentrum und leicht hervorgehoben, das Hauptfenster. Links das Navigationsmenü. Oben der Sitzungsbereich [Nur bis Version 3.0.0].*
-
-## Das Navigationsmenü
-
-#### Für Nutzer A, B und C sichtbar:
-
-**Profil bearbeiten** Hier können die Benutzerinformationen (Email, Passwort, etc.) angepasst werden.
-<br/>**Zwischenablage** In der Zwischenablage kann man Entitäten zwischenspeichern, um sie leichter wiederzufinden. Die Zwischenablage dient besonders auch als „Zwischenstation“ für sämtliche Aktionen, in denen mehrer Entitäten gesammelt be- und verarbeitet werden können.
-
-**Neue Einträge** Hier besteht Zugriff zu den zuletzt in die Datenbank hochgeladenen Abbildungen.
-<br/>**Einfache Suche** Hier befindet sich die Ein-Feld-Suchmaske.
-<br/>**Expertensuche** Die erweiterte Suchmaske dient spezielleren Suchanfragen.
-
-**Gruppen**
-<br/>
-* **Globale** Globale Gruppen sind für alle Benutzer*innen zugänglich. Abbildungen, die für Veranstaltungen eingegeben werden, können unter einer globalen Gruppe zusammengefasst werden.
-* **Eigene** Persönliche Zusammenstellungen von Entitäten können als eigene Gruppe gespeichert werden. Beim Dateiupload legt das System eine ‚Eigene Gruppe‘ mit den hochgeladenen Abbildungen an. Auf der Uploadseite kann sowohl der Name eingegeben (standardmäßig das aktuelle Datum) als auch eine Freigabe (als Freigegebene Gruppe) erteilt werden.
-* **Freigegebene** Eigene Gruppen können freigegeben und für andere Benutzer*innen der KOR-Installation zugänglich gemacht werden. Insbesondere beim gemeinsamen Arbeiten bei der Dateneingabe empfiehlt sich die Nutzung einer freigegebenen Gruppe. Diese Gruppen erscheinen dann unter diesem Menüpunkt. 
-* **Veröffentlichte** Eine Gruppe kann für eine bestimmte Zeit ‚veröffentlicht‘ werden. Über einen Link ist sie dann im Internet frei verfügbar ohne dass für den Zugriff eine Anmeldung bei KOR notwendig ist. Über das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png) können Sie eine eigene Gruppe veröffentlichen und einen seperaten Namen eingeben. Die Gruppe erscheint daraufhin in der Liste dem frei zugänglichen Link und der Angabe der Gültigkeitsdauer. Das ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) beendet die Veröffentlichung der Gruppe.
-
-
-#### Nur für Nutzer B und C sichtbar:
-
-**Entität anlegen** Über das Dropdownmenü wählt man die gewünschte neue Entität.<br/>
-**Multiupload** Hierüber kann neues Bildmaterial in die Datenbank hochgeladen werden.
-
-**Ungültige Entitäten** Eine Liste der als ungültig eingestuften Entitäten.
-<br/>**Neue Entitäten** Eine Übersicht über neu angelegte Entitäten in chronologischer Reihenfolge.
-<br/>**Isolierte Entitäten** Hier lassen sich sämtliche unverknüpfte Entitäten finden.
-<br/>
-
-<br/>![Start-Oberfläche-A](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-user1a.png)<br/>
-*Startseite der Datenbank nach Anmeldung als Nutzer B.*
-
-### Sitzungsbereich<br/> [Nur bis Version 3.0.0]
-Rechts oben befindet sich der Button für den Sitzungsbereich. Über einen Klick lässt er sich auf- und wieder zuklappen. Im Sitzungsbereich werden die letzten 5 Entitäten aufgelistet, die man zuletzt als ‚Aktuelle Entität‘ markiert hat. Ein Klick auf eine der Entitäten im Sitzungsbereich markiert die gewählte Entität wieder als ‚Aktuelle Entität‘ (man gelangt jedoch nicht zur Ansichtsseite der Entität). Der Sitzungsbereich lässt sich vor allem für folgende Möglichkeiten nutzen:
-  * Für den Fall, dass Sie versehentlich eine andere Entität als ‚Aktuelle Entität‘ markiert haben, lässt sich dieser Fehler schnell im Sitzungsbereich über einen Klick auf die vorherige Entität beheben, ohne dass die gewünschte Entität neu gesucht werden muss.
-  * Wenn Sie wissen, dass Sie eine Entität in einem späteren Arbeitsvorgang als ‚Aktuelle Entität‘ benötigen, können Sie diese gleich markieren und wieder zurückwechseln. So landet die Entität automatisch im Sitzungsbereich und ist in dem späteren Vorgang schnell abrufbar.
 
 
 ## Das Hauptfenster
