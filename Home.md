@@ -22,58 +22,22 @@ Im Graphmodell von ConedaKOR sind diese Entitäten und Relationen typisiert, d. 
 
 ## Erste Orientierung GUI und Grundfunktionen
 
+### _Graphical User Interface_ (GUI)
 Das GUI von KOR setzt sich zusammen aus dem Navigationsmenü am linken Bildschirmrand und dem Hauptfenster der jeweils ausgewählten Funktion im
-zentralen Bildschirmbereich. Oben rechts über dem Hauptfenster befindet sich die Anmeldung. Die Zusammensetzung der Funktionen im linken Bildschirmbereich richtet sich danach, über welche Rechte man verfügt (Adminstrator_in, Editor_in oder User_in). Allen gemeinsam ist die Steuerung der Suchen und die Möglichkeit, das eigene Profil anzupassen.
+zentralen Bildschirmbereich. Oben rechts über dem Hauptfenster befindet sich die Anmeldung. Die Zusammensetzung der Funktionen im linken Bildschirmbereich richtet sich danach, über welche Rechte man verfügt (Adminstrator_in, Editor_in oder User_in). Allen gemeinsam sind links Funktionen zur Steuerung der Suchen, eine Zwischenablage und Hinweise zur Software und den Nutzungsbedingungen, ebenso wie Möglichkeit oben rechts nach dem Einloggen das eigene Profil anzupassen.
 
-Dazu stehen folgende Menüpunkte zur Verfügung:
+Alle weitere Schaltflächen werden im Leitfaden im Zusammenhang mit den Funktionen erläutert.
 
-* Profil bearbeiten - Nach dem Einloggen kann über ein Icon neben dem Usernamen oen rechts im Bildschirm ein Menü aufgerufen werden, das die Anpassung und Ergänzung des eigenen Profils ermöglicht.
+### Allgemeine Symbole zur Bedienung
 
-* Zwischenablage - Am linken Bildschirmrand können unter Clipboard / Zwischenablage während der Suche aber auch der Eingabe in der Datenbank Einträge zwischengespeichert werden. 
-
-* Neue Einträge - Diese Funktion bietet Zugriff auf die zuletzt in der Datenbank eingegebenen Entitäten
-Einfache Suche Hier befindet sich die Ein-Feld-Suchmaske.
-Expertensuche Die erweiterte Suchmaske dient spezielleren Suchanfragen.
-<br/>![Start-Oberfläche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-user1.png)<br/>
-*Startseite der Datenbank nach Anmeldung als Nutzer A. Im Zentrum und leicht hervorgehoben, das Hauptfenster. Links das Navigationsmenü. Oben der Sitzungsbereich [Nur bis Version 3.0.0].*
-
-## Das Navigationsmenü
-
-#### Für Nutzer A, B und C sichtbar:
-
-**Profil bearbeiten** Hier können die Benutzerinformationen (Email, Passwort, etc.) angepasst werden.
-<br/>**Zwischenablage** In der Zwischenablage kann man Entitäten zwischenspeichern, um sie leichter wiederzufinden. Die Zwischenablage dient besonders auch als „Zwischenstation“ für sämtliche Aktionen, in denen mehrer Entitäten gesammelt be- und verarbeitet werden können.
-
-**Neue Einträge** Hier besteht Zugriff zu den zuletzt in die Datenbank hochgeladenen Abbildungen.
-<br/>**Einfache Suche** Hier befindet sich die Ein-Feld-Suchmaske.
-<br/>**Expertensuche** Die erweiterte Suchmaske dient spezielleren Suchanfragen.
-
-**Gruppen**
-<br/>
-* **Globale** Globale Gruppen sind für alle Benutzer*innen zugänglich. Abbildungen, die für Veranstaltungen eingegeben werden, können unter einer globalen Gruppe zusammengefasst werden.
-* **Eigene** Persönliche Zusammenstellungen von Entitäten können als eigene Gruppe gespeichert werden. Beim Dateiupload legt das System eine ‚Eigene Gruppe‘ mit den hochgeladenen Abbildungen an. Auf der Uploadseite kann sowohl der Name eingegeben (standardmäßig das aktuelle Datum) als auch eine Freigabe (als Freigegebene Gruppe) erteilt werden.
-* **Freigegebene** Eigene Gruppen können freigegeben und für andere Benutzer*innen der KOR-Installation zugänglich gemacht werden. Insbesondere beim gemeinsamen Arbeiten bei der Dateneingabe empfiehlt sich die Nutzung einer freigegebenen Gruppe. Diese Gruppen erscheinen dann unter diesem Menüpunkt. 
-* **Veröffentlichte** Eine Gruppe kann für eine bestimmte Zeit ‚veröffentlicht‘ werden. Über einen Link ist sie dann im Internet frei verfügbar ohne dass für den Zugriff eine Anmeldung bei KOR notwendig ist. Über das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png) können Sie eine eigene Gruppe veröffentlichen und einen seperaten Namen eingeben. Die Gruppe erscheint daraufhin in der Liste dem frei zugänglichen Link und der Angabe der Gültigkeitsdauer. Das ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) beendet die Veröffentlichung der Gruppe.
-
-
-#### Nur für Nutzer B und C sichtbar:
-
-**Entität anlegen** Über das Dropdownmenü wählt man die gewünschte neue Entität.<br/>
-**Multiupload** Hierüber kann neues Bildmaterial in die Datenbank hochgeladen werden.
-
-**Ungültige Entitäten** Eine Liste der als ungültig eingestuften Entitäten.
-<br/>**Neue Entitäten** Eine Übersicht über neu angelegte Entitäten in chronologischer Reihenfolge.
-<br/>**Isolierte Entitäten** Hier lassen sich sämtliche unverknüpfte Entitäten finden.
-<br/>
-
-<br/>![Start-Oberfläche-A](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-user1a.png)<br/>
-*Startseite der Datenbank nach Anmeldung als Nutzer B.*
-
-### Sitzungsbereich<br/> [Nur bis Version 3.0.0]
-Rechts oben befindet sich der Button für den Sitzungsbereich. Über einen Klick lässt er sich auf- und wieder zuklappen. Im Sitzungsbereich werden die letzten 5 Entitäten aufgelistet, die man zuletzt als ‚Aktuelle Entität‘ markiert hat. Ein Klick auf eine der Entitäten im Sitzungsbereich markiert die gewählte Entität wieder als ‚Aktuelle Entität‘ (man gelangt jedoch nicht zur Ansichtsseite der Entität). Der Sitzungsbereich lässt sich vor allem für folgende Möglichkeiten nutzen:
-  * Für den Fall, dass Sie versehentlich eine andere Entität als ‚Aktuelle Entität‘ markiert haben, lässt sich dieser Fehler schnell im Sitzungsbereich über einen Klick auf die vorherige Entität beheben, ohne dass die gewünschte Entität neu gesucht werden muss.
-  * Wenn Sie wissen, dass Sie eine Entität in einem späteren Arbeitsvorgang als ‚Aktuelle Entität‘ benötigen, können Sie diese gleich markieren und wieder zurückwechseln. So landet die Entität automatisch im Sitzungsbereich und ist in dem späteren Vorgang schnell abrufbar.
-
+  * Erfolgreiche Operationen werden durch ein graues Feld über dem Hauptfenster mit der Beschreibung des erfolgreichen Vorgangs bestätigt.
+  * Einige Fehler (u.a. Angaben im falschen Format, etc.) werden durch ein rotes Feld mit einer Fehlerbeschreibung gekennzeichnet.
+  * Durch das Symbol ![Plus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png) werden weitere Such- oder Eingabeoptionen bzw. Verknüpfungen hinzugefügt.
+  * Durch das Symbol ![Minus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-minus.png) werden Optionen wieder entfernt bzw. Objekte gelöscht.
+  * Das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) löscht die entsprechende Entität oder Verknüpfung.
+  * Das Symbol ![Pen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-pen.png) öffnet die Eingabemaske der Entität bzw. der Verknüpfung zum Bearbeiten.
+  * Über das Symbol ![Zwischenablage-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-map-on.png) lässt sich die Entität in der Zwischenablage speichern.
+  * Das Symbol ![Entity-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-entity.png) dient zur Markierung einer Entität als ‚Aktuelle Entität‘.
 
 ## Die Struktur der Datenbank anlegen
 
@@ -117,72 +81,7 @@ Die Beziehungen sind stets reversiv, das bedeutet die Verknüpfung der Entität 
 
 
 
-## Das Hauptfenster
 
-### Entitätsansicht
-
-In der Ansicht einer Entität befindet sich im Feld links oben der Titel der Entität, darunter die Angabe des Entitätstyps (z.B. Werk, Person, Literatur, Institution, etc.). Rechts des Titels sind die Symbole für diverse Aktionen wie ‚Entität löschen‘, ‚Entität bearbeiten‘, ‚Entität in die Zwischenablage legen‘ und ‚Als Aktuelle Entität markieren‘ zu finden.
-Unterhalb des Titels der Entität sind die Metadaten der Entität zu sehen. Im Feld rechts finden sich, falls vorhanden, ‚Verknüpfte Medien‘, d.h. mit der Entität verknüpftes Bildmaterial. Im Feld links unten befinden sich die weiteren Verknüpfungen der Entität.
-
-**Beispiel: ‚Werk‘**
-<br/>![Oberfläche-Entität](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-entität-a.png)<br/>
-*Ansicht einer Entität des Typs ‚Werk‘ nach Korrektur einer Basisinformation als Nutzer B.
-Die geöffnete Entität ‚Werk‘ enthält je nach Konfiguration zum Beispiel die Metadaten ‚Synonyme‘, ‚Datierung‘ und ‚Material und Technik‘, sowie die Verknüpfungen zu einer ‚Literatur‘, einer ‚Person‘ und einer ‚Institution‘. In diesem Beispiel ist letztere durch eine Information in den Metadaten der Entität ersetzt und unter ‚Aufbewahrungsort‘ angeführt, da das Werk zur Zeit in Privatbesitz ist.*
-
-**Beispiel: ‚Medium‘**<br/>
-![Medium-Fenster](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/fenster-medium.png)<br/>
-*Ansicht (Nutzer B) einer Entität des Typs ‚Medium‘, der Entität der Bilddatei.
-Die geöffnete Entität ‚Medium‘ enthält die Metadaten zur Bilddatei (‚Dateityp des Originals‘, ‚Dateigröße des Originals‘ - mit ‚Original‘ ist in diesem Fall die hochgeladene Datei gemeint); außerdem finden sich 
-üblicherweise die Verknüpfung zur ‚Literatur‘, welcher die Abbildung entnommen ist, sowie
-die Verknüpfung zu dem ‚Werk‘, also dem Original, welches in der Bilddatei abgebildet (technisch reproduziert) ist.
-Unter der Verknüpfung zur Literatur sind darüber hinaus die Seitenzahl und eventuell die
-Abbildungs- oder Katalogisierungsnummer angegeben, welche für einen Quellennachweis notwendig sind.*
-
-### Zwischenablage
-In der Zwischenablage können Sie mehrere Entitäten sammeln. Sie können eine Entität über die Ergebnisliste der Suche in die Zwischenablage aufnehmen: Klicken Sie hierzu auf das Kästchen vor dem gewünschten
-Suchtreffer. Auf der Ansichtsseite einer Entität können Sie über das Symbol ![Zwischenablage-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-map-on.png)
-die Entität in die Zwischenablage legen.
-Auf der Seite erscheint dann das Symbol ![Zwischenablage-Off](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-map-off.png).
-Über einen erneuten Klick entfernen Sie die Entität wieder aus der Zwischenablage.
-<br/>Zur Ansicht der Zwischenablage gelangen sie über den entsprechenden Punkt im Navigationsmenü. Hier sehen Sie Ihre abgelegten Entitäten aufgelistet. Über das Symbol ![Aktuelle-Entität](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-entity.png) lassen sich Entitäten in der Zwischenablage direkt als ‚Aktuelle Entität‘ markieren. Über einen Klick auf das Symbol ![Minus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-minus.png) neben der Entität entfernen Sie diese aus der Zwischenablage, die gesamte Zwischenablage leeren Sie über das Symbol ![Minus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-minus.png) oben rechts.<br/>
-
-<br/>![Zwischenablage-NutzerB](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/zwischenablage-userb.png)<br/>
-*Ansicht der Zwischenablage als Nutzer A.*
-
-### Suche
-Die Suche nach Entitäten in der Datenbank erfolgt über die ‚Einfache Suche‘ oder die ‚Expertensuche‘, welche über das Navigationsmenü anwählbar sind und sich nachfolgend im Hauptfenster öffnen.
-Das Fenster ist in dieser Funktion in ein linkes Feld mit der Suchmaske und ein rechtes Feld mit den Suchergebnissen unterteilt.
-
-<br/>![Suche-Oberfläche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-suche.png)<br/>
-*Die ‚Einfache Suche‘ im Hauptfenster geöffnet (als Nutzer A). Links ist die Suchmaske mit den verwendeten Suchbegriffen zu sehen, rechts die verschiedenen Suchergebnisse.*
-
-
-### Gruppen
-
-Die Funktionen unter **Globale Gruppen** erzeugen im Hauptfenster die Ansicht von ‚Verzeichnissen‘ bzw. ‚Gruppen‘, geordnet in einer Listenstruktur; Verzeichnisse enthalten weitere Ordner oder untergeordnete Gruppen. So ist es möglich, auf Sammlungen von Bilddateien geordnet nach Dozierenden und Semestern zuzugreifen.
-
-<br/>![Gruppen-Oberfläche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/oberfläche-gruppen.png)<br/>
-*Ansicht der ‚Verzeichnisse‘ und der ‚Globalen Gruppen‘ als Nutzer A.*
-
-
-**Eigene Gruppen** können über das Symbol ![Freigeben-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-oeff.png) freigegeben werden; durch das Klicken auf das Symbol ![Anti-Freigabe-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-noeff.png) kann die Freigabe wieder aufgelöst werden.
-
-<br/>![Eigene Gruppen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/eigene-gruppen.png)<br/>
-*Ansicht von zwei ‚Eigenen Gruppen‘, bei welchen die Gruppe „Retro“ freigegeben wurde (erkennbar an dem entsprechenden Symbol).*
-
-
-
-
-## Allgemeine Symbole zur Bedienung
-
-  * Erfolgreiche Operationen werden durch ein graues Feld über dem Hauptfenster mit der Beschreibung des erfolgreichen Vorgangs bestätigt.
-  * Einige Fehler (u.a. Angaben im falschen Format, etc.) werden durch ein rotes Feld mit einer Fehlerbeschreibung gekennzeichnet.
-  * Durch das Symbol ![Plus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png) werden weitere Such- oder Eingabeoptionen bzw. Verknüpfungen hinzugefügt.
-  * Durch das Symbol ![Minus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-minus.png) werden Optionen wieder entfernt bzw. Objekte gelöscht.
-  * Das Symbol ![x-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) löscht die entsprechende Entität oder Verknüpfung.
-  * Das Symbol ![Pen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-pen.png) öffnet die Eingabemaske der Entität bzw. der Verknüpfung zum Bearbeiten.
-  * Über das Symbol ![Zwischenablage-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-map-on.png) lässt sich die Entität in der Zwischenablage speichern.
-  * Das Symbol ![Entity-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-entity.png) dient zur Markierung einer Entität als ‚Aktuelle Entität‘.
 
 # Bildrecherche
 
