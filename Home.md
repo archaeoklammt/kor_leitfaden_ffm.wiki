@@ -41,61 +41,46 @@ Alle weitere Schaltflächen werden im Leitfaden im Zusammenhang mit den Funktion
 
 ## Die Datenbank anlegen und grundlegend konfigurieren
 
-# Administration
+Nur Nutzer\_innen, die über die Rechte der Administration verfügen, können das generelle Verhalten von ConedaKOR festlegen.
 
-Nutzer*innen, die über die Rechte ‚Verwaltung von globalen Gruppen‘, ‚Anlegen und ändern von Relationen‘, ‚Verwaltung von Entitätstypen‘ und ‚Admin‘ verfügen, sehen den Navigationspunkt „Administration“ und – je nach konkretem Benutzerrecht – weitere Unterpunkte. Hierüber lässt sich das generelle Verhalten von ConedaKOR, aber auch das Schema der verfügbaren Entitätstypen und Relationen festlegen.
+### Allgemeine Einstellungen
 
-## Allgemein
+Die allgemeinen Einstellungen sind in vier Kategorien eingeteilt, mit denen die Datenbank a.) für das jeweilige Projekt personalisiert, b.) die Servereinstellungen abgestimmt, c.) die Funktionen für die Benutzer\_innen angepasst, d.) die Hilfetexte spezifisch ergänzt werden.
 
-Die allgemeinen Einstellungen sind in vier Kategorien eingeteilt:
+#### Personalisierung des Projekts 
 
 Unter **Seitenbetreiber** finden sich Optionen zum Branding der Installation:
 
-* _Name_: Der Name der Institution oder Person, die für diese Installation und
-  deren Inhalte verantwortlich ist.
-* _Mailadresse_: Diese Adresse wird vom System als Absenderadresse verwendet und
-  dient außerdem als Zieladresse für den Navigationspunkt „Einen Fehler melden“.
-* _Text für die Nutzungsbedingungen_ legt den Inhalt der Seite fest, die über
-  den Navigationspunkt „Nutzungsbedingungen“ erreichbar ist.
-* _Text für das Impressum_ legt den Inhalt der Seite fest, die über
-  den Navigationspunkt „Impressum / Datenschutzerklärung“ erreichbar ist.
+* _Name_: Der Name der Institution oder Person, die für diese Installation und deren Inhalte verantwortlich ist.
+* _Mailadresse_: Diese Adresse wird vom System als Absenderadresse verwendet und dient außerdem als Zieladresse für den Navigationspunkt „Einen Fehler melden“.
+* _Text für die Nutzungsbedingungen_ legt den Inhalt der Seite fest, die über den Navigationspunkt „Nutzungsbedingungen“ erreichbar ist.
+* _Text für das Impressum_ legt den Inhalt der Seite fest, die über den Navigationspunkt „Impressum / Datenschutzerklärung“ erreichbar ist.
 
-Unter **Server** muss die exakte URL angegeben werden, unter der diese
-Installation betrieben wird:
+#### Verbindung mit dem Server
+
+Unter **Server** muss die exakte URL angegeben werden, unter der diese Installation betrieben wird:
 
 * für _Protokoll_ ist zwischen ‚http‘ und ‚https‘ zu wählen.
 * _Server_ entspricht dem DNS Namen der Installation.
-* der _Port_ ergibt sich üblicherweise aus dem Protokoll (‚http -> 80‘,
- ‚https -> 443‘), davon kann aber auch abgewichen werden.
+* der _Port_ ergibt sich im default aus dem Protokoll (‚http -> 80‘, ‚https -> 443‘), dies kann aber individuell abgewandelt werden.
+
+#### Verhalten von ConedaKOR
 
 Unter *Anwendung* kann das Verhalten von ConedaKOR angepasst werden:
 
-* die _Voreingestellte Sprache_ wird für Besucher*innen ohne Anmeldung und neue
-  Benutzer*innen angewendet.
-* nach erfolgreicher Anmeldung wird der Benutzer*innen auf die
-  _Standardseite nach dem Login_ weitergeleitet. Der/die Benutzer*in hat in seinen/ ihren
-  Profileinstellungen die Möglichkeit dies zu ändern.
-* _Maximale Größe für Download von Gruppen im Vordergrund in MB_: Gruppen aller
-  Art lassen sich als Zip-Datei herunterladen. Erreicht die voraussichtliche
-  größe der Datei diesen Wert, so wird sie im Hintergrund erzeugt und der
-  Benutzer erhält eine Email, wenn die Datei bereit steht.
-* die _Maximale Dateigröße für Uploads_ legt fest, welche Größe hochgeladene
-  Medien maximal haben dürfen.
-* über _Anzahl der vorgehaltenen aktuellen Entitäten_ kann die Länge der Historie
-  der aktuellen Entitäten im Sitzungsbereich angepasst werden.
-* _Primäre Verknüpfungen_ und _Sekundäre Verknüpfungen_ bilden gemeinsam die
-  Beschriftung von Medien in Galerie-Ansichten (etwa unter „Neue Einträge“). Die
-  über diese Relationen Verknüpften Entitäten werden unter dem Medium angezeigt.
-* über _Titel der Willkommensseite_ und _Text der Willkommensseite_ lässt sich
-  der Begrüßungstext der Willkommensseite ändern.
+* die _Voreingestellte Sprache_ wird für Besucher*innen ohne Anmeldung und neue Benutzer*innen angewendet.
+* nach erfolgreicher Anmeldung wird der Benutzer*innen auf die _Standardseite nach dem Login_ weitergeleitet. Der/die Benutzer*in hat in seinen/ ihren Profileinstellungen die Möglichkeit dies zu ändern.
+* _Maximale Größe für Download von Gruppen im Vordergrund in MB_: Gruppen aller Art lassen sich als Zip-Datei herunterladen. Erreicht die voraussichtliche Größe der Datei diesen Wert, so wird sie im Hintergrund erzeugt und der Benutzer erhält eine Email, wenn die Datei bereit steht.
+* die _Maximale Dateigröße für Uploads_ legt fest, welche Größe hochgeladene Medien maximal haben dürfen.
+* über _Anzahl der vorgehaltenen aktuellen Entitäten_ kann die Länge der Historie der aktuellen Entitäten im Sitzungsbereich angepasst werden.
+* _Primäre Verknüpfungen_ und _Sekundäre Verknüpfungen_ bilden gemeinsam die Beschriftung von Medien in Galerie-Ansichten (etwa unter „Neue Einträge“). Die über diese Relationen Verknüpften Entitäten werden unter dem Medium angezeigt.
+* über _Titel der Willkommensseite_ und _Text der Willkommensseite_ lässt sich der Begrüßungstext der Willkommensseite ändern.
 
-Unter *Hilfe* können für einzelne Seiten von ConedaKOR individuelle Hilfetexte
-eingebunden werden. Diese Hilfe ist für Benutzer*innen über das ‚Fragezeichen‘ in der
-oberen rechten Ecke erreichbar.
+#### Hilfefunktionen anpassen
 
-* wenn _Genereller Hilftetext (/static/help)_ befüllt wird, wird ein
-  zusätzlicher Navigationspunkt „Hilfe“ eingeblendet, der zu einer Seite mit
-  diesem Inhalt führt.
+Unter *Hilfe* können für einzelne Seiten von ConedaKOR individuelle Hilfetexte eingebunden werden. Diese Hilfe ist für Benutzer*innen über das ‚Fragezeichen‘ in der oberen rechten Ecke erreichbar.
+
+* wenn _Genereller Hilftetext (/static/help)_ befüllt wird, wird ein zusätzlicher Navigationspunkt „Hilfe“ eingeblendet, der zu einer Seite mit diesem Inhalt führt.
 * die anderen Punkte sind sind nach der jeweiligen Seite benannt.
 
 ---
