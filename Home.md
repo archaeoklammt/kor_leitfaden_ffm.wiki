@@ -41,7 +41,7 @@ Alle weitere Schaltflächen werden im Leitfaden im Zusammenhang mit den Funktion
 
 ## Die Datenbank anlegen und grundlegend konfigurieren
 
-Nur Nutzer\_innen, die über die Rechte der Administration verfügen, können das generelle Verhalten von ConedaKOR festlegen.
+Nur Nutzer\_innen, die über die Rechte der Administration verfügen, können das generelle Verhalten von ConedaKOR festlegen. Die verschiedenen Funktionen finden sich unter der Überschrift _Admin_ im linken Bildschirmbereich.
 
 ### Allgemeine Einstellungen
 
@@ -103,15 +103,19 @@ Entitäten sind die Träger von Informationen, die auf zweierlei Art und Weise a
 
 Mit dem Entitätstyp werden in CondeaKOR die Entitäten typisiert. Das Verhältnis zwischen Entitätstyp und Entität entspricht somit dem einer Formatvorlage und dem konkreten Text. 
 
+Jede Entität 
+
 #### Entitätstyp anlegen
+
+Nur Nutzer\_innen, die über Adminsrechte verfügen, können Entitätstypen anlegen, verändern und löschen. Sie finden am linken Bildschirmrand unter der Überschrift _Create_.
+Entitäten könen dagegen auch von –Editor\_innen_ eingegeben werden.
 
 * Grundlegened
 
-**Entitätsnummer**<br/>
-KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des ‚Mediums‘ angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/blaze/#entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zu der entsprechenden Entität ohne die Suchmaske bemühen zu müssen.
+<!--**Entitätsnummer**<br/>
+KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des ‚Mediums‘ angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/blaze/#entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zu der entsprechenden Entität ohne die Suchmaske bemühen zu müssen.-->
 
-**UUID**<br/>
-Die UUID ist eine automatisch generierte Zeichenfolge, welche die Entität eindeutig identifiziert. Diese wird einmalig vergeben und bleibt persistent, die Entität lässt sich also unabhängig von Veränderungen in Titel/Name und Entitätsnummer über die UUID immer finden. Die UUID wird auf der Entitätsseite unter den Stammdaten aufgeführt. Die UUID lässt sich über die Einfache Suche und die Expertensuche eingeben (suchen).
+
 
 ## Entitätstypen
 
@@ -221,6 +225,44 @@ gesetzt ist und blendet das `a`-Element sonst aus.
 * Hinweis auf Wikidata LookUp
 
 #### Entität anlegen
+
+Entitäten können von allen Nutzer\_innen angelegt werden, die über die Rechte als Editor\_in oder Administrator\_in verfügen. 
+Jede neu angelegte Entität erhält eine UUID. Die UUID ist eine automatisch generierte Zeichenfolge, die die Entität eindeutig und persistent identifiziert. Anhand der UUID lässt sich die Entität also unabhängig von Veränderungen in den Feldern Titel/Name und die Entitätsnummer (im Falle von Medien) immer finden. Sie wird auf der Entitätsseite unter den Stammdaten aufgeführt und kann sowohl über die _Einfache Suche_ als auch die _Expertensuche_ eingegeben werden.
+
+Um eine Entität anzulegen, muss unter "Create Entity" der entsprechende Entitätstyp ausgewählt werden, für den der neue Eintrag erzeugt werden soll. Anschließend öffnet sich im zentralen Bildschirmbereich die Eingabemaske,in die nun die Einträge vorgenommen werden. 
+
+
+
+#### Entität bearbeiten
+
+Eine bereits bestehende Entität kann bearbeitet, indem auf der Ansichtsseite der Entität das Symbol des Pen-Button aktiviert wird, und die Eingabemaske erscheint.
+
+
+##  Eingabemasken der Entitätstypen
+
+<br/>![Werk-Anlegen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/werk-anl.png)<br/>
+*Eingabemaske zur Bearbeitung einer bereits existierenden Entität vom Typ ‚Werk‘.*
+
+### Allgemeine Felder
+
+  **Titel / Name**<br/>
+Das Feld ‚Titel / Name‘ identifiziert die Entität eindeutig im System.
+Ein Name kann so nicht zweimal in der Datenbank auftauchen.
+
+  **Titelzusatz / Namensergänzung**<br/>
+Für den Fall, dass der exakte Titel / Name bereits vorhanden ist (und es sich nicht um dasselbe Werk handelt), müssen Sie einen Namenszusatz festlegen. Der Zusatz ist in erster Linie dafür anzulegen, um eine Entität von einer anderen gleichnamigen im System zu unterscheiden. Dieses Feld sollte daher nach einem gleichbleibenden, einheitlichen Schema gefüllt werden, welches sich je nach Entitätstyp unterscheidet. Bei einem Werk mit einem besonders häufigen Titel (z.B. "Badende") bietet sich an, den Namen des Künstlers und, falls nötig, den Ort der Institution in den Titelzusatz einzugeben. Der Zusatz erscheint dann in Klammern hinter dem Titel.
+
+  **Synonyme**<br/>
+Hier können Abkürzungen oder weitere Variationen des Titels/Namens und
+Übersetzungen eingetragen werden.
+Tipp: Wenn Sie die Entität unter einem anderen Namen in KOR gefunden haben
+als in der vorliegenden Literatur angegeben, können Sie an dieser Stelle den Namen aus der
+Literatur eintragen.
+
+  **Weitere Eigenschaften**<br/>
+Hier können weitere Informationen eingefügt werden, welche nicht in den übrigen Feldern berücksichtigt werden. Die Eingaben sind über die ‚Einfache Suche‘ und die ‚Expertensuche‘ recherchierbar. Es können beliebig viele ‚Weitere Eigenschaften‘ hinzugefügt werden. Eine ‚Weitere Eigenschaft‘ besteht aus:
+  * **Bezeichner** ‚Bezeichner‘ meint den Namen des auszufüllenden Feldes und bezeichnet die Art der einzutragenden Information (Bei einer Entität vom Typ ‚Person‘ könnte so z.B. ein weiteres Feld mit dem Namen „Schuhgröße“ erstellt werden, wobei „Schuhgröße“ dann der ‚Bezeichner‘ wäre.).
+  * **Wert** Hier wird die suchbare Information eingetragen (Im Falle des o.g. Beispiels könnte hier dann z.B. „45“ stehen.).
 
 ### Beziehungen
 
@@ -433,17 +475,6 @@ sich daraufhin die Eingabemaske. <br/>
 
 <br/>![Entität-Anlegen-Menü](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/ea-ent-menu.png)<br/>
 
-Bevor eine neue Entität angelegt wird, sollte über eine Suche geprüft werden,
-ob die Entität bereits vorhanden ist. Da die Bezeichnungen variieren können,
-ist es eventuell notwendig, die Suche nicht über Begriffe aus dem vorliegenden
-Titel/Namen zu gestalten. Insbesondere bei Werktiteln, aber auch bei anderen
-Entitäten, ist es möglich, dass mehrere Bezeichnungen existieren. Zwar können
-über eine Liste von Synonymen diese Titel in KOR eingetragen werden; aber möglicherweise sind in
-einer bestehenden Entität nicht alle möglichen Synonyme eingetragen.
-
-**Entität bearbeiten**<br/>
-Um eine bereits bestehende Entität zu bearbeiten, klicken Sie auf der Ansichtsseite
-der Entität auf das Symbol ![Pen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-pen.png). Daraufhin erscheint die Eingabemaske der Entität.
 
 **Verknüpfungen erstellen**<br/>
 In der Ansicht einer Entität als Nutzer A können Sie durch das Klicken auf das Symbol ![Plus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png)
