@@ -39,7 +39,68 @@ Alle weitere Schaltflächen werden im Leitfaden im Zusammenhang mit den Funktion
   * Über das Symbol ![Zwischenablage-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-map-on.png) lässt sich die Entität in der Zwischenablage speichern.
   * Das Symbol ![Entity-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-entity.png) dient zur Markierung einer Entität als ‚Aktuelle Entität‘.
 
-## Die Struktur der Datenbank anlegen
+## Die Datenbank anlegen und grundlegend konfigurieren
+
+# Administration
+
+Nutzer*innen, die über die Rechte ‚Verwaltung von globalen Gruppen‘, ‚Anlegen und ändern von Relationen‘, ‚Verwaltung von Entitätstypen‘ und ‚Admin‘ verfügen, sehen den Navigationspunkt „Administration“ und – je nach konkretem Benutzerrecht – weitere Unterpunkte. Hierüber lässt sich das generelle Verhalten von ConedaKOR, aber auch das Schema der verfügbaren Entitätstypen und Relationen festlegen.
+
+## Allgemein
+
+Die allgemeinen Einstellungen sind in vier Kategorien eingeteilt:
+
+Unter **Seitenbetreiber** finden sich Optionen zum Branding der Installation:
+
+* _Name_: Der Name der Institution oder Person, die für diese Installation und
+  deren Inhalte verantwortlich ist.
+* _Mailadresse_: Diese Adresse wird vom System als Absenderadresse verwendet und
+  dient außerdem als Zieladresse für den Navigationspunkt „Einen Fehler melden“.
+* _Text für die Nutzungsbedingungen_ legt den Inhalt der Seite fest, die über
+  den Navigationspunkt „Nutzungsbedingungen“ erreichbar ist.
+* _Text für das Impressum_ legt den Inhalt der Seite fest, die über
+  den Navigationspunkt „Impressum / Datenschutzerklärung“ erreichbar ist.
+
+Unter **Server** muss die exakte URL angegeben werden, unter der diese
+Installation betrieben wird:
+
+* für _Protokoll_ ist zwischen ‚http‘ und ‚https‘ zu wählen.
+* _Server_ entspricht dem DNS Namen der Installation.
+* der _Port_ ergibt sich üblicherweise aus dem Protokoll (‚http -> 80‘,
+ ‚https -> 443‘), davon kann aber auch abgewichen werden.
+
+Unter *Anwendung* kann das Verhalten von ConedaKOR angepasst werden:
+
+* die _Voreingestellte Sprache_ wird für Besucher*innen ohne Anmeldung und neue
+  Benutzer*innen angewendet.
+* nach erfolgreicher Anmeldung wird der Benutzer*innen auf die
+  _Standardseite nach dem Login_ weitergeleitet. Der/die Benutzer*in hat in seinen/ ihren
+  Profileinstellungen die Möglichkeit dies zu ändern.
+* _Maximale Größe für Download von Gruppen im Vordergrund in MB_: Gruppen aller
+  Art lassen sich als Zip-Datei herunterladen. Erreicht die voraussichtliche
+  größe der Datei diesen Wert, so wird sie im Hintergrund erzeugt und der
+  Benutzer erhält eine Email, wenn die Datei bereit steht.
+* die _Maximale Dateigröße für Uploads_ legt fest, welche Größe hochgeladene
+  Medien maximal haben dürfen.
+* über _Anzahl der vorgehaltenen aktuellen Entitäten_ kann die Länge der Historie
+  der aktuellen Entitäten im Sitzungsbereich angepasst werden.
+* _Primäre Verknüpfungen_ und _Sekundäre Verknüpfungen_ bilden gemeinsam die
+  Beschriftung von Medien in Galerie-Ansichten (etwa unter „Neue Einträge“). Die
+  über diese Relationen Verknüpften Entitäten werden unter dem Medium angezeigt.
+* über _Titel der Willkommensseite_ und _Text der Willkommensseite_ lässt sich
+  der Begrüßungstext der Willkommensseite ändern.
+
+Unter *Hilfe* können für einzelne Seiten von ConedaKOR individuelle Hilfetexte
+eingebunden werden. Diese Hilfe ist für Benutzer*innen über das ‚Fragezeichen‘ in der
+oberen rechten Ecke erreichbar.
+
+* wenn _Genereller Hilftetext (/static/help)_ befüllt wird, wird ein
+  zusätzlicher Navigationspunkt „Hilfe“ eingeblendet, der zu einer Seite mit
+  diesem Inhalt führt.
+* die anderen Punkte sind sind nach der jeweiligen Seite benannt.
+
+---
+
+## Die Struktur der Daten anlegen und Daten eingeben
 
 ### Strukturelemente
 
@@ -61,6 +122,115 @@ Mit dem Entitätstyp werden in CondeaKOR die Entitäten typisiert. Das Verhältn
 
 * Grundlegened
 
+**Entitätsnummer**<br/>
+KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des ‚Mediums‘ angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/blaze/#entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zu der entsprechenden Entität ohne die Suchmaske bemühen zu müssen.
+
+**UUID**<br/>
+Die UUID ist eine automatisch generierte Zeichenfolge, welche die Entität eindeutig identifiziert. Diese wird einmalig vergeben und bleibt persistent, die Entität lässt sich also unabhängig von Veränderungen in Titel/Name und Entitätsnummer über die UUID immer finden. Die UUID wird auf der Entitätsseite unter den Stammdaten aufgeführt. Die UUID lässt sich über die Einfache Suche und die Expertensuche eingeben (suchen).
+
+## Entitätstypen
+
+Hier lassen sich die verfügbaren Entitätstypen anlegen und verwalten.
+
+Analog zum vorherigen Abschnitt, können neue Entitätstypen über
+![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif)
+angelegt werden, über
+![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) kann ein Typ bearbeitet und mit
+![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif)
+kann er gelöscht werden. Mit
+![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/three_bars.gif)
+lassen sich für einen Typ spezielle [Felder definieren](#felder-definieren)
+und mit
+![Globe](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/globe.gif)
+können [HTML-Generatoren](#generatoren-definieren) angelegt werden.
+
+Der Medium-Typ ist Bestandteil jeder ConedaKOR Installation und kann nicht
+gelöscht werden. Er kann aber zum Beispiel umbenannt werden.
+
+Ein Entitätstyp legt jeweils einen _Name_ und einen _Name im Plural_ fest. Die
+_Beschreibung_ ist optional und dient nur der Orientierung des Admins. Über
+_Tagging_ lässt sich festlegen, ob der Entitätstyp über ein spezielles Recht von
+Benutzern getaggt werden können. Hierzu sind dann keine Rechte zum Bearbeiten
+notwendig. Weiterhin können die _Voreingestellte Bezeichnung für Datierungen_
+und die Feldbeschriftungen für den Namen und den eindeutigen Namen der Entitäten
+gesetzt werden.
+
+**[Ab Version 3.0.0]** lassen sich weitere Parameter pro Entitätstyp einstellen: Über ‚Schema‘ und ‚Schema Url‘ kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Typen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Wenn ein oder mehrere ‚Stammtypen‘ angegeben werden, kann eine Hierarchie von Entitätstypen erzeugt werden, diese Struktur wird dann über die Schnittstellen mit ausgegeben. Dabei können Entitätstypen als ‚abstrakt‘ festgelegt werden, wodurch dazu keine Entitäten angelegt werden können, und sie reine hierarchische Bindeglieder darstellen.
+
+### Felder definieren
+
+Für einen Entitätstyp lassen sich beliebig viele Felder anlegen, die dann im
+Formular beim Anlegen und Ändern von zugehörigen Entitäten sichtbar werden.
+
+Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
+![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
+![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
+und
+![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
+
+Die Felder haben einen _Typ_, der einschränkt, welche Werte später bei der
+Eingabe zugelassen werden. Im Fall von „Regex“ kann in einem zusätzlichen Feld
+der [Reguläre Ausdruck](https://rubular.com/) zur Validierung angegeben werden.
+„String“ validiert die Eingabe nicht. 
+
+Der _Name_ des Feldes muss aus Kleinbuchstaben und Unterstrichen gebildet
+sein. Über _Attributname bei Entität_, _Anzeige im Bearbeitenformular_ und
+_Anzeige im Suchformular_ kann die Anzeige des Feldnamens auf der Entitätsseite,
+dem Bearbeitenformular und dem Suchformulmar angepasst werden. Ist _Bei Entität
+anzeigen_ nicht angewählt, wird das Feld und der Wert nicht auf der
+Entitätsseite angezeigt. Das Feld wird dort ohnehin nur angezeigt, wenn ein Wert
+dafür bei der jeweilige Entität eingegeben worden ist. Ein Feld kann als
+_Identifier_ gekennzeichnet werden, wodurch Entitäten mit dem jeweiligen
+Feldwert über ‚/resolve/<Feldname>/<Feldwert>‘ auflösbar sind: Eine Entität
+„Leonardo“ vom Typ „Person" mit Identifier-Feld „gnd_id“ und Wert „118640445“
+wäre beispielsweise über ‚/resolve/gnd_id/118640445‘ auffindbar.
+
+### Generatoren definieren
+
+Generatoren sind eine Möglichkeit, die Werte der Entitäten in Links und andere
+HTML-Snippets umzuwandeln. Damit ist es etwa möglich, den Wert im Feld „gnd_id“
+als Link zum jeweiligen Eintrag bei der Deutschen Nationalbibliothek anzuzeigen,
+zum Beispiel ‚http://d-nb.info/gnd/118640445‘.
+
+Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
+![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
+![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
+und
+![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
+
+Ein Generator besteht aus einem _Name_, der wieder aus Kleinbuchstaben und Unterstrichen bestehen muss, und einer _Generatorvorschrift_. Hier wird eine HTML-Vorlage angegeben, die mit Platzhaltern versehen werden kann. Um bei obigem Beispiel zu bleiben:
+
+```html
+<a
+  ng-if="entity.dataset.gnd_id"
+  href='http://d-nb.info/gnd/{{entity.dataset.gnd_id}}'
+  target='_blank'
+>» Gemeinsame Normdatei</a>
+```
+
+Mit ``{{entity.dataset.<Feldname>}}`` kann also ein spezieller Feldwert
+eingesetzt werden. Das HTML-Attribut ``ng-if`` prüft zunächst, ob der Feldwert
+gesetzt ist und blendet das `a`-Element sonst aus.
+
+**[Ab Version 4.0]** gilt hierfür folgendes Format:
+
+```html
+<a if={entity.dataset.wikidata_id} 
+   href='https://www.wikidata.org/wiki/{entity.dataset.wikidata_id}'   
+   target='_blank'
+>» Wikidata</a>
+```
+
+**[Ab Version 4.0.1]** gilt hierfür folgendes Format:
+
+```html
+<% if (entity.dataset.wikidata_id) { %>
+   <a href="https://www.wikidata.org/wiki/<%= entity.dataset.wikidata_id %>" target="_blank">» Wikidata</a>
+<% } %>
+```
+
+
+
 * Normdaten 
 
 * Hinweis auf Wikidata LookUp
@@ -77,10 +247,27 @@ Die Beziehungen sind stets reversiv, das bedeutet die Verknüpfung der Entität 
 
 #### Beziehungen anlegen
 
+## Relationen
+
+Hier lassen sich die verfügbaren Relationen anlegen und verwalten.
+
+Über
+![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif)
+kann eine weitere Relation angelegt werden, über
+![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) kann eine Relation bearbeitet und über die Funktion
+![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif) gelöscht werden.
+
+Eine Relation legt jeweils einen _Namen_ und die entsprechende _Umkehrung_ fest,
+also beispielsweise „hat geschaffen“ und „wurde geschaffen von“ sowie die beiden
+Entitätstypen auf der jeweiligen Seite der Relation, in diesem Beispiel
+vermutlich „Person“ und „Werk“. Wenn mehrere Entitätstypen auf einer der beiden
+Seiten einsetzbar sein sollen, müssen mehrere, gleichnamige Relationen angelegt
+werden.
+
+**[Ab Version 3.0.0]** lassen sich weitere Parameter pro Relation einstellen: Über ‚Schema‘ kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Relationen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Es ist nur noch ein Entitätstyp je Seite der Relation festlegbar. Sollen mehrere Kombinationen möglich sein, müssen zusätzliche (gleichnamige) Relationen angelegt werden. Über ‚Stammtyp‘ lässt sich eine Hierarchie zwischen den Relationen festlegen, die über die Schnittstellen mit ausgegeben wird. Dabei ist darauf zu achten, dass die vom Stammtyp bereits eingeschränkte Kombinationen von erlaubten Entitätstypen durch die Relation nicht erweitert werden darf. Somit spielt die Hierarchie der Relationen mit der der Entitätstypen zusammen, siehe nächster Abschnitt.
 
 
-
-
+## In der Datenbank recherchieren
 
 
 # Bildrecherche
@@ -147,11 +334,7 @@ Die ‚Medien‘ selbst sind nicht eigenständig, sondern über mit ihnen verkn�
 <br/>![Medium-Suche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/suche-reni-medium.png)<br/>
 *In den Suchergebnissen angezeigten Entitäten zugehörige Abbildungen – ‚Medien‘ – (siehe Markierung) dienen als direkter Link zu der jeweiligen Bilddatei, nicht zu der entsprechend als Suchergebnis gelisteten Entität.*
 
-**Entitätsnummer**<br/>
-KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des ‚Mediums‘ angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/blaze/#entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zu der entsprechenden Entität ohne die Suchmaske bemühen zu müssen.
 
-**UUID**<br/>
-Die UUID ist eine automatisch generierte Zeichenfolge, welche die Entität eindeutig identifiziert. Diese wird einmalig vergeben und bleibt persistent, die Entität lässt sich also unabhängig von Veränderungen in Titel/Name und Entitätsnummer über die UUID immer finden. Die UUID wird auf der Entitätsseite unter den Stammdaten aufgeführt. Die UUID lässt sich über die Einfache Suche und die Expertensuche eingeben (suchen).
 
 ## Navigieren durch das System
 
@@ -602,182 +785,7 @@ Des Weiteren besteht über die Zwischenablage die Möglichkeit, Entitäten, welc
 dem selben Gegenstand angelegt wurden, zu einer einzigen Entität zusammenzuführen. Diese Operation
 nennt sich ‚verschmelzen‘.
 
-# Administration
 
-Nutzer*innen, die über die Rechte ‚Verwaltung von globalen Gruppen‘, ‚Anlegen und ändern von Relationen‘, ‚Verwaltung von Entitätstypen‘ und ‚Admin‘ verfügen, sehen den Navigationspunkt „Administration“ und – je nach konkretem Benutzerrecht – weitere Unterpunkte. Hierüber lässt sich das generelle Verhalten von ConedaKOR, aber auch das Schema der verfügbaren Entitätstypen und Relationen festlegen.
-
-## Allgemein
-
-Die allgemeinen Einstellungen sind in vier Kategorien eingeteilt:
-
-Unter **Seitenbetreiber** finden sich Optionen zum Branding der Installation:
-
-* _Name_: Der Name der Institution oder Person, die für diese Installation und
-  deren Inhalte verantwortlich ist.
-* _Mailadresse_: Diese Adresse wird vom System als Absenderadresse verwendet und
-  dient außerdem als Zieladresse für den Navigationspunkt „Einen Fehler melden“.
-* _Text für die Nutzungsbedingungen_ legt den Inhalt der Seite fest, die über
-  den Navigationspunkt „Nutzungsbedingungen“ erreichbar ist.
-* _Text für das Impressum_ legt den Inhalt der Seite fest, die über
-  den Navigationspunkt „Impressum / Datenschutzerklärung“ erreichbar ist.
-
-Unter **Server** muss die exakte URL angegeben werden, unter der diese
-Installation betrieben wird:
-
-* für _Protokoll_ ist zwischen ‚http‘ und ‚https‘ zu wählen.
-* _Server_ entspricht dem DNS Namen der Installation.
-* der _Port_ ergibt sich üblicherweise aus dem Protokoll (‚http -> 80‘,
- ‚https -> 443‘), davon kann aber auch abgewichen werden.
-
-Unter *Anwendung* kann das Verhalten von ConedaKOR angepasst werden:
-
-* die _Voreingestellte Sprache_ wird für Besucher*innen ohne Anmeldung und neue
-  Benutzer*innen angewendet.
-* nach erfolgreicher Anmeldung wird der Benutzer*innen auf die
-  _Standardseite nach dem Login_ weitergeleitet. Der/die Benutzer*in hat in seinen/ ihren
-  Profileinstellungen die Möglichkeit dies zu ändern.
-* _Maximale Größe für Download von Gruppen im Vordergrund in MB_: Gruppen aller
-  Art lassen sich als Zip-Datei herunterladen. Erreicht die voraussichtliche
-  größe der Datei diesen Wert, so wird sie im Hintergrund erzeugt und der
-  Benutzer erhält eine Email, wenn die Datei bereit steht.
-* die _Maximale Dateigröße für Uploads_ legt fest, welche Größe hochgeladene
-  Medien maximal haben dürfen.
-* über _Anzahl der vorgehaltenen aktuellen Entitäten_ kann die Länge der Historie
-  der aktuellen Entitäten im Sitzungsbereich angepasst werden.
-* _Primäre Verknüpfungen_ und _Sekundäre Verknüpfungen_ bilden gemeinsam die
-  Beschriftung von Medien in Galerie-Ansichten (etwa unter „Neue Einträge“). Die
-  über diese Relationen Verknüpften Entitäten werden unter dem Medium angezeigt.
-* über _Titel der Willkommensseite_ und _Text der Willkommensseite_ lässt sich
-  der Begrüßungstext der Willkommensseite ändern.
-
-Unter *Hilfe* können für einzelne Seiten von ConedaKOR individuelle Hilfetexte
-eingebunden werden. Diese Hilfe ist für Benutzer*innen über das ‚Fragezeichen‘ in der
-oberen rechten Ecke erreichbar.
-
-* wenn _Genereller Hilftetext (/static/help)_ befüllt wird, wird ein
-  zusätzlicher Navigationspunkt „Hilfe“ eingeblendet, der zu einer Seite mit
-  diesem Inhalt führt.
-* die anderen Punkte sind sind nach der jeweiligen Seite benannt.
-
-## Relationen
-
-Hier lassen sich die verfügbaren Relationen anlegen und verwalten.
-
-Über
-![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif)
-kann eine weitere Relation angelegt werden, über
-![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) kann eine Relation bearbeitet und über die Funktion
-![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif) gelöscht werden.
-
-Eine Relation legt jeweils einen _Namen_ und die entsprechende _Umkehrung_ fest,
-also beispielsweise „hat geschaffen“ und „wurde geschaffen von“ sowie die beiden
-Entitätstypen auf der jeweiligen Seite der Relation, in diesem Beispiel
-vermutlich „Person“ und „Werk“. Wenn mehrere Entitätstypen auf einer der beiden
-Seiten einsetzbar sein sollen, müssen mehrere, gleichnamige Relationen angelegt
-werden.
-
-**[Ab Version 3.0.0]** lassen sich weitere Parameter pro Relation einstellen: Über ‚Schema‘ kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Relationen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Es ist nur noch ein Entitätstyp je Seite der Relation festlegbar. Sollen mehrere Kombinationen möglich sein, müssen zusätzliche (gleichnamige) Relationen angelegt werden. Über ‚Stammtyp‘ lässt sich eine Hierarchie zwischen den Relationen festlegen, die über die Schnittstellen mit ausgegeben wird. Dabei ist darauf zu achten, dass die vom Stammtyp bereits eingeschränkte Kombinationen von erlaubten Entitätstypen durch die Relation nicht erweitert werden darf. Somit spielt die Hierarchie der Relationen mit der der Entitätstypen zusammen, siehe nächster Abschnitt.
-
-## Entitätstypen
-
-Hier lassen sich die verfügbaren Entitätstypen anlegen und verwalten.
-
-Analog zum vorherigen Abschnitt, können neue Entitätstypen über
-![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif)
-angelegt werden, über
-![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) kann ein Typ bearbeitet und mit
-![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif)
-kann er gelöscht werden. Mit
-![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/three_bars.gif)
-lassen sich für einen Typ spezielle [Felder definieren](#felder-definieren)
-und mit
-![Globe](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/globe.gif)
-können [HTML-Generatoren](#generatoren-definieren) angelegt werden.
-
-Der Medium-Typ ist Bestandteil jeder ConedaKOR Installation und kann nicht
-gelöscht werden. Er kann aber zum Beispiel umbenannt werden.
-
-Ein Entitätstyp legt jeweils einen _Name_ und einen _Name im Plural_ fest. Die
-_Beschreibung_ ist optional und dient nur der Orientierung des Admins. Über
-_Tagging_ lässt sich festlegen, ob der Entitätstyp über ein spezielles Recht von
-Benutzern getaggt werden können. Hierzu sind dann keine Rechte zum Bearbeiten
-notwendig. Weiterhin können die _Voreingestellte Bezeichnung für Datierungen_
-und die Feldbeschriftungen für den Namen und den eindeutigen Namen der Entitäten
-gesetzt werden.
-
-**[Ab Version 3.0.0]** lassen sich weitere Parameter pro Entitätstyp einstellen: Über ‚Schema‘ und ‚Schema Url‘ kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Typen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Wenn ein oder mehrere ‚Stammtypen‘ angegeben werden, kann eine Hierarchie von Entitätstypen erzeugt werden, diese Struktur wird dann über die Schnittstellen mit ausgegeben. Dabei können Entitätstypen als ‚abstrakt‘ festgelegt werden, wodurch dazu keine Entitäten angelegt werden können, und sie reine hierarchische Bindeglieder darstellen.
-
-### Felder definieren
-
-Für einen Entitätstyp lassen sich beliebig viele Felder anlegen, die dann im
-Formular beim Anlegen und Ändern von zugehörigen Entitäten sichtbar werden.
-
-Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
-![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
-![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
-und
-![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
-
-Die Felder haben einen _Typ_, der einschränkt, welche Werte später bei der
-Eingabe zugelassen werden. Im Fall von „Regex“ kann in einem zusätzlichen Feld
-der [Reguläre Ausdruck](https://rubular.com/) zur Validierung angegeben werden.
-„String“ validiert die Eingabe nicht. 
-
-Der _Name_ des Feldes muss aus Kleinbuchstaben und Unterstrichen gebildet
-sein. Über _Attributname bei Entität_, _Anzeige im Bearbeitenformular_ und
-_Anzeige im Suchformular_ kann die Anzeige des Feldnamens auf der Entitätsseite,
-dem Bearbeitenformular und dem Suchformulmar angepasst werden. Ist _Bei Entität
-anzeigen_ nicht angewählt, wird das Feld und der Wert nicht auf der
-Entitätsseite angezeigt. Das Feld wird dort ohnehin nur angezeigt, wenn ein Wert
-dafür bei der jeweilige Entität eingegeben worden ist. Ein Feld kann als
-_Identifier_ gekennzeichnet werden, wodurch Entitäten mit dem jeweiligen
-Feldwert über ‚/resolve/<Feldname>/<Feldwert>‘ auflösbar sind: Eine Entität
-„Leonardo“ vom Typ „Person" mit Identifier-Feld „gnd_id“ und Wert „118640445“
-wäre beispielsweise über ‚/resolve/gnd_id/118640445‘ auffindbar.
-
-### Generatoren definieren
-
-Generatoren sind eine Möglichkeit, die Werte der Entitäten in Links und andere
-HTML-Snippets umzuwandeln. Damit ist es etwa möglich, den Wert im Feld „gnd_id“
-als Link zum jeweiligen Eintrag bei der Deutschen Nationalbibliothek anzuzeigen,
-zum Beispiel ‚http://d-nb.info/gnd/118640445‘.
-
-Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
-![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
-![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
-und
-![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
-
-Ein Generator besteht aus einem _Name_, der wieder aus Kleinbuchstaben und Unterstrichen bestehen muss, und einer _Generatorvorschrift_. Hier wird eine HTML-Vorlage angegeben, die mit Platzhaltern versehen werden kann. Um bei obigem Beispiel zu bleiben:
-
-```html
-<a
-  ng-if="entity.dataset.gnd_id"
-  href='http://d-nb.info/gnd/{{entity.dataset.gnd_id}}'
-  target='_blank'
->» Gemeinsame Normdatei</a>
-```
-
-Mit ``{{entity.dataset.<Feldname>}}`` kann also ein spezieller Feldwert
-eingesetzt werden. Das HTML-Attribut ``ng-if`` prüft zunächst, ob der Feldwert
-gesetzt ist und blendet das `a`-Element sonst aus.
-
-**[Ab Version 4.0]** gilt hierfür folgendes Format:
-
-```html
-<a if={entity.dataset.wikidata_id} 
-   href='https://www.wikidata.org/wiki/{entity.dataset.wikidata_id}'   
-   target='_blank'
->» Wikidata</a>
-```
-
-**[Ab Version 4.0.1]** gilt hierfür folgendes Format:
-
-```html
-<% if (entity.dataset.wikidata_id) { %>
-   <a href="https://www.wikidata.org/wiki/<%= entity.dataset.wikidata_id %>" target="_blank">» Wikidata</a>
-<% } %>
-```
 
 
 
