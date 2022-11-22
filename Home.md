@@ -2,7 +2,7 @@
 
 ## Zielgruppe des Leitfadens
 
-Dieser Leitfaden richtet sich an Nutzer_innen, die ihre Daten mit der Software ConedaKOR erfassen, verwalten und speichern möchten. CondeaKOR erlaubt ein granulares Rechtemanagment, das zwischen der Administration, dem Eingeben und Editieren von weiteren Datensätzen sowie schließlich der Suche in der Datenbank unterscheidet.
+Dieser Leitfaden richtet sich an Nutzer_innen, die ihre Daten mit der Software ConedaKOR erfassen, verwalten und speichern möchten. CondeaKOR erlaubt ein granulares Rechtemanagment, das zwischen der Administration, dem Eingeben und Editieren von weiteren Datensätzen sowie schließlich der Suche in der Datenbank unterscheidet. Diese Rollen werden als _Administrator\_in_, _Editor\_in_ und _Nutzer\_in_ bezeichnet.
 
 Eine erste Übersicht zu Struktur und Funktionen von ConedaKOR bieten außerdem diese Videos:
 
@@ -10,7 +10,7 @@ Eine erste Übersicht zu Struktur und Funktionen von ConedaKOR bieten außerdem 
 * [LINK]() B
 * [LINK]() C
 
-Um ConedaKOR zunächst einmal auszuprobieren, bietet sich ein Betrieb in einem Dockercontainer und nur für einen Single-Account an. Dies wird im Video &A erläutert. Für den regulären Betrieb mit mehreren Nutzer-Accounts ist jedoch die Installation notwendig. Sie wird in der [Dokumentation für $Admins]() erläutert.
+Um ConedaKOR zunächst einmal auszuprobieren, bietet sich ein Betrieb in einem Dockercontainer und nur für einen Single-Account an. Dies wird im Video &A erläutert. Für den regulären Betrieb mit mehreren Nutzer-Accounts ist jedoch die Installation notwendig. Sie wird in der [Dokumentation für $Admins]() erläutert und erfordert gewisse Grundkenntnisse in &&&&&&.
 
 ## Was ist die Idee von ConedaKOR?
 
@@ -19,6 +19,12 @@ ConedaKOR ist eine Software für die Archivierung, Verwaltung und Recherche von 
 Dank dieser Struktur kann sehr einfach z.B. zwischen einem Objekt als eine Entität eines Typs und z.B. den verschiedenen Abbildungen dieses Objekts als Entitäten eines weiteren Typs unterschieden werden. Ebenso können ein Konzept (z.B. ein Theaterstück, ein Typus, ein Motiv) und seine Realisierungen (Aufführungen eines Theaterstücks, Belegexemplare eines Typus, Anwendung des Motivs in einer Geschichte, einem Bild) getrennt angelegt und verwaltet werden. Die Entitäten werden dann mit einer Beziehung so verbunden, dass ihr Zusammenhang klar wird (etwa: B zeigt A, B gehört dem Typ A an; B ist Teil von A). Durch die Hinzunahme weiterer Entitäten und Entitätstypen entsteht so ein Geflecht aus Beziehungen, das nicht nur Informationen zur einzelnen Entität liefert, sondern auch ein interaktives Navigieren durch die Datenbank ermöglicht. Die Datenbank ConedaKOR basiert also auf einem System virtueller Entitäten, die durch Relationen miteinander verbunden sind.
 
 Im Graphmodell von ConedaKOR sind diese Entitäten und Relationen typisiert, d. h. übergeordneten Typen zugeordnet. Dadurch können die möglichen Verknüpfungen im Graphen so gesteuert werden, dass keine unlogischen, fehlerhaften Angaben die spätere Nutzung erschweren. Dank weiterer freier Attribute können die Entitäten, mit zusätzlichen Informationen angereichert werden. Auch die Referenzierung auf kontrollierte Vokabulare, Normdaten oder Wikidata ist möglich (Video $C).
+
+### Zur Geschichte der Software und ihren besonderen Stärken
+
+ConedaKOR ist anfänglich aus einem konkreten Anwendungsfall, der Organisation der Bilddatenbank des kunstgeschichtlichen Instituts der Goethe Universität Frankfurt, heraus entwickelt worden. Anschließend wurde die Software auch von anderen Institute der Kunstgeschichte und benachbarten Fachdisziplinen eingesetzt. ConedaKOR ist dabei aber keine Datenbanklösung für die Kunstgeschichte, sondern eine Software mit der ganz unabhängig vom Inhalt und der Fachrichtung Daten erfasst und verwaltet werden können. Besonders gut unterstützt ConedaKOR erstens die Verwaltung von Daten, zu denen es Abbildungen (oft mehr als eine) gibt, und zweitens die Verwendung von Normdaten, die Einbeziehung von Schemata und die Interaktion mit Wikidata.
+
+Für Projekte, in denen es besonders auch um die Arbeit mit Abbildungen geht, bietet ein Blick in den speziell für das kunstgeschichtliche Institut Frankfurt entwickelten [Leitfaden]() weitere Anregung zur Konfifuration von ConedaKOR und der Datenmodellierung.
 
 ## Erste Orientierung GUI und Grundfunktionen
 
@@ -103,38 +109,13 @@ Entitäten sind die Träger von Informationen, die auf zweierlei Art und Weise a
 
 Mit dem Entitätstyp werden in CondeaKOR die Entitäten typisiert. Das Verhältnis zwischen Entitätstyp und Entität entspricht somit dem einer Formatvorlage und dem konkreten Text. 
 
-Jede Entität 
+#### Einen Entitätstyp anlegen
 
-#### Entitätstyp anlegen
-
-Nur Nutzer\_innen, die über Adminsrechte verfügen, können Entitätstypen anlegen, verändern und löschen. Sie finden am linken Bildschirmrand unter der Überschrift _Create_.
-Entitäten könen dagegen auch von –Editor\_innen_ eingegeben werden.
-
-* Grundlegened
-
-<!--**Entitätsnummer**<br/>
-KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des ‚Mediums‘ angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/blaze/#entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zu der entsprechenden Entität ohne die Suchmaske bemühen zu müssen.-->
+Nur Nutzer\_innen, die über Adminsrechte verfügen, können Entitätstypen anlegen, verändern und löschen. Am linken Bildschirmrand unter der Überschrift _Create_ finden sich Funktionen zum Anlegen und Verwalten der Entitätstypen. ConedaKOR bietet per _default_ bereits den Entitätstyp _medium_ an, mit denen die Verwaltung von Abbildungen (etwa zu einem Werk, einem Objekt einem Konzept) unterstützt wird. Diser Typ kann nicht gelöscht, aber umbenannt werden. Im zentralen Bildschirmbereich öffnet sich ein Fenster, das alle für die Datenbank erzeugten Entitätstypen auflistet (zu Beginn findet sich hier nur _medium_). Über das Icon ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif) kann ein Formular zum Anlegen eines neuen Entitätstyps aufgerufen werden. Mit dem Icon ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) kann ein vorhandener Typ bearbeitet und mit ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif) gelöscht werden. 
+Die Icons ![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/three_bars.gif)
+und ![Globe](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/globe.gif) ermöglichen die Erweiterung um weitere Felder und Funktionen, wie es weiter unten unter [Felder definieren] beschrieben ist.
 
 
-
-## Entitätstypen
-
-Hier lassen sich die verfügbaren Entitätstypen anlegen und verwalten.
-
-Analog zum vorherigen Abschnitt, können neue Entitätstypen über
-![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif)
-angelegt werden, über
-![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) kann ein Typ bearbeitet und mit
-![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif)
-kann er gelöscht werden. Mit
-![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/three_bars.gif)
-lassen sich für einen Typ spezielle [Felder definieren](#felder-definieren)
-und mit
-![Globe](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/globe.gif)
-können [HTML-Generatoren](#generatoren-definieren) angelegt werden.
-
-Der Medium-Typ ist Bestandteil jeder ConedaKOR Installation und kann nicht
-gelöscht werden. Er kann aber zum Beispiel umbenannt werden.
 
 Ein Entitätstyp legt jeweils einen _Name_ und einen _Name im Plural_ fest. Die
 _Beschreibung_ ist optional und dient nur der Orientierung des Admins. Über
@@ -145,6 +126,12 @@ und die Feldbeschriftungen für den Namen und den eindeutigen Namen der Entität
 gesetzt werden.
 
 **[Ab Version 3.0.0]** lassen sich weitere Parameter pro Entitätstyp einstellen: Über ‚Schema‘ und ‚Schema Url‘ kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Typen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Wenn ein oder mehrere ‚Stammtypen‘ angegeben werden, kann eine Hierarchie von Entitätstypen erzeugt werden, diese Struktur wird dann über die Schnittstellen mit ausgegeben. Dabei können Entitätstypen als ‚abstrakt‘ festgelegt werden, wodurch dazu keine Entitäten angelegt werden können, und sie reine hierarchische Bindeglieder darstellen.
+
+
+<!--**Entitätsnummer**<br/>
+KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des ‚Mediums‘ angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/blaze/#entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zu der entsprechenden Entität ohne die Suchmaske bemühen zu müssen.-->
+
+
 
 ### Felder definieren
 
