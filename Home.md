@@ -270,7 +270,7 @@ Die Relationen können zudem untereinander in Hierarchien gegliedert werden, daz
 
 #### Entität anlegen
 
-Entitäten können von allen Editor\_innen angelegt werden, die über die Rechte als Editor\_in oder Administrator\_in verfügen. 
+Entitäten können von allen Editor\_innen angelegt werden. 
 Jede neu angelegte Entität erhält eine UUID. Die UUID ist eine automatisch generierte Zeichenfolge, die die Entität eindeutig und persistent identifiziert. Anhand der UUID lässt sich die Entität also unabhängig von Veränderungen in den Feldern Titel/Name und die Entitätsnummer (im Falle von Medien) immer finden. Sie wird auf der Entitätsseite unter den Stammdaten aufgeführt und kann sowohl über die _Einfache Suche_ als auch die _Expertensuche_ eingegeben werden.
 
 Um eine Entität anzulegen, muss unter "Create Entity" der entsprechende Entitätstyp ausgewählt werden, für den der neue Eintrag erzeugt werden soll. Anschließend öffnet sich im zentralen Bildschirmbereich die Eingabemaske,in die nun die Einträge vorgenommen werden. 
@@ -285,8 +285,6 @@ Eine bereits bestehende Entität kann bearbeitet, indem auf der Ansichtsseite de
 
 ##  Eingabemasken der Entitätstypen
 
-<br/>![Werk-Anlegen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/werk-anl.png)<br/>
-*Eingabemaske zur Bearbeitung einer bereits existierenden Entität vom Typ ‚Werk‘.*
 
 ### Allgemeine Felder
 
@@ -294,21 +292,7 @@ Eine bereits bestehende Entität kann bearbeitet, indem auf der Ansichtsseite de
 Das Feld ‚Titel / Name‘ identifiziert die Entität eindeutig im System.
 Ein Name kann so nicht zweimal in der Datenbank auftauchen.
 
-  **Titelzusatz / Namensergänzung**<br/>
-Für den Fall, dass der exakte Titel / Name bereits vorhanden ist (und es sich nicht um dasselbe Werk handelt), müssen Sie einen Namenszusatz festlegen. Der Zusatz ist in erster Linie dafür anzulegen, um eine Entität von einer anderen gleichnamigen im System zu unterscheiden. Dieses Feld sollte daher nach einem gleichbleibenden, einheitlichen Schema gefüllt werden, welches sich je nach Entitätstyp unterscheidet. Bei einem Werk mit einem besonders häufigen Titel (z.B. "Badende") bietet sich an, den Namen des Künstlers und, falls nötig, den Ort der Institution in den Titelzusatz einzugeben. Der Zusatz erscheint dann in Klammern hinter dem Titel.
-
-  **Synonyme**<br/>
-Hier können Abkürzungen oder weitere Variationen des Titels/Namens und
-Übersetzungen eingetragen werden.
-Tipp: Wenn Sie die Entität unter einem anderen Namen in KOR gefunden haben
-als in der vorliegenden Literatur angegeben, können Sie an dieser Stelle den Namen aus der
-Literatur eintragen.
-
-  **Weitere Eigenschaften**<br/>
-Hier können weitere Informationen eingefügt werden, welche nicht in den übrigen Feldern berücksichtigt werden. Die Eingaben sind über die ‚Einfache Suche‘ und die ‚Expertensuche‘ recherchierbar. Es können beliebig viele ‚Weitere Eigenschaften‘ hinzugefügt werden. Eine ‚Weitere Eigenschaft‘ besteht aus:
-  * **Bezeichner** ‚Bezeichner‘ meint den Namen des auszufüllenden Feldes und bezeichnet die Art der einzutragenden Information (Bei einer Entität vom Typ ‚Person‘ könnte so z.B. ein weiteres Feld mit dem Namen „Schuhgröße“ erstellt werden, wobei „Schuhgröße“ dann der ‚Bezeichner‘ wäre.).
-  * **Wert** Hier wird die suchbare Information eingetragen (Im Falle des o.g. Beispiels könnte hier dann z.B. „45“ stehen.).
-
+* Upload $$
 
 
 ## In der Datenbank recherchieren
@@ -316,7 +300,7 @@ Hier können weitere Informationen eingefügt werden, welche nicht in den übrig
 
 # Bildrecherche
 
-Die Bildrecherche ist der primäre Zweck der Datenbank ConedaKOR. Dabei soll das
+Die Bildrecherche ist der $primäre Zweck der Datenbank ConedaKOR. Dabei soll das
 Bildmaterial zu Gegenständen der kunsthistorischen Wissenschaft mit möglichst
 umfassenden Informationen versehen und in entsprechend nachprüfbarer Weise
 zugänglich gemacht werden. Besonders wichtig ist dabei die Ermöglichung
@@ -337,24 +321,12 @@ Im Suchfeld können beliebig viele Begriffe kombiniert werden.
 Bereits bei der Eingabe des Suchbegriffs wird im Feld darunter dessen Trefferanzahl angezeigt. Jeder gewählte Begriff kann über das ![X-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) wieder entfernt werden, um die Suche zu modifizieren.
 Mit dem Befehl ‚zurücksetzen‘ startet eine neue Suchanfrage. Über das Menüfeld ‚Entitätstyp‘ lässt sich die Ergebnisliste auf einen bestimmten Typ einschränken. Dies bezieht sich nicht auf die Suchbegriffe, sondern dient nur als Filter für die Suchergebnisse.
 
-Die Eingabe „Caravaggio“ und der Typ ‚Alle‘ liefert demnach unter anderem:
+$Change Die Eingabe „Caravaggio“ und der Typ ‚Alle‘ liefert demnach unter anderem:
   * Personen, die im Namen „Caravaggio“ tragen
   * Personen, die als Autor einer Literatur mit Namen „Caravaggio“ auftreten
   * Werke, die von einer Person mit Namen „Caravaggio“ geschaffen wurden
   * Werke, die aus einer Literatur mit Namen „Caravaggio“ stammen
 
-Es empfiehlt sich daher, die Suche durch Begriffe und Entitätsbeschränkung zu
-präzisieren. Die Eingabe der Suchbegriffe „Reni“ und „Susanna“ findet bspw. die
-Person „Guido Reni“, das Werk „Susanna und die zwei Ältesten“ und die Literatur „AK: Guido Reni und
-Europa“. Eine Einschränkung auf ‚Werk‘ würde direkt zur Entitätsseite von
-„Susanna und die zwei Ältesten“ führen.
-
-<br/>![Suche-alle](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/suche-reni.png)<br/>
-*Die ‚Einfache Suche‘ mit zwei miteinander kombinierten Suchbegriffen („reni“ und „susanna“).
-Markiert ist das Menüfeld ‚Entitätstyp‘, in dem in diesem Fall keine Einschränkung vorgenommen wurde.*
-
-<br/>![Suche-werk](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/suche-reni-typ.png)<br/>
-*Die ‚Einfache Suche‘ mit den zwei miteinander kombinierten Suchbegriffen „Reni“ und „Susanna“. Hier wurde, wie markiert, im Menüfeld ‚Entitätstyp‘ die Einschränkung auf den Typ ‚Werk‘ vorgenommen.*
 
 **Zur Suchmaschine:**
   * KOR unterstützt eine ‚Und‘-Suche, eine ‚Oder‘-Suche ist nicht möglich.
@@ -391,7 +363,7 @@ Ansichtseite dieser Entität und sehen wiederum weitere Verknüpfungen.
 
 Die Verknüpfungen bieten neben der reinen Information auch bei der Bildrecherche eine Alternative zu einer Suchanfrage über das Suchmenü. So können bspw. auf der Entitätsseite eines Künstlers alle mit dieser Person verknüpften Werke inklusive der zugehörigen Abbildungen angezeigt werden.
 
-<br/>![Künstler-Navigation](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/kuenstler-nav.png)<br/>
+
 *Auf der Entitätsseite einer Künstler-Person sind unter ‚hat geschaffen‘ alle ihre in der Datenbank verzeichneten Werke zu finden. Durch das Klicken auf das Symbol ![Ausklappen-Knopf](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-ausklappen.png) lassen sich Vorschauansichten der jeweils zu diesen Werken vorhandenen Bilddateien ausklappen.*
 
 ## Expertensuche
@@ -408,45 +380,11 @@ berücksichtigen wird, wenn dort im Namensfeld nichts eingetragen ist. Entfernen
 Sie daher die ‚weiteren Kriterien‘, wenn Sie die Suche neu aufbauen oder
 modifizieren möchten.
 
-----
-  ### Beispiele für Suchstrategien
 
-* *Alle Werke eines bestimmten Künstlers:* <br/>Methode: Navigation
-<br/>Über die Suche (Einfach oder Experten-) die Person-Entität des Künstlers
-finden und auf der Entitätsseite des Künstlers die Werke durchsehen.
-
-* *Ein bestimmtes Werk eines bestimmten Künstlers:*
-<br/>Methode: Einfache Suche
-(Entitätstyp: „Werk“; Sucheingabe: „Werktitel“, „Künstlername“)
-<br/>Alternativ bietet sich die Navigation zur Entitätsseite des Künstlers an,
-falls kein Ergebnis vorliegt, das Werk aber unter anderem Namen geführt wird.
-
-* *Alle Werke eines bestimmten Künstlers in einem bestimmten Museum:*
-<br/>Methode: Einfache Suche
-(Entitätstyp: „Werk“; Sucheingabe: „Künstlername“, „Museum“)
-
-* *Alle Bauwerke eines bestimmten Architekten an einem bestimmten Ort:*
-<br/>Methode: Einfache Suche
-(Entitätstyp: „Werk“; Sucheingabe: „Architektenname“, „Ort“)
-
-* *Alle Werke eines bestimmten Motivs (Titel) in einem bestimmten Zeitraum:*
-<br/>Methode: Expertensuche
-(Entitätstyp: „Werk“; Sucheingabe [Bsp.]: Name: „Christus Ölberg“, Datierung:
-„1400 bis 1600“)
-
-* *Alle Werke eines Künstlers in einem bestimmten Zeitraum:*
-<br/>Methode: Expertensuche
-(Entitätstyp: „Werk“; Sucheingabe [Bsp.]: Datierung: „1910 bis 1915“; Weitere
-Kriterien „wurde geschaffen von“ hinzufügen: „Picasso“)
-
-----
 
 ## Ordnen und Speichern der Ergebnisse
 
 Während der Recherche können Sie beliebig viele Entitäten in die Zwischenablage legen, um später einen schnellen Zugriff auf diese Entitäten zu haben. Sie können eine Entität sowohl über das Häkchen in der Suchergebnisliste (s. Abb. links) als auch über das Symbol auf der Entitätsseite (s. Abb. rechts) in die Zwischenablage legen.
-
-![Entitätsseite](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/clipboard_02.png)
-![Suchergebnisliste](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/clipboard_01.png) 
 
 Um später die gefundenen Abbildungen gesammelt herunterladen zu können, ist es wichtig die Abbildungsentitäten, die ‚Medien‘, (nicht die Werkentitäten), in einer entsprechenden ‚Eigenen Gruppe‘ zu speichern. Das Ablegen von Entitäten in einer ‚Eigenen Gruppe‘ läuft über den Zwischenschritt der Speicherung in der Zwischenablage.
 Von dort können die Entitäten weiter in eine Gruppe verschoben werden. Wählen Sie dafür in der Zwischenablage sämtliche in die ‚Eigene Gruppe‘ zu verschiebenden Entitäten durch ein Häkchen vor den jeweiligen Entitäten aus und klicken dann im Dropdownmenü unter ‚Aktion‘ auf die Option ‚Eigenen Gruppe hinzufügen‘. Klicken Sie nun auf den ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png) Button. <br/>Sie können sich  über das „zip“-Symbol ![Zip-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-zip.png) 
@@ -504,254 +442,9 @@ angegeben werden.
 
 Die Verknüpfung wird durch ![Sichern-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-sichern.png) angelegt.
 
-##  Eingabemasken der Entitätstypen
-
-<br/>![Werk-Anlegen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/werk-anl.png)<br/>
-*Eingabemaske zur Bearbeitung einer bereits existierenden Entität vom Typ ‚Werk‘.*
-
-### Allgemeine Felder
-
-  **Titel / Name**<br/>
-Das Feld ‚Titel / Name‘ identifiziert die Entität eindeutig im System.
-Ein Name kann so nicht zweimal in der Datenbank auftauchen.
-
-  **Titelzusatz / Namensergänzung**<br/>
-Für den Fall, dass der exakte Titel / Name bereits vorhanden ist (und es sich nicht um dasselbe Werk handelt), müssen Sie einen Namenszusatz festlegen. Der Zusatz ist in erster Linie dafür anzulegen, um eine Entität von einer anderen gleichnamigen im System zu unterscheiden. Dieses Feld sollte daher nach einem gleichbleibenden, einheitlichen Schema gefüllt werden, welches sich je nach Entitätstyp unterscheidet. Bei einem Werk mit einem besonders häufigen Titel (z.B. "Badende") bietet sich an, den Namen des Künstlers und, falls nötig, den Ort der Institution in den Titelzusatz einzugeben. Der Zusatz erscheint dann in Klammern hinter dem Titel.
-
-  **Synonyme**<br/>
-Hier können Abkürzungen oder weitere Variationen des Titels/Namens und
-Übersetzungen eingetragen werden.
-Tipp: Wenn Sie die Entität unter einem anderen Namen in KOR gefunden haben
-als in der vorliegenden Literatur angegeben, können Sie an dieser Stelle den Namen aus der
-Literatur eintragen.
-
-  **Weitere Eigenschaften**<br/>
-Hier können weitere Informationen eingefügt werden, welche nicht in den übrigen Feldern berücksichtigt werden. Die Eingaben sind über die ‚Einfache Suche‘ und die ‚Expertensuche‘ recherchierbar. Es können beliebig viele ‚Weitere Eigenschaften‘ hinzugefügt werden. Eine ‚Weitere Eigenschaft‘ besteht aus:
-  * **Bezeichner** ‚Bezeichner‘ meint den Namen des auszufüllenden Feldes und bezeichnet die Art der einzutragenden Information (Bei einer Entität vom Typ ‚Person‘ könnte so z.B. ein weiteres Feld mit dem Namen „Schuhgröße“ erstellt werden, wobei „Schuhgröße“ dann der ‚Bezeichner‘ wäre.).
-  * **Wert** Hier wird die suchbare Information eingetragen (Im Falle des o.g. Beispiels könnte hier dann z.B. „45“ stehen.).
-
-### Medium
-In einigen Fällen muss auch die Entität der Bilddatei selbst bearbeitet werden.
-
-**Weitere Eigenschaften**<br/>
-Bei besonderen Verwertungsrechten können diese durch eine ‚Weitere Eigenschaft‘
-definiert werden, hier ist vorab allerdings Rücksprache zu halten.
-<br/>Bei schlechter Vorlagenqualität wird bei der Abbildung folgender Hinweis hinzugefügt:
-* Bezeichner: *Hinweis*
-* Wert: *Die Qualität der Bildvorlage entspricht nicht unseren gängigen
-Qualitätsstandards. Falls Sie eine bessere Vorlage finden, nehmen wir diesen
-Auftrag gerne entgegen.
-Bildstelle KGI Frankfurt*
-
-**Abbildung austauschen**<br/>
-Die Bildatei einer Abbildungsentität lässt sich auch direkt austauschen und durch eine bessere Reproduktion ersetzen. Klicken Sie hierfür unter ‚Image‘ auf den Button ![Durchsuchen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-durchs.png).
-Dabei ist zu beachten, dass alle anderen Eingaben und Verknüpfungen des ‚Mediums‘ (auch die zur Literaturvorlage!) erhalten bleiben. Verwertungsrechte und Hinweise zur Qualität müssen gegebenenfalls angepasst werden. Die Angaben bei gescannten Dias (BLT Kennung; barcode) sind beim Austausch zu löschen!
-
-<br/>![Medium-Bearbeiten](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/med-bearb.png)<br/>
-*Die Eingabemaske der Entität des Typs ‚Medium‘. Im Feld ‚Image‘ kann die zugehörige Abbildungsdatei ersetzt werden.*
-
-### Werk
-**Titel**<br/>
-Tragen Sie den Bildtitel so ein, wie er in der Buchvorlage erscheint.
-
-**Titelzusatz**<br/>
-Einige Titel („Selbstbildnis“, „Landschaft“, „Stillleben“ u.a.) kommen häufiger vor
-und müssen daher spezifiziert werden. Standardmäßig sollten hier als Titelzusatz
-Künstler und Ort der Institution gewählt werden. Wenn diese Spezifizierung nicht
-ausreicht, geben Sie weitere, eindeutige Unterscheidungskriterien an.
-(Das Entstehungsjahr ist aufgrund eventueller wissenschaftlicher Unstimmigkeiten mitunter ungeeignet.)
-* **Titel (‚Nachname des Künstlers‘, ‚Ort‘)**<br/> Christus am Ölberg (El Greco, Toledo)
-* **Titel (‚Nachname des Künstlers‘, ‚eindeutige Kriterien‘)** <br/>Das Reich der Juno (Hollar nach Alzheimer) <br/>Badende (Cézanne, 1850 bis 1854, Musée d'Orsay)
-
-Ist ein Werk mit **„Ohne Titel“** (oder „O.T.“, „untitled“, etc.) bezeichnet, versuchen Sie einen kurzen Arbeitstitel zu finden oder zu formulieren, und nutzen Sie bitte folgendes Schema bei der Eingabe eines eindeutigen Titels:
-* **Ohne Titel (‚Bezeichnung‘, ‚Nachname des Künstlers‘, ‚Ort‘)**<br/> Ohne Titel (Fahrrad, Slominski, Frankfurt am Main)
-
-**Maße**<br/>
-Die Maße eines Werks werden bei Bildern in *Höhe x Breite*, bei Skulpturen in *Länge x Höhe x Breite* angegeben, gegebenenfalls durch den *Durchmesser*;
-bei einigen Werken sind die *Gewichtsangaben* angemessen (u.a. bei großen Arbeiten auf/ aus Holz, Arbeiten aus Gold/ Metall, schweren Textilien oder Architekturfragmenten).
-
-**Datierungsangaben**<br/>
-  Das Datum der Bild-/Werkentstehung. Die **Art der Datierung** kann
-  geändert werden, lautet aber standardmäßig ‚Datierung‘. Unter **Datierung**
-  wird die Zeitangabe eingetragen.<br/>
-Mögliche Eingaben (gültige Formate):<br/>
-– 14.6.1566 (für Angaben ab Jahr 1 nach Chr.)<br/>
-– 1566<br/>
-– 1565 bis 1566<br/>
-– 16. Jh.<br/>
-– 520 v. Chr.<br/>
-– 1. Jh. v. Chr.<br/>
-– Anfang 18. Jh.<br/>
-– Mitte 18. Jh.<br/>
-– Ende 18. Jh.<br/>
-– 1. Hälfte 18. Jh.<br/>
-– 2. Drittel 18. Jh.<br/>
-– ? bis 1776 (offener Beginn)<br/>
-– 1995 bis ? (offenes Ende)<br/>
-– ca. 1991 (--> +- 5 Jahre)<br/>
-– ca. 19. Jh. (--> +-25 Jahre)<br/>
-– um 1213 (--> +-25 Jahre)<br/>
-– vor 809<br/>
-– nach 809<br/>
 
 
-Mehrere Datierungsangaben werden durch mehrere (einzeln hinzugefügte) Datierungen ausgedrückt.
 
-**Material und Technik**<br/>
-Für diese Angaben gibt es ein gemeinsames Feld. Beispiel einer Eingabe: „Öl auf Leinwand“.
-
-<br/>![Werk-Bearbeitung](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/werk-bearb2.png)<br/>
-*Ansicht der Eingabemaske zur Bearbeitung einer Entität ‚Werk‘.*
-
-**Weitere Eigenschaften**
-
-  **Privatsammlung/Privatbesitz**<br/> Befindet sich das Werk in einer Privatsammlung, wird keine Institution erstellt oder verknüpft, sondern eine ‚Weitere Eigenschaft‘ angelegt:
-  * Bezeichner: *Aufbewahrungsort*
-  * Wert: *Privatbesitz, Frankreich*
-
-**Zuordnungen, Nachahmungen**<br/> Bezeichnungen wie „nach Dürer, Albrecht“ werden nicht als Personen-Entität angelegt. Sofern das genaue Bezugswerk nicht existiert (in diesem Fall wird eine Werk-Werk-Beziehung angelegt), wird die Zuordnung zu der Künstlerperson mit einer ‚Speziellen Eigenschaft‘ angegeben.
-  * Bezeichner: *Nach*
-  * Wert: *Dürer*
-
-**Adresse**<br/>
-In das Feld ‚Adresse‘ können **Koordinaten** *oder* **Adressangaben** eingegeben werden. <br/>Bei Koordinaten ist auf die richtige (englische) „Schreibweise“ zu achten: Die Himmelsrichtung Ost wird mit "**E**" angegeben. Diese werden dann zu einem GoogleMaps-Link umgewandelt.
-Wenn das Feld ausgefüllt wird, ist *zusätzlich* eine ‚Weitere Eigenschaft‘ anzulegen:
-  * Bezeichner: *Adresse*
-  * Wert: *60486 Frankfurt am Main, Gräfstraße 50*<br/>
-    oder
-  * Bezeichner: *Koordinaten*
-  * Wert: *53° 51′ 18″ N, 8° 4′ 54″ E*
-
-### Person / Personengruppe
-**Name**<br/>
-Geben Sie hier Nachname und Vorname in folgendem Format ein:  „*Nachname, Vorname*“.
-Als Richtlinie gilt die Ansetzung im Künstlerlexikon nach Thieme-Becker (Thieme, Ulrich; Becker, Felix; Vollmer, Hans (Hrsg.):Allgemeines Lexikon der bildenden Künstler - Von der Antike bis zur Gegenwart (19 Bände), Berlin 1999.).
-
-**Datierungsangaben**<br/>
-Unter der ‚Art der Datierung‘ steht standardmäßig *Lebensdaten*.<br/>
-Mögliche Eingaben (gültige Formate):<br/>
-– 14.6.1566 (für Angaben ab Jahr 1 nach Chr.)<br/>
-– 1566<br/>
-– 1565 bis 1566<br/>
-– 16. Jh.<br/>
-– 520 v. Chr.<br/>
-– 1. Jh. v. Chr.<br/>
-– Anfang 18. Jh.<br/>
-– Mitte 18. Jh.<br/>
-– Ende 18. Jh.<br/>
-– 1. Hälfte 18. Jh.<br/>
-– 2. Drittel 18. Jh.<br/>
-– ? bis 1776 (offener Beginn)<br/>
-– 1995 bis ? (offenes Ende)<br/>
-– ca. 1991<br/>
-
-Handelt es sich um eine lebende Person, ersetzen Sie bitte die voreingestellte
-Bezeichnung ‚Lebensdaten‘ durch ‚Geburtsdatum‘ oder ‚Geburtsjahr‘.
-
-  **Synonyme**<br/>
-  Hier können weitere Variationen/Schreibweisen des Namens eingetragen werden.
-
-  **GND-ID**<br/>
-  Hier wird die zugehörige Nummer der GND eingetragen.
-
-**Sonderfälle**<br/>
-*  **Kein Name des Künstlers**<br/>
-Für den Fall, dass kein Name eingegeben werden kann, stehen folgende Möglichkeiten zur Auswahl:
-    * **Entität anlegen**: Sofern eine Spezifizierung bekannt ist, die den Künstler zumindest beschreibt, können Sie eine Entität mit dem „Titel“ anlegen bzw. eine bereits bestehende verwenden. <br/>Beispiele: „Unbekannter Antiker Künstler“, „Meister des Evangeliars von Rossano“,„Florentiner Meister“.
-    * **Keine Person anlegen**: Wenn keine Künstlerperson als Autor des Werkes aufgeführt ist, wird auch keine Person angelegt.
-*  **Personengruppe**<br/>
-Sind mehrere Personen mit einer anderen Entität zu verbinden, ohne dass eine eindeutige Zuordnung zu einer Einzelpersonen bekannt ist, wird eine Personengruppe angelegt.
-    * **Schule, Werkstatt, Umkreis** Der Name der Personengruppe ergibt sich aus dem Künstler und der Form des Zusammenschlusses. Beispiele: „Giotto (Schule)“, „Rubens (Werkstatt)“, „Frans Hals (Umkreis)“.
-    * **Architektenbüros** Sofern nicht der Architekt namentlich dem Werk zugeordnet ist, wird das Architektenbüro (als Personengruppe) mit dem Werk verknüpft. Beispiele: „Coop Himmelb(l)au“, „MVRDV“.
-    * **Künstlergruppen** Sofern ein Werk nur unter einer Künstlergruppe bekannt ist, wird die Personengruppe direkt mit dem Werk verknüpft. Bsp. „CoBrA“<br/>
-
-    * *Achtung:* In Fällen, wo mehrere Künstler an einem Werk gearbeitet haben, gelten diese dennoch nicht als Personengruppe. Ein Beispiel hierfür bildet die Fassadenmalerei der Fondaco dei Tedesci, Venedig, an welcher die zwei Künstler „Tizian“ und „Giorgione“ beteiligt waren. Da die Künstler namentlich bekannt sind, werden beide Künstler, bzw. die Entität „Tizian“ und die Entität „Giorgione“, einzeln mit dem Werk verknüpft.
-
-<br/>![Person-Eingabe](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/person-anl.png)<br/>
-*Die Maske zur Eingabe einer Entität ‚Person‘. Einige der Felder wurden automatisch ausgefüllt.*
-
-### Literatur 
-
-  **Titel**<br/>
-  Geben Sie hier den Titel der Literatur an, inklusive des Untertitels.
-
-  **Titelzusatz**<br/>
-  Sofern eine gleichnamige Literatur existiert, tragen Sie als Titelzusatz „Autorennamen, Jahr“ ein.
-
-  **ISBN**; **Erscheinungsjahr**; **Ausgabe**; **Verlag**<br/>
-  Hier werden die ISBN-Nummer, das Erscheinungsjahr, die Ausgabe der Literatur und der Name des Verlags eingetrragen.<br/>
-  Die Eingabe der ISBN ist für die Vernetzung mit anderen Datenbanken besonders wichtig!
-
-  Die Felder **Kommentar**, **Synonyme**, **Weitere Eigenschaften** haben bei der Literatur keine Funktion.
-
-**Besondere Literatur**
-  * **Ausstellungskataloge:** Ausstellungskataloge werden durch ein „AK:“ vor dem Titel gekennzeichnet.
-  * **Sammlungskataloge:** Sammlungskataloge werden durch ein „SK:“ vor dem Titel gekennzeichnet. Bitte verknüpfen Sie in diesen Fall die Literatur auch mit der Institution.
-  * **Zeitschriften:** Für jeden Band wird eine eigene Entität angelegt. Im Namensfeld geben Sie den Titel der Zeitschrift, das Jahr und den Band an, ggf. auch das Heft (Titel der Zeitschrift.Band.Jahr,Heft). Der Aufsatz wird nicht extra erfasst.<br/> Bsp. „Simplicissimus.3.2008,6“
-  * **mehrbändige Literatur:** Die Bandnummer wird im Titelfeld angegeben. Bsp. „AK: Bernward von Hildesheim und das Zeitalter der Ottonen, Bd. 2“
-
-<br/>![Literatur-Anlegen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/lit-anleg.png)<br/>
-*Die Eingabemaske zum Anlegen einer ‚Literatur‘.*
-
-### Institution
-**Name**<br/>
-Hier sollte, sofern möglich, der deutsche Name der Institution eingetragen werden.
-Existiert kein deutscher Name, wählen Sie bitte nach Möglichkeit die internationale,
-englischsprachige Bezeichnung. Weitere Übersetzungen und die landessprachliche
-Originalbezeichnung können unter ‚Synonyme‘ eingetragen werden.
-
-**Namenszusatz**<br/>
-Zur Unterscheidung von gleichnamigen Institutionen sollte vorrangig der Ortsname gewählt werden.
-Die Institution muss aber dennoch mit dem Ort verknüpft werden. Bsp.:
-  * Name: *Kunsthalle* <br/>Namenszusatz: *Mannheim*
-  * Name: *National Gallery* <br/>Namenszusatz: *London*
-
-**Synonyme**<br/>
-  Hier können Abkürzungen oder weitere Variationen und Übersetzungen eingetragen werden.
-  Übersetzungen bitte nur dann vornehmen, wenn sie eindeutig sind.
-
-**GND-ID**<br/>
-In das Feld ‚GND-ID‘ wird die zugehörige Nummer der Gemeinsamen Normdatei der DNB eingetragen. Siehe dazu: https://www.dnb.de/DE/Standardisierung/GND/gnd_node.html.
-
-<br/>![Institution-Bearbeiten](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/instit-bearb.png)<br/>
-*Eingabemaske einer Entität ‚Institution‘. Die Felder bestehend aus ‚P‘ und einer Zahl wurden nach Anlegen der Entität automatisch ausgefüllt.
-Bei den Datierungsangaben wurden zwei verschiedene ‚Arten der Datierung‘ gegeben.*
-
-**Besonderheiten**
-* **Bauwerke als Institution und Werk**
-  Ein Bauwerk kann sowohl Gegenstand kunsthistorischer Wissenschaft als auch Aufbewahrungsort für Kunstwerke sein.
-  In diesem Fall wird das Bauwerk als ‚Werk‘ und als ‚Institution‘ angelegt und beide Entitäten über die Relation ‚ist äquivalent zu‘ verbunden.
-
-* **Privatsammlung/Privatbesitz** Befindet sich ein Werk in Privatbesitz, wird keine ‚Institution‘ erstellt oder verknüpft, sondern eine ‚Weitere Eigenschaft‘ bei der Entität ‚Werk‘ angelegt.
-
-* **Sammlungen**
-Sammlungen werden nur dann als Entität angegeben, wenn deren Name auch der
-Name eines öffentlich zugänglichen Aufbewahrungsorts ist. Die ‚Institution‘ gibt den Ort an, wo sich das
-Original des Kunstwerks befindet, nicht wessen Eigentum es ist.<br/>
-Ist das Werk Eigentum einer Privatperson und in deren
-Besitz, kann dies bei der Entität ‚Werk‘ unter ‚Weitere Eigenschaften‘ genau angegeben werden (Bsp.: „Aufbewahrungsort:“ *Neil G. Bluhm*).<br/>
-Um einer besseren Übersichtlichkeit willen, sollten Werke, die Teil einer großen Sammlung sind und sich in öffentlich zugänglichen Institutionen mit Ausstellungsstücken aus verschiedenen großen Sammlungen befinden, mit der öffentlich zugänglichen ‚Institution‘ verknüpft werden. Der Name der entsprechenden Sammlung kann bei der Verknüpfung unter ‚Weitere Eigenschaften‘ angegeben werden.
-
-<br/>![Sammlungen-Institution](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/sammlung-anl.png)<br/>
-*Bei der Entität ‚Werk‘ kann in der Verknüpfungsmaske unter ‚Weitere Eigenschaften‘ die Zugehörigkeit zu einer Sammlung
-innerhalb einer ‚Institution‘ angegeben werden.*
-
-### Ort
-**Name**<br/>
-Hier sollte, sofern vorhanden, der gängige deutsche Name des Ortes eingetragen werden. Existiert kein deutscher Name, wählen Sie bitte nach Möglichkeit die internationale, englischsprachige Bezeichnung. Weitere Übersetzungen und die landessprachliche Originalbezeichnung können unter ‚Synonyme‘ eingetragen werden.
-
-**Eindeutiger Name**<br/>
-Für den Fall, dass derselbe Name bereits vorhanden ist (und es sich nicht um denselben Ort handelt), müssen Sie einen 
-‚Eindeutigen Titel‘ eingeben. Es empfiehlt sich das Schema ‚Ortsname (Land)‘ oder ‚Ortsname (Bundesstaat)‘.
-
-**Synonyme**<br/>
-Hier können Variationen und Übersetzungen eingetragen werden.
-  * Beispiel Mailand<br/>
-
-   Name: *Mailand*<br/> Synonyme: *Milano*
-
-<br/>![Ort-Anlegen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/ort-anl.png)<br/>
-*Die Eingabemaske zum Anlegen einer Entität ‚Ort‘.*
 
 ## Verknüpfungsschemata
 
