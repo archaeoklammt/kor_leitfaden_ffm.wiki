@@ -89,7 +89,7 @@ Unter *Hilfe* können für einzelne Seiten von ConedaKOR individuelle Hilfetexte
 * wenn _Genereller Hilftetext (/static/help)_ befüllt wird, wird ein zusätzlicher Navigationspunkt „Hilfe“ eingeblendet, der zu einer Seite mit diesem Inhalt führt.
 * die anderen Punkte sind sind nach der jeweiligen Seite benannt.
 
-## Die Struktur der Daten anlegen und Daten eingeben
+## Die Struktur der Daten anlegen
 
 ### Strukturelemente
 
@@ -178,44 +178,37 @@ Der Hilfetext kann genutzt werden, um Editor\_innen wie Nutzer\_innen weitere In
 
 ##### Verhalten des Feldes
 
-Mit drei Checkboxen wird die Anzeige der Felder und ihr Verhalten gesetuert:
+Mit drei Checkboxen wird die Anzeige der Felder und ihr Verhalten gesteuert:
 
 * _is mandatory_: beim Anlegene iner Entität dieses Typs muss ein Wert angegeben werden, ansonsten kann der Eingabevorgang nocht abgeschlosssen werden
 * _visible on entity page_ : nur bei einem Check der Box wird das Feld und der eingebene Wert angezeigt 
 * _Identifier_:  Entitäten sind mit dem jeweiligen Feldwert über ‚/resolve//‘ auflösbar sind. Beispielsweise könnte eine Entität „Leonardo“ vom Typ „Person" mit einem Feld „gnd_id“, das als _Identifier_ typisiert ist, und Wert „118640445“ enthielte, über ‚/resolve/gnd_id/118640445‘ aufgefunden werden.
 
-### Generatoren definieren
+### Generatoren definieren um Verlinkungen zu ermöglichen
 
-Generatoren sind eine Möglichkeit, die Werte der Entitäten in Links und andere
-HTML-Snippets umzuwandeln. Damit ist es etwa möglich, den Wert im Feld „gnd_id“
-als Link zum jeweiligen Eintrag bei der Deutschen Nationalbibliothek anzuzeigen,
-zum Beispiel ‚http://d-nb.info/gnd/118640445‘.
+Generatoren sind eine Möglichkeit, die Werte der Entitäten in Links und andere HTML-Snippets umzuwandeln. Damit ist es etwa möglich, den Wert "76353174" in einem Feld „viaf_id“ als Link zum Eintrag bei [Viaf.org](https://viaf.org/) anzuzeigen also als [https://viaf.org/viaf/76353174](https://viaf.org/viaf/76353174).
 
-Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
-![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
-![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
-und
-![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
+Die Symbole zum Anlegen ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif), Bearbeiten ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) und Löschen ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif) entsprechen in ihrer Funktion denen oben beschriebenen (s. [Neue, eigene Felder definieren])
 
-Ein Generator besteht aus einem _Name_, der wieder aus Kleinbuchstaben und Unterstrichen bestehen muss, und einer _Generatorvorschrift_. Hier wird eine HTML-Vorlage angegeben, die mit Platzhaltern versehen werden kann. Um bei obigem Beispiel zu bleiben:
+Ein Generator benötigt eine maschinenlesbare Bezeichnung im Feld _Name_, die aus aus Kleinbuchstaben und Unterstrichen bestehen muss. Weiterhin musse eine _Generatorvorschrift_ eingefügt werden. Hier wird eine HTML-Vorlage angegeben, die mit Platzhaltern versehen werden kann. 
+
+Um bei obigem Beispiel zu bleiben:
 
 ```html
 <a
-  ng-if="entity.dataset.gnd_id"
-  href='http://d-nb.info/gnd/{{entity.dataset.gnd_id}}'
+  ng-if="entity.dataset.viaf_id"
+  href='https://viaf.org/viaf/{{entity.dataset.viaf_id}}'
   target='_blank'
->» Gemeinsame Normdatei</a>
+>» Viaf.org</a>
 ```
 
-Mit ``{{entity.dataset.<Feldname>}}`` kann also ein spezieller Feldwert
-eingesetzt werden. Das HTML-Attribut ``ng-if`` prüft zunächst, ob der Feldwert
-gesetzt ist und blendet das `a`-Element sonst aus.
+Mit ``{{entity.dataset.<Feldname>}}`` kann also ein spezieller Feldwert eingesetzt werden. Das HTML-Attribut ``ng-if`` prüft zunächst, ob der Feldwert gesetzt ist und blendet das `a`-Element sonst aus.
 
 **[Ab Version 4.0]** gilt hierfür folgendes Format:
 
 ```html
-<a if={entity.dataset.wikidata_id} 
-   href='https://www.wikidata.org/wiki/{entity.dataset.wikidata_id}'   
+<a if={entity.dataset.viaf_id} 
+   href='https://viaf.org/viaf/{entity.dataset.viaf_id}'   
    target='_blank'
 >» Wikidata</a>
 ```
@@ -224,15 +217,15 @@ gesetzt ist und blendet das `a`-Element sonst aus.
 
 ```html
 <% if (entity.dataset.wikidata_id) { %>
-   <a href="https://www.wikidata.org/wiki/<%= entity.dataset.wikidata_id %>" target="_blank">» Wikidata</a>
+   <a href="https://viaf.org/viaf/<%= entity.dataset.viaf_id %>" target="_blank">» Viaf</a>
 <% } %>
 ```
 
+#### Wikidata LookUp
 
+$$$$
 
-* Normdaten 
-
-* Hinweis auf Wikidata LookUp
+## Daten eingeben
 
 #### Entität anlegen
 
