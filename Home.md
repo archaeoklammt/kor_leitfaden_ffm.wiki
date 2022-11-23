@@ -47,7 +47,7 @@ Alle weitere Schaltflächen werden im Leitfaden im Zusammenhang mit den Funktion
 
 ## Die Datenbank anlegen und grundlegend konfigurieren
 
-Nur Nutzer\_innen, die über die Rechte der Administration verfügen, können das generelle Verhalten von ConedaKOR festlegen. Die verschiedenen Funktionen finden sich unter der Überschrift _Admin_ im linken Bildschirmbereich.
+Das generelle Verhalten von ConedaKOR kann nur von Administrator\_innen festlegt werden. Die dazu vorgegebenen verschiedenen Funktionen finden sich unter der Überschrift _Admin_ im linken Bildschirmbereich.
 
 ### Allgemeine Einstellungen
 
@@ -109,27 +109,39 @@ Entitäten sind die Träger von Informationen, die auf zweierlei Art und Weise a
 
 Mit dem Entitätstyp werden in CondeaKOR die Entitäten typisiert. Das Verhältnis zwischen Entitätstyp und Entität entspricht somit dem einer Formatvorlage und dem konkreten Text. 
 
-#### Einen Entitätstyp anlegen
+#### Entitätstyp anlegen und verändern
 
-Nur Nutzer\_innen, die über Adminsrechte verfügen, können Entitätstypen anlegen, verändern und löschen. Am linken Bildschirmrand unter der Überschrift _Create_ finden sich Funktionen zum Anlegen und Verwalten der Entitätstypen. ConedaKOR bietet per _default_ bereits den Entitätstyp _medium_ an, mit denen die Verwaltung von Abbildungen (etwa zu einem Werk, einem Objekt einem Konzept) unterstützt wird. Diser Typ kann nicht gelöscht, aber umbenannt werden. Im zentralen Bildschirmbereich öffnet sich ein Fenster, das alle für die Datenbank erzeugten Entitätstypen auflistet (zu Beginn findet sich hier nur _medium_). Über das Icon ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif) kann ein Formular zum Anlegen eines neuen Entitätstyps aufgerufen werden. Mit dem Icon ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) kann ein vorhandener Typ bearbeitet und mit ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif) gelöscht werden. 
-Die Icons ![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/three_bars.gif)
-und ![Globe](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/globe.gif) ermöglichen die Erweiterung um weitere Felder und Funktionen, wie es weiter unten unter [Felder definieren] beschrieben ist.
+#### Grundlegende Vorgehensweise
 
+Nur Administrator\_innen können Entitätstypen anlegen, verändern und löschen. Am linken Bildschirmrand unter der Überschrift _Create_ finden sich Funktionen zum Anlegen und Verwalten der Entitätstypen. ConedaKOR bietet per _default_ bereits den Entitätstyp _medium_ an, mit denen die Verwaltung von Abbildungen (etwa zu einem Werk, einem Objekt, einem Konzept) unterstützt wird. Dieser Typ kann nicht gelöscht, aber umbenannt werden. Im zentralen Bildschirmbereich öffnet sich ein Fenster, das alle für die Datenbank erzeugten Entitätstypen auflistet (zu Beginn findet sich hier nur _medium_). 
 
+Die wesentliche Funktionen werden über Icons aufgerufen:
 
-Ein Entitätstyp legt jeweils einen _Name_ und einen _Name im Plural_ fest. Die
-_Beschreibung_ ist optional und dient nur der Orientierung des Admins. Über
-_Tagging_ lässt sich festlegen, ob der Entitätstyp über ein spezielles Recht von
-Benutzern getaggt werden können. Hierzu sind dann keine Rechte zum Bearbeiten
-notwendig. Weiterhin können die _Voreingestellte Bezeichnung für Datierungen_
+* ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif) öffnet ein Formular zum Anlegen eines neuen Entitätstyps 
+
+* ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) führt zur Bearbeitung eines vorhandenen Typs 
+
+* ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif) löscht unwiederuflich einen vorhandenen Typ 
+
+Die Icons ![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/three_bars.gif) und ![Globe](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/globe.gif) ermöglichen die Erweiterung um weitere Felder und Funktionen, wie es weiter unten unter [Felder definieren] beschrieben ist.
+
+#### Obligatorische Felder und ihre Benennung
+
+Jeder Entitätstyp muss eine individuelle Bezeichnung (_Name_) erhalten, die stets auch im Plural (_Name im Plural_) eingegeben wird. Diese Bezeichnung wird für alle Nutzer\_innen sichtbar und ermöglicht ihnen die Orientierung in der Datenbank.
+Dagegen ist die optionale _Beschreibung_ nur für die Administrator\_in sichtbar und soll ihre Arbeit unterstützen.
+
+#### Optionale Felder
+
+ConedaKOR bietet im Default weitere Felder an, die eine Anpassung der Entitätstypen an die jeweiligen Inhalte der Datenbank ermöglichen. 
+
+* _Tagging_ : Über _Tagging_ lässt sich festlegen, ob der Entitätstyp über ein spezielles Recht von Benutzer\_innen getaggt werden können. Hierzu sind dann keine Rechte zum Bearbeiten notwendig. Weiterhin können die _Voreingestellte Bezeichnung für Datierungen_
 und die Feldbeschriftungen für den Namen und den eindeutigen Namen der Entitäten
 gesetzt werden.
 
-**[Ab Version 3.0.0]** lassen sich weitere Parameter pro Entitätstyp einstellen: Über ‚Schema‘ und ‚Schema Url‘ kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Typen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Wenn ein oder mehrere ‚Stammtypen‘ angegeben werden, kann eine Hierarchie von Entitätstypen erzeugt werden, diese Struktur wird dann über die Schnittstellen mit ausgegeben. Dabei können Entitätstypen als ‚abstrakt‘ festgelegt werden, wodurch dazu keine Entitäten angelegt werden können, und sie reine hierarchische Bindeglieder darstellen.
+* _Schema_ und _Schema URL_ : Hiermait kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Typen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Wenn ein oder mehrere ‚Stammtypen‘ angegeben werden, kann eine Hierarchie von Entitätstypen erzeugt werden. Diese Struktur wird dann über die Schnittstellen mit ausgegeben. Dabei können Entitätstypen als ‚abstrakt‘ festgelegt werden und erfüllen damit eine Funktion zur hierarchischen Gliederung der Entitätstypen. Entprechend können zu "abstrakten" Entitätstypen auch keine Entitäten angelegt werden.
 
 
-<!--**Entitätsnummer**<br/>
-KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des ‚Mediums‘ angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/blaze/#entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zu der entsprechenden Entität ohne die Suchmaske bemühen zu müssen.-->
+
 
 
 
@@ -218,7 +230,8 @@ Jede neu angelegte Entität erhält eine UUID. Die UUID ist eine automatisch gen
 
 Um eine Entität anzulegen, muss unter "Create Entity" der entsprechende Entitätstyp ausgewählt werden, für den der neue Eintrag erzeugt werden soll. Anschließend öffnet sich im zentralen Bildschirmbereich die Eingabemaske,in die nun die Einträge vorgenommen werden. 
 
-
+<!--**Entitätsnummer**<br/>
+KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des ‚Mediums‘ angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/blaze/#entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zu der entsprechenden Entität ohne die Suchmaske bemühen zu müssen.-->
 
 #### Entität bearbeiten
 
