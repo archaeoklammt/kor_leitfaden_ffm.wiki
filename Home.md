@@ -119,7 +119,7 @@ Die wesentliche Funktionen werden über Icons aufgerufen:
 
 * ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) führt zur Bearbeitung eines vorhandenen Typs 
 
-* ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif) löscht unwiederuflich einen vorhandenen Typ 
+* ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif) löscht unwiederuflich einen vorhandenen Entitätstyp und aller diesem Typ zugewiesener Entitäten 
 
 Die Icons ![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/three_bars.gif) und ![Globe](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/globe.gif) ermöglichen die Erweiterung um weitere Felder und Funktionen, wie es weiter unten unter [Felder definieren] beschrieben ist.
 
@@ -184,7 +184,7 @@ Mit drei Checkboxen wird die Anzeige der Felder und ihr Verhalten gesteuert:
 * _visible on entity page_ : nur bei einem Check der Box wird das Feld und der eingebene Wert angezeigt 
 * _Identifier_:  Entitäten sind mit dem jeweiligen Feldwert über ‚/resolve//‘ auflösbar sind. Beispielsweise könnte eine Entität „Leonardo“ vom Typ „Person" mit einem Feld „gnd_id“, das als _Identifier_ typisiert ist, und Wert „118640445“ enthielte, über ‚/resolve/gnd_id/118640445‘ aufgefunden werden.
 
-### Generatoren definieren um Verlinkungen zu ermöglichen
+#### Generatoren definieren um Verlinkungen zu ermöglichen
 
 Generatoren sind eine Möglichkeit, die Werte der Entitäten in Links und andere HTML-Snippets umzuwandeln. Damit ist es etwa möglich, den Wert "76353174" in einem Feld „viaf_id“ als Link zum Eintrag bei [Viaf.org](https://viaf.org/) anzuzeigen also als [https://viaf.org/viaf/76353174](https://viaf.org/viaf/76353174).
 
@@ -225,11 +225,52 @@ Mit ``{{entity.dataset.<Feldname>}}`` kann also ein spezieller Feldwert eingeset
 
 $$$$
 
+### Relationen und Verknüpfungen
+
+#### Definition und Erklärung
+
+Wie unter [Strukturelemente] beschrieben sind Relationen das zweite Element, mit denen Informationen in ConedaKOR strukturiert werden. Wiederum unterscheidet ConedaKOR dabei zwischen dem Typ der Realtion und der konkreten Ansetzung zwischen zwei Entitäten, der Verknüpfung. Auch die Relationen sind in ConedaKOR typisiert. Mit dem Anlagen einer Relation kann deren Benennung festgelegt und zudem justiert werden, welche Entitätstypen miteinander verbunden werden können. Dies führt zu einer gleichmäßigen Anwendung der Verknüpfungen wzwischen den Entitäten und der späteren konfliktfreien Suche in der Datenbank.
+
+Die Verknüpfungen sind stets reversiv, das bedeutet die Verknüpfung der Entität A zu B kann ebenso von B zu A führen. Dies erfordert beim Anlegen der Relationen eine sprachliche Anpassungen, damit es verständlich bleibt (z: B. "ist Teil von" entspricht "hat Teil"). Ein und dieselbe Verknüpfung zweier Entitäten trägt also in der Ansicht einer der beiden entsprechend miteinander verknüpften Entitäten nicht eine identische Benennung, sondern diese richtet sich nach der jeweiligen Perspektive der Entität.
+
+#### Relationen anlegen
+
+Relationen können nur von Administrator\_innen angelegt, verändert oder gelöscht werden. Im linken Bildschirmbereich findet sich unter "Create" die Funktion _relations_.
+
+Folgende Icons führen zu weiteren Funktionen:
+
+* ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif): Anlegen einer weiteren Relation
+* ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif): Bearbeitung einer Relation
+* ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif): Unwiederufliches Löschen der Relation und aller in der Datenbank bereits vorgenommen Verknüpfungen dieser Relation.
+
+#### Eigenschaften der Relation bestimmen
+
+Die Relationen können über eine Anzahl von verpflichtenden und optionalen Feldern in ihren Eigenschaften an die Bedarfe der jeweiligen Datenbank angepasst werden.
+
+##### Verpflichtende Felder
+
+* _name_ /_Namen_: eine für den Menschen lesbare Bezeichnung (anders als sonst oft in ConedaKOR ist es nicht erforderlich Kleinbuchstaben und Unterstriche zu verwenden), mit der inhaltliche Beziehung von Entitätstyp A zu Entitätstyp B  ausgedrückt wird
+* _Inversion_ / _Umkehrung_: Eine Bezeichnung, mit der die reversive Beziehung von B zu A beschrieben ist
+* _Permitted type (from)_: hier wird über ein Dropdown Menü der Entitätstyp gewählt von dem aus die Relation erfolgt
+* _Permitted type (to)_: über ein Dropdown Menü wird der Entitätstyp ausgewählt zu dem die Verbindung aufgebaut wird
+
+##### optionale Felder
+
+ConedaKOR unterstützt die Verwendung von Standards und Wikidata mit folgenden Funktionen:
+
+* _Schema_: hier können gleichnamige Relationen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen; beispielsweise kann hier "https://cidoc-crm.org/html/cidoc_crm_v7.1.2.html#P14" eingetragen werden, um die Property "P14 carried out by (performed)" von CIDOC CRM auf die Relation in der Datenbank anzuwenden.
+* _ID_ und _Reverse_ID_: eröffnen die Einbeziehung von Information aus Wikidata indem die jeweilige Wikidata property und ihre Inversion einetragen werden (z.B.  [P170](https://www.wikidata.org/wiki/Property:P170) für creator und created by) 
+
+Die Relationen können zudem untereinander in Hierarchien gegliedert werden, dazu können verwendet werden:
+* _Stammtyp_ / _parent relation_: die hier angelegteHierarchie wird bei der Abfrage der Daten über die Schnittstellen relevant. Dabei ist darauf zu achten, dass die vom Stammtyp bereits eingeschränkte Kombinationen von erlaubten Entitätstypen durch die Relation nicht erweitert werden darf. Somit spielt die Hierarchie der Relationen mit der der Entitätstypen zusammen.
+* _abstract_: diese Relation ermöglicht das Einfügen von Stufen in der Hierarchie, die selbst aber nicht als konkrete Verknüpfungen zwischen Entitäten angelegt werden können. Sie dienen nur der Gliederung in komplexen Datenmodellen.
+
+
 ## Daten eingeben
 
 #### Entität anlegen
 
-Entitäten können von allen Nutzer\_innen angelegt werden, die über die Rechte als Editor\_in oder Administrator\_in verfügen. 
+Entitäten können von allen Editor\_innen angelegt werden, die über die Rechte als Editor\_in oder Administrator\_in verfügen. 
 Jede neu angelegte Entität erhält eine UUID. Die UUID ist eine automatisch generierte Zeichenfolge, die die Entität eindeutig und persistent identifiziert. Anhand der UUID lässt sich die Entität also unabhängig von Veränderungen in den Feldern Titel/Name und die Entitätsnummer (im Falle von Medien) immer finden. Sie wird auf der Entitätsseite unter den Stammdaten aufgeführt und kann sowohl über die _Einfache Suche_ als auch die _Expertensuche_ eingegeben werden.
 
 Um eine Entität anzulegen, muss unter "Create Entity" der entsprechende Entitätstyp ausgewählt werden, für den der neue Eintrag erzeugt werden soll. Anschließend öffnet sich im zentralen Bildschirmbereich die Eingabemaske,in die nun die Einträge vorgenommen werden. 
@@ -268,34 +309,6 @@ Hier können weitere Informationen eingefügt werden, welche nicht in den übrig
   * **Bezeichner** ‚Bezeichner‘ meint den Namen des auszufüllenden Feldes und bezeichnet die Art der einzutragenden Information (Bei einer Entität vom Typ ‚Person‘ könnte so z.B. ein weiteres Feld mit dem Namen „Schuhgröße“ erstellt werden, wobei „Schuhgröße“ dann der ‚Bezeichner‘ wäre.).
   * **Wert** Hier wird die suchbare Information eingetragen (Im Falle des o.g. Beispiels könnte hier dann z.B. „45“ stehen.).
 
-### Beziehungen
-
-#### Definition und Erklärung
-
-In ConedaKOR wird ein bedeutender Anteil der Informationen in der Datenbank über die inhaltliche Verknüpfung der Entitäten mittels der Beziehungen angelegt. Es werden dabei immer zwei Entitäten miteinander verknüpft. Diese können müssen aber nicht unterschiedlichen Typen angehören (so können zwei Objekte gleichen Typs zusammengehören oder Teil eines dritten Objekts sein). Auch die Beziehungen sind in ConedaKOR typoisiert. Das bedeutet, sie werden einmal als Typ angelegt, um dann in beliebiger Anzahl in der Datenbank angewedent zu werden.
-
-Die Beziehungen sind stets reversiv, das bedeutet die Verknüpfung der Entität A zu B kann ebenso von B zu A führen. Dies erfordert beim Anlegen der Datenbank sprachliche Anpassungen, damit es verständlich bleibt (z: B. "ist Teil von" entspricht "hat Teil"). Ein und dieselbe Verknüpfung zweier Entitäten trägt also in der Ansicht einer der beiden entsprechend miteinander verknüpften Entitäten nicht eine identische Benennung, sondern diese richtet sich nach der jeweiligen Perspektive der Entität.
-
-#### Beziehungen anlegen
-
-## Relationen
-
-Hier lassen sich die verfügbaren Relationen anlegen und verwalten.
-
-Über
-![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif)
-kann eine weitere Relation angelegt werden, über
-![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) kann eine Relation bearbeitet und über die Funktion
-![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif) gelöscht werden.
-
-Eine Relation legt jeweils einen _Namen_ und die entsprechende _Umkehrung_ fest,
-also beispielsweise „hat geschaffen“ und „wurde geschaffen von“ sowie die beiden
-Entitätstypen auf der jeweiligen Seite der Relation, in diesem Beispiel
-vermutlich „Person“ und „Werk“. Wenn mehrere Entitätstypen auf einer der beiden
-Seiten einsetzbar sein sollen, müssen mehrere, gleichnamige Relationen angelegt
-werden.
-
-**[Ab Version 3.0.0]** lassen sich weitere Parameter pro Relation einstellen: Über ‚Schema‘ kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Relationen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Es ist nur noch ein Entitätstyp je Seite der Relation festlegbar. Sollen mehrere Kombinationen möglich sein, müssen zusätzliche (gleichnamige) Relationen angelegt werden. Über ‚Stammtyp‘ lässt sich eine Hierarchie zwischen den Relationen festlegen, die über die Schnittstellen mit ausgegeben wird. Dabei ist darauf zu achten, dass die vom Stammtyp bereits eingeschränkte Kombinationen von erlaubten Entitätstypen durch die Relation nicht erweitert werden darf. Somit spielt die Hierarchie der Relationen mit der der Entitätstypen zusammen, siehe nächster Abschnitt.
 
 
 ## In der Datenbank recherchieren
