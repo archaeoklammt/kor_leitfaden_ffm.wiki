@@ -57,18 +57,18 @@ Die allgemeinen Einstellungen sind in vier Kategorien eingeteilt, mit denen die 
 
 Unter **Seitenbetreiber** finden sich Optionen zum Branding der Installation:
 
-* _Name_: Der Name der Institution oder Person, die für diese Installation und deren Inhalte verantwortlich ist.
-* _Mailadresse_: Diese Adresse wird vom System als Absenderadresse verwendet und dient außerdem als Zieladresse für den Navigationspunkt „Einen Fehler melden“.
-* _Text für die Nutzungsbedingungen_ legt den Inhalt der Seite fest, die über den Navigationspunkt „Nutzungsbedingungen“ erreichbar ist.
-* _Text für das Impressum_ legt den Inhalt der Seite fest, die über den Navigationspunkt „Impressum / Datenschutzerklärung“ erreichbar ist.
+* **_Name_**: Der Name der Institution oder Person, die für diese Installation und deren Inhalte verantwortlich ist.
+* **_Mailadresse_**: Diese Adresse wird vom System als Absenderadresse verwendet und dient außerdem als Zieladresse für den Navigationspunkt „Einen Fehler melden“.
+* **_Text für die Nutzungsbedingungen_** legt den Inhalt der Seite fest, die über den Navigationspunkt „Nutzungsbedingungen“ erreichbar ist.
+* **_Text für das Impressum_** legt den Inhalt der Seite fest, die über den Navigationspunkt „Impressum / Datenschutzerklärung“ erreichbar ist.
 
 #### Verbindung mit dem Server
 
 Unter **Server** muss die exakte URL angegeben werden, unter der diese Installation betrieben wird:
 
-* für _Protokoll_ ist zwischen ‚http‘ und ‚https‘ zu wählen.
-* _Server_ entspricht dem DNS Namen der Installation.
-* der _Port_ ergibt sich im default aus dem Protokoll (‚http -> 80‘, ‚https -> 443‘), dies kann aber individuell abgewandelt werden.
+* für **_Protokoll_** ist zwischen ‚http‘ und ‚https‘ zu wählen.
+* **_Server_** entspricht dem DNS Namen der Installation.
+* der **_Port_** ergibt sich im default aus dem Protokoll (‚http -> 80‘, ‚https -> 443‘), dies kann aber individuell abgewandelt werden.
 
 #### Verhalten von ConedaKOR
 
@@ -88,8 +88,6 @@ Unter *Hilfe* können für einzelne Seiten von ConedaKOR individuelle Hilfetexte
 
 * wenn _Genereller Hilftetext (/static/help)_ befüllt wird, wird ein zusätzlicher Navigationspunkt „Hilfe“ eingeblendet, der zu einer Seite mit diesem Inhalt führt.
 * die anderen Punkte sind sind nach der jeweiligen Seite benannt.
-
----
 
 ## Die Struktur der Daten anlegen und Daten eingeben
 
@@ -140,17 +138,11 @@ gesetzt werden.
 
 * _Schema_ und _Schema URL_ : Hiermait kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Typen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Wenn ein oder mehrere ‚Stammtypen‘ angegeben werden, kann eine Hierarchie von Entitätstypen erzeugt werden. Diese Struktur wird dann über die Schnittstellen mit ausgegeben. Dabei können Entitätstypen als ‚abstrakt‘ festgelegt werden und erfüllen damit eine Funktion zur hierarchischen Gliederung der Entitätstypen. Entprechend können zu "abstrakten" Entitätstypen auch keine Entitäten angelegt werden.
 
+#### Neue, eigene Felder definieren
+
+Für einen Entitätstyp lassen sich beliebig viele Felder anlegen, die eine weitere Anpassung an die spezifischen Bedarfe der jeweiligen Datenbank ermöglichen. Alle diese Felder werden für die Editor\_innen beim Anlegen und Ändern von zugehörigen Entitäten sichtbar und können je nach Wunsch auch für die Nutzer\_innen ausgespielt werden. Die Sterung erfolgt über folgende Icons
 
 
-
-
-
-### Felder definieren
-
-Für einen Entitätstyp lassen sich beliebig viele Felder anlegen, die dann im
-Formular beim Anlegen und Ändern von zugehörigen Entitäten sichtbar werden.
-
-Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
 ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
 ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
 und
