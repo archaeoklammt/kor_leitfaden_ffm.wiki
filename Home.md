@@ -140,30 +140,49 @@ gesetzt werden.
 
 #### Neue, eigene Felder definieren
 
-Für einen Entitätstyp lassen sich beliebig viele Felder anlegen, die eine weitere Anpassung an die spezifischen Bedarfe der jeweiligen Datenbank ermöglichen. Alle diese Felder werden für die Editor\_innen beim Anlegen und Ändern von zugehörigen Entitäten sichtbar und können je nach Wunsch auch für die Nutzer\_innen ausgespielt werden. Die Sterung erfolgt über folgende Icons
+Für einen Entitätstyp lassen sich beliebig viele Felder anlegen, die eine weitere Anpassung an die spezifischen Bedarfe der jeweiligen Datenbank ermöglichen. Alle diese Felder werden für die Editor\_innen beim Anlegen und Ändern von zugehörigen Entitäten sichtbar und können je nach Wunsch auch für die Nutzer\_innen ausgespielt werden. 
+
+Die Steuerung erfolgt über folgende Icon:
+
+* ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif) ermöglicht das Anlegen eines Feldes
+* ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) führt zum Anpassen bestehender Felder
+* ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif) löscht das Feld unwiederuflich
+
+Zum Anlegen oder der Bearbeitung eines Feldes öffnet sich ein spezifisches Formular, das eine detaillierte Konfiguration des Feldes erlaubt.
+
+##### Feldtyp
+
+Für jedes Feld muss der _Typ_ bestimmt werden, der einschränkt, welche Werte später bei der Eingabe zugelassen werden. 
+
+Folgende Typen bietet ConedaKOR an:
+* _string_: ein Text oder eine Zahl, die aber vom System nicht als Zahlenwert behandelt wird. der Text kann maximal §§ Zeichen lang sein und enthält keine Umbrüche, Kursiv-Setzungen oder ähnliches
+*  _ISBN_: dieser Feldtyp ist für die Eingabe von ISBN Nummern ("$$$-$$$-$$$$") gedacht
+* _multi-line text_: Eintrag eines mehrzeiligen Textes ist möglich
+* _select_: $$$
+* _regex_: erlaubt in einem zusätzlichen Feld einen [regulären Ausdruck](https://rubular.com/) einzugeben, mit dem die Eingabe validiert wird
 
 
-![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
-![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
-und
-![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
+##### Bezeichnung des Feldes
 
-Die Felder haben einen _Typ_, der einschränkt, welche Werte später bei der
-Eingabe zugelassen werden. Im Fall von „Regex“ kann in einem zusätzlichen Feld
-der [Reguläre Ausdruck](https://rubular.com/) zur Validierung angegeben werden.
-„String“ validiert die Eingabe nicht. 
+ConedaKOR bietet detaillierte Möglichkeiten, um für die Maschine und die die unterschiedlichen Nutzergruppen jeweils einen angepassten Namen für das selbe Feld zu vergeben. Damit können bei der Eingabe der Daten projekt-interne Begriffe zur Bezeichnung des Feldes verwendet werden, während für die Nutzer\_innen ein anderer Begriff angezeigt wird.
 
-Der _Name_ des Feldes muss aus Kleinbuchstaben und Unterstrichen gebildet
-sein. Über _Attributname bei Entität_, _Anzeige im Bearbeitenformular_ und
-_Anzeige im Suchformular_ kann die Anzeige des Feldnamens auf der Entitätsseite,
-dem Bearbeitenformular und dem Suchformulmar angepasst werden. Ist _Bei Entität
-anzeigen_ nicht angewählt, wird das Feld und der Wert nicht auf der
-Entitätsseite angezeigt. Das Feld wird dort ohnehin nur angezeigt, wenn ein Wert
-dafür bei der jeweilige Entität eingegeben worden ist. Ein Feld kann als
-_Identifier_ gekennzeichnet werden, wodurch Entitäten mit dem jeweiligen
-Feldwert über ‚/resolve/<Feldname>/<Feldwert>‘ auflösbar sind: Eine Entität
-„Leonardo“ vom Typ „Person" mit Identifier-Feld „gnd_id“ und Wert „118640445“
-wäre beispielsweise über ‚/resolve/gnd_id/118640445‘ auffindbar.
+* _Name_: jedes neu angelegte Feld muss zunächst eine maschinenlesbare Bezeichnung erhalten. Dieser ist aus Kleinbuchstaben zu bilden und mehrere Wörter müssen per Unterstrich verbunden werden. 
+* _Label_ / _Attributname bei Entität_: hier wird die Bezeichnung festgelegt, die später auf der Entitässeite angezeigt wird 
+* _Label on edit form_ / _Anzeige im Bearbeitenformular_: ermöglicht eine weitere Bezeichnung anzugeben, die die Editor\_innen beim Eingeben und Bearbeiten des Feldes angezeigt bekommen 
+* _Label on search form_ / _Anzeige im Suchformular_: steuert die Bezeichnung, die im Suchformular ausgegeben wird 
+Weiterhin kann mittels _Bei Entität anzeigen_ bestimmt werden, ob das Feld und der eingegebene Wert auf der Entitätsseite angezeigt wird. Ohnehin werden auf den Enitiätsseiten pro Entität für die Nutzer\_innen nur jene Felder angezeigt, für die ein Wert eingegeben wurde.
+
+##### Help text
+
+Der Hilfetext kann genutzt werden, um Editor\_innen wie Nutzer\_innen weitere Informationen zu Inhalt und Bedeutung der Feldwerte im Bezug auf alle Entitäten des Enitätstyp zu geben.
+
+##### Verhalten des Feldes
+
+Mit drei Checkboxen wird die Anzeige der Felder und ihr Verhalten gesetuert:
+
+* _is mandatory_: beim Anlegene iner Entität dieses Typs muss ein Wert angegeben werden, ansonsten kann der Eingabevorgang nocht abgeschlosssen werden
+* _visible on entity page_ : nur bei einem Check der Box wird das Feld und der eingebene Wert angezeigt 
+* _Identifier_:  Entitäten sind mit dem jeweiligen Feldwert über ‚/resolve//‘ auflösbar sind. Beispielsweise könnte eine Entität „Leonardo“ vom Typ „Person" mit einem Feld „gnd_id“, das als _Identifier_ typisiert ist, und Wert „118640445“ enthielte, über ‚/resolve/gnd_id/118640445‘ aufgefunden werden.
 
 ### Generatoren definieren
 
