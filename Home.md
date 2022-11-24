@@ -20,7 +20,7 @@ Eine erste Übersicht zu Struktur und Funktionen von ConedaKOR bieten außerdem 
 * [LINK]() B
 * [LINK]() C
 
-Um ConedaKOR zunächst einmal auszuprobieren, bietet sich ein Betrieb in einem Dockercontainer und nur für einen Single-Account an. Dies wird im Video &A erläutert. Für den regulären Betrieb mit mehreren Nutzer-Accounts ist jedoch die Installation notwendig. Sie wird in der [Dokumentation für $Admins]() erläutert und erfordert gewisse Grundkenntnisse in &&&&&&.
+Um ConedaKOR zunächst einmal auszuprobieren, bietet sich ein Betrieb in einem Dockercontainer und nur für einen Single-Account an. Dies wird im Video &A erläutert. Für den regulären Betrieb mit mehreren Nutzer-Accounts ist jedoch die Installation notwendig. Sie wird in der [Dokumentation für $Admins]() erläutert und erfordert gewisse Grundkenntnisse in der Server-Administration und dem Betrieb von Web-Servern.
 
 ## Was ist die Idee von ConedaKOR und was sind die besonderen Merkmale?
 
@@ -37,8 +37,7 @@ ConedaKOR ist anfänglich aus einem konkreten Anwendungsfall, der Organisation d
 ## Erste Orientierung GUI und Grundfunktionen
 
 ### _Graphical User Interface_ (GUI)
-Das GUI von KOR setzt sich zusammen aus dem Navigationsmenü am linken Bildschirmrand und dem Hauptfenster der jeweils ausgewählten Funktion im
-zentralen Bildschirmbereich. Oben rechts über dem Hauptfenster befindet sich die Anmeldung. Die Zusammensetzung der Funktionen im linken Bildschirmbereich richtet sich danach, über welche Rechte man verfügt (Administrator\_in, Editor\_in oder User\_in). Allen gemeinsam sind links Funktionen zur Steuerung der Suchen, eine Zwischenablage und Hinweise zur Software und den Nutzungsbedingungen, ebenso wie Möglichkeit oben rechts nach dem Einloggen das eigene Profil anzupassen.
+Das GUI von KOR setzt sich zusammen aus dem Navigationsmenü am linken Bildschirmrand und dem Hauptfenster der jeweils ausgewählten Funktion im zentralen Bildschirmbereich. Oben rechts über dem Hauptfenster befindet sich die Anmeldung. Die Zusammensetzung der Funktionen im linken Bildschirmbereich richtet sich danach, über welche Rechte man verfügt (Administrator\_in, Editor\_in oder User\_in). Allen gemeinsam sind links Funktionen zur Steuerung der Suche, eine Zwischenablage und Hinweise zur Software und den Nutzungsbedingungen, ebenso die Möglichkeit oben rechts nach dem Einloggen das eigene Profil anzupassen.
 
 Alle weitere Schaltflächen werden im Leitfaden im Zusammenhang mit den Funktionen erläutert.
 
@@ -70,6 +69,8 @@ Unter __Seitenbetreiber_ finden sich Optionen zum Branding der Installation:
 * _Text für die Nutzungsbedingungen_ legt den Inhalt der Seite fest, die über den Navigationspunkt „Nutzungsbedingungen“ erreichbar ist.
 * _Text für das Impressum_ legt den Inhalt der Seite fest, die über den Navigationspunkt „Impressum / Datenschutzerklärung“ erreichbar ist.
 
+<!-- die Feldbezeichnungen sind nicht die aktuellen, zum Beispiel: "Name" heisst im Frontend "Betreiber-Organisation" -->
+
 #### Verbindung mit dem Server
 
 Unter  _Server_ muss die exakte URL angegeben werden, unter der diese Installation betrieben wird:
@@ -90,6 +91,8 @@ Unter *Anwendung* kann das Verhalten von ConedaKOR angepasst werden:
 * _Primäre Verknüpfungen_ und _Sekundäre Verknüpfungen_ bilden gemeinsam die Beschriftung von Medien in Galerie-Ansichten (etwa unter „Neue Einträge“). Die über diese Relationen Verknüpften Entitäten werden unter dem Medium angezeigt.
 * über _Titel der Willkommensseite_ und _Text der Willkommensseite_ lässt sich der Begrüßungstext der Willkommensseite ändern.
 
+<!-- "Anzahl der vorgehaltenen aktuellen Entitäten" gibt's nicht mehr  -->
+
 #### Hilfefunktionen anpassen
 
 Unter *Hilfe* können für einzelne Seiten von ConedaKOR individuelle Hilfetexte eingebunden werden. Diese Hilfe ist für Benutzer*innen über das ‚Fragezeichen‘ in der oberen rechten Ecke erreichbar.
@@ -101,7 +104,7 @@ Unter *Hilfe* können für einzelne Seiten von ConedaKOR individuelle Hilfetexte
 
 ### Strukturelemente
 
-Als Graphdatenbank verwaltet ConedaKOR die Informationen als Knoten (Entitäten) und Kanten (Beziehungen). Die Entitäten können verschiedenen Entitätstypen zugeordnet werden, für die jeweils ein spezifisches Set von Eigenschaften festgelegt wird. Die Verwendung der einzelnen Beziehungen kann ebenfalls auf bestimmte Entitätstypen eingeschränkt werden. Auf diese Weise wird die Eingabe der Daten mit Regeln versehen und entsprechend ihre spätere Abfrage erleichtert.
+Als Graphdatenbank verwaltet ConedaKOR die Informationen als Knoten (Entitäten) und Kanten (Verknüpfungen). Die Entitäten können verschiedenen Entitätstypen zugeordnet werden, für die jeweils ein spezifisches Set von Eigenschaften festgelegt wird. Die Verwendung der einzelnen Beziehungen kann ebenfalls auf bestimmte Entitätstypen eingeschränkt werden. Auf diese Weise wird die Eingabe der Daten mit Regeln versehen und entsprechend ihre spätere Abfrage erleichtert.
 
 Trotz dieser einfachen Grundelemente können auch komplexe Zusammenhänge in der Datenbank modelliert werden, wie es die Übersicht der  [Verknüpfungsschemata](https://github.com/coneda/kor_leitfaden_ffm/wiki#verkn%C3%BCpfungsschemata) zur ConedaKOR-Installation des Kunstgeschichtlichen Instituts der Goethe-Universität Frankfurt am Main demonstriert. 
 
@@ -111,13 +114,15 @@ Nicht alle Entitätstypen müssen auch mit konkreten Entitäten belegt werden, s
 
 #### Definition und Erklärung
 
-In ConedaKOR entsprechen die Entitäten den virtuellen Erscheinungsformen der auch real voneinander zu unterscheidenden Gegenstände oder Kategorien wissenschaftlicher Arbeit (z. B. Werk, Abbildung, Urheber_in, Sekundärliteratur).
+In ConedaKOR entsprechen die Entitäten den virtuellen Erscheinungsformen der auch real voneinander zu unterscheidenden Gegenstände oder Kategorien wissenschaftlicher Arbeit (z. B. Werke, Abbildungen, Urheber_innen, Sekundärliteratur).
 
 Entitäten sind die Träger von Informationen, die auf zweierlei Art und Weise angezeigt werden: 
 * I. als Eigenschaften der einzelnen Entität (hier kann man auch von Metadaten sprechen)
 * II. durch die Verknüpfungen zu anderen Entitäten
 
-Mit dem Entitätstyp werden in ConedaKOR die Entitäten typisiert. Das Verhältnis zwischen Entitätstyp und Entität entspricht somit dem einer Formatvorlage und dem konkreten Text. 
+Mit dem Entitätstyp werden in ConedaKOR die Entitäten typisiert. Das Verhältnis zwischen Entitätstyp und Entität entspricht somit dem einer Formatvorlage und dem konkreten Text.
+
+<!-- Beispielsweise könnte eine Entität „Leonardo da Vinci” sinnvoll sein, die einem Entitätstyp „Person“ zugehörig ist. -->
 
 #### Entitätstyp anlegen und verändern
 
@@ -131,7 +136,9 @@ Die wesentliche Funktionen werden über Icons aufgerufen:
 
 * ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) führt zur Bearbeitung eines vorhandenen Typs 
 
-* ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif) löscht unwiederuflich einen vorhandenen Entitätstyp und aller diesem Typ zugewiesener Entitäten 
+* ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif) löscht unwiederuflich einen vorhandenen Entitätstyp und aller diesem Typ zugewiesener Entitäten
+
+<!-- Tatsächlich lassen sich Entitätstypen nur löschen, wenn es dazu keine Entitäten gibt und wenn es keine abgeleiteten Entitätstypen dazu gibt. -->
 
 Die Icons ![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/three_bars.gif) und ![Globe](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/globe.gif) ermöglichen die Erweiterung um weitere Felder und Funktionen, wie es weiter unten unter [Felder definieren] beschrieben ist.
 
@@ -168,9 +175,9 @@ Für jedes Feld muss der _Typ_ bestimmt werden, der einschränkt, welche Werte s
 
 Folgende Typen bietet ConedaKOR an:
 * _string_: ein Text oder eine Zahl, die aber vom System nicht als Zahlenwert behandelt wird. der Text kann maximal §§ Zeichen lang sein und enthält keine Umbrüche, Kursiv-Setzungen oder ähnliches
-*  _ISBN_: dieser Feldtyp ist für die Eingabe von ISBN Nummern („$$$-$$$-$$$$“) gedacht
+*  _ISBN_: dieser Feldtyp ist für die Eingabe von ISBN Nummern (ISBN-10 oder ISBN-13) gedacht
 * _multi-line text_: Eintrag eines mehrzeiligen Textes ist möglich
-* _select_: $$$
+* _select_: erlaubt die Angabe einer Werteliste, die bei der Eingabe in einem Dropdown zu Auswahl steht
 * _regex_: erlaubt in einem zusätzlichen Feld einen [regulären Ausdruck](https://rubular.com/) einzugeben, mit dem die Eingabe validiert wird
 
 
@@ -193,8 +200,8 @@ Der Hilfetext kann genutzt werden, um Editor\_innen wie Nutzer\_innen weitere In
 Mit drei Checkboxen wird die Anzeige der Felder und ihr Verhalten gesteuert:
 
 * _is mandatory_: beim Anlegen  iner Entität dieses Typs muss ein Wert angegeben werden, ansonsten kann der Eingabevorgang nicht abgeschlossen werden
-* _visible on entity page_ : nur bei einem Check der Box wird das Feld und der eingebene Wert angezeigt 
-* _Identifier_:  Entitäten sind mit dem jeweiligen Feldwert über ‚/resolve//‘ auflösbar sind. Beispielsweise könnte eine Entität „Leonardo“ vom Typ „Person“ mit einem Feld „gnd_id“, das als _Identifier_ typisiert ist, und Wert „118640445“ enthielte, über ‚/resolve/gnd_id/118640445‘ aufgefunden werden.
+* _visible on entity page_: nur bei einem Check der Box wird das Feld und der eingebene Wert angezeigt 
+* _Identifier_:  Entitäten sind mit dem jeweiligen Feldwert über ‚/resolve//‘ auflösbar. Beispielsweise könnte eine Entität „Leonardo“ vom Typ „Person“ mit einem Feld „gnd_id“, das als _Identifier_ typisiert ist, und Wert „118640445“ enthielte, über ‚/resolve/gnd_id/118640445‘ aufgefunden werden.
 
 #### Generatoren definieren um Verlinkungen zu ermöglichen
 
@@ -202,7 +209,7 @@ Generatoren sind eine Möglichkeit, die Werte der Entitäten in Links und andere
 
 Die Symbole zum Anlegen ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif), Bearbeiten ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) und Löschen ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif) entsprechen in ihrer Funktion denen oben beschriebenen (s. [Neue, eigene Felder definieren])
 
-Ein Generator benötigt eine maschinenlesbare Bezeichnung im Feld _Name_, die aus aus Kleinbuchstaben und Unterstrichen bestehen muss. Weiterhin muss eine _Generatorvorschrift_ eingefügt werden. Hier wird eine HTML-Vorlage angegeben, die mit Platzhaltern versehen werden kann. 
+Ein Generator benötigt eine maschinenlesbare Bezeichnung im Feld _Name_, die aus aus Kleinbuchstaben und Unterstrichen bestehen muss. Weiterhin muss eine _Generatorvorschrift_ eingefügt werden. Hier wird eine HTML-Vorlage angegeben, die mit Platzhaltern versehen werden kann. Die Vorlage ist im Format [ejs](https://ejs.co) zu erstellen.
 
 Um bei obigem Beispiel zu bleiben:
 
@@ -212,7 +219,7 @@ Um bei obigem Beispiel zu bleiben:
 <% } %>
 ```
 
-Mit ``{{entity.dataset.<Feldname>}}`` kann also ein spezieller Feldwert eingesetzt werden. Das HTML-Attribut ``ng-if`` prüft zunächst, ob der Feldwert gesetzt ist und blendet das `a`-Element sonst aus.
+Mit `<%= entity.dataset.<Feldname> %>` kann also ein spezieller Feldwert eingesetzt werden. Die Bedingung `<% if (entity.dataset.<Feldname>) { %>` prüft zunächst, ob der Feldwert gesetzt ist und blendet das `a`-Element sonst aus.
 
 
 #### Wikidata LookUp
@@ -223,7 +230,7 @@ $$$$
 
 #### Definition und Erklärung
 
-Wie unter [Strukturelemente] beschrieben sind Relationen das zweite Element, mit denen Informationen in ConedaKOR strukturiert werden. Wiederum unterscheidet ConedaKOR dabei zwischen dem Typ der Relation und der konkreten Ansetzung zwischen zwei Entitäten, der Verknüpfung. Auch die Relationen sind in ConedaKOR typisiert. Mit dem Anlagen einer Relation kann deren Benennung festgelegt und zudem justiert werden, welche Entitätstypen miteinander verbunden werden können. Dies führt zu einer gleichmäßigen Anwendung der Verknüpfungen zwischen den Entitäten und der späteren konfliktfreien Suche in der Datenbank.
+Wie unter [Strukturelemente] beschrieben sind Relationen das zweite Element, mit denen Informationen in ConedaKOR strukturiert werden. Wiederum unterscheidet ConedaKOR dabei zwischen dem Typ der Relation und der konkreten Ansetzung zwischen zwei Entitäten, der Verknüpfung. Auch die Relationen sind in ConedaKOR typisiert. Mit dem Anlegen einer Relation kann deren Benennung festgelegt und zudem justiert werden, welche Entitätstypen miteinander verbunden werden können. Dies führt zu einer gleichmäßigen Anwendung der Verknüpfungen zwischen den Entitäten und der späteren konfliktfreien Suche in der Datenbank.
 
 Die Verknüpfungen sind stets reversiv, das bedeutet die Verknüpfung der Entität A zu B kann ebenso von B zu A führen. Dies erfordert beim Anlegen der Relationen eine sprachliche Anpassungen, damit es verständlich bleibt (z. B. „ist Teil von“ entspricht „hat Teil“). Ein und dieselbe Verknüpfung zweier Entitäten trägt also in der Ansicht einer der beiden entsprechend miteinander verknüpften Entitäten nicht eine identische Benennung, sondern diese richtet sich nach der jeweiligen Perspektive der Entität.
 
@@ -236,6 +243,8 @@ Folgende Icons führen zu weiteren Funktionen:
 * ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif): Anlegen einer weiteren Relation
 * ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif): Bearbeitung einer Relation
 * ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif): Unwiederufliches Löschen der Relation und aller in der Datenbank bereits vorgenommen Verknüpfungen dieser Relation.
+
+<!-- hier stimmt es leider -->
 
 #### Eigenschaften der Relation bestimmen
 
@@ -253,10 +262,10 @@ Die Relationen können über eine Anzahl von verpflichtenden und optionalen Feld
 ConedaKOR unterstützt die Verwendung von Standards und Wikidata mit folgenden Funktionen:
 
 * _Schema_: hier können gleichnamige Relationen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen; beispielsweise kann hier "https://cidoc-crm.org/html/cidoc_crm_v7.1.2.html#P14" eingetragen werden, um die Property „P14 carried out by (performed)“ von CIDOC CRM auf die Relation in der Datenbank anzuwenden.
-* _ID_ und _Reverse_ID_: eröffnen die Einbeziehung von Information aus Wikidata indem die jeweilige Wikidata property und ihre Inversion einetragen werden (z.B.  [P170](https://www.wikidata.org/wiki/Property:P170) für creator und created by) 
+* _ID_ und _Reverse_ID_: eröffnen die Einbeziehung von Information aus Wikidata indem die jeweilige Wikidata property und ihre Inversion eingetragen werden (z.B. [P170](https://www.wikidata.org/wiki/Property:P170) für creator und created by)
 
 Die Relationen können zudem untereinander in Hierarchien gegliedert werden, dazu können verwendet werden:
-* _Stammtyp_ / _parent relation_: die hier angelegteHierarchie wird bei der Abfrage der Daten über die Schnittstellen relevant. Dabei ist darauf zu achten, dass die vom Stammtyp bereits eingeschränkte Kombinationen von erlaubten Entitätstypen durch die Relation nicht erweitert werden darf. Somit spielt die Hierarchie der Relationen mit der der Entitätstypen zusammen.
+* _Stammtyp_ / _parent relation_: die hier angelegte Hierarchie wird bei der Abfrage der Daten über die Schnittstellen relevant. Dabei ist darauf zu achten, dass die vom Stammtyp bereits eingeschränkte Kombinationen von erlaubten Entitätstypen durch die Relation nicht erweitert werden darf. Somit spielt die Hierarchie der Relationen mit der der Entitätstypen zusammen.
 * _abstract_: diese Relation ermöglicht das Einfügen von Stufen in der Hierarchie, die selbst aber nicht als konkrete Verknüpfungen zwischen Entitäten angelegt werden können. Sie dienen nur der Gliederung in komplexen Datenmodellen.
 
 ---
@@ -314,6 +323,8 @@ administrative Rollen angeben, wodurch Zugriff auf den Navigationspunkt
 
 ### Sammlungen
 
+<!-- die fühere Bezeichnung Sammlung heißt jetzt Domäne und bezieht sich auf die Kategorisierung der Entitäten zur Zugriffssteuerung -->
+
 Im linken Bildschirmbereich finden sich unter der Überschrift „Sammlungen“ im default vier Funktionen zu ihrer Bearbeitung. 
 
 * $ / _Globale Sammlungen_: $
@@ -327,11 +338,17 @@ Für jede der vier Kategorien können Funktionen über folgende Icons aufgerufen
 * ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif): Bearbeiten einer bestehenden Sammlung
 * ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif): Unwiederufliches Löschen einer Sammlung
 
+<!-- Das hieß mal Gruppe, jetzt heißt es Sammlung und ist ein Feature zur semantischen Kategorisierung der Entities -->
+
 Für eine Sammlung muss ein eindeutiger _Name_ angegeben werden. Für jede Tätigkeit können dann eine oder mehrere Benutzergruppen angegeben werden, deren Nutzer zu dieser Tätigkeit berechtigt sein sollen. So lassen sich die Berechtigungen für das
 _Anzeigen_, _Bearbeiten_, _Erstellen_ und _Löschen_ einschränken. Für das Anlegen und Bearbeiten von Verknüpfungen muss der Benutzer berechtigt sein, zumindest beide Entitäten anzuzeigen und eine von beiden zu bearbeiten. Über _Originale herunterladen_ kann das Herunterladen der hochgeladenen Medien in Original-Form erlaubt werden. Mit _Tagging_ können Benutzer*innen Entitäten verschlagworten, für die sie keine Bearbeitungsrechte haben.
 
+<!-- dieser Absatz gilt für die (mittlerweile sogenannten) Domänen  -->
+
 
 Um Entitäten einer Sammlung in eine andere zu verschieben kann das Icon ![Arrows right](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/arrows_right.gif) genutzt werden.
+
+<!-- echt? wo hast Du das gesehen? -->
 
 ---
 
@@ -339,29 +356,29 @@ Um Entitäten einer Sammlung in eine andere zu verschieben kann das Icon ![Arrow
 
 ### Überblick
 
-Die Dateinagbae erfordert die berechtigung als Editor\_in.
+Die Dateneingabe erfordert die Berechtigung als Editor\_in.
 
 Daten werden in ConedaKOR in Entitäten und ihre Vernüpfungen gegliedert (s. dazu auch [Was ist die Idee von ConedaKOR?]()). Entitätstypen und vorgegebene Relationen unterstützen dabei, die einzelnen Entitäten und Verknüpfungen richtig anzulegen. Weil ConedaKOR anfänglich für den Aufbau einer Bilddatenbank entwickelt wurde, gibt es eine erweiterte Funktionalität zum Upload von Bildern, die dann stets dem Entitätstyp „Medium“ zugeordnet werden.
 
 #### Entität anlegen
 
-Das Anlegen einer Entität wird über die Funktion _Entität anlegen_ / _Create Entity_ ausgelöst, die sich am linken Bildschirmrand findet. Im Dropdownmenü wird die gewünschte Entität ausgewählt und anschließend öffnet sich im zentralen Bildschirmbereich ein Formular, das alle Felder zur Eingabe von Werten des jeweiligen Entitätstyps enthält. Erst wenn die Eingabe vollständig ist, wird die Entität gepeichert. 
+Das Anlegen einer Entität wird über die Funktion _Entität anlegen_ / _Create Entity_ ausgelöst, die sich am linken Bildschirmrand findet. Im Dropdownmenü wird der gewünschte Entitätstyp ausgewählt und anschließend öffnet sich im zentralen Bildschirmbereich ein Formular, das alle Felder zur Eingabe von Werten des jeweiligen Entitätstyps enthält. Erst wenn die Eingabe vollständig ist, wird die Entität gepeichert. 
 
-Sind alle verpflichtenden Felder ausgefüllt, aber anschließend muss die Eingabe unterbrochen werden, kann die Entität gespeichert werden (_save_) und zu einem späteren Zeitpunkt neu bearbeitet werden.
+Sind alle verpflichtenden Felder ausgefüllt und anschließend muss die Eingabe unterbrochen werden, kann die Entität gespeichert werden (_save_) und zu einem späteren Zeitpunkt neu bearbeitet werden.
 
-Jede neu angelegte Entität erhält eine UUID. Die UUID ist eine automatisch generierte Zeichenfolge, die die Entität eindeutig und persistent identifiziert. Anhand der UUID lässt sich die Entität also unabhängig von Veränderungen in den Feldern Titel/Name und die Entitätsnummer (im Falle von Medien) immer finden. Sie wird auf der Entitätsseite unter den Stammdaten aufgeführt und kann sowohl über die _Einfache Suche_ als auch die _Expertensuche_ eingegeben werden.
+Jede neu angelegte Entität erhält eine UUID. Die UUID ist eine automatisch generierte Zeichenfolge, die die Entität weltweit eindeutig und persistent identifiziert. Anhand der UUID lässt sich die Entität also unabhängig von Veränderungen in den Feldern Titel/Name und die Entitätsnummer (im Falle von Medien) immer finden. Sie wird auf der Entitätsseite unter den Stammdaten aufgeführt und kann sowohl über die _Einfache Suche_ als auch die _Expertensuche_ eingegeben werden.
 
-Wie die Felder zu befüllen sind, hängt ganz von der Konfiguration der einzelnen Datenbank ab. Im günstigsten Fall wird die Eingabe durch Hilfetexte unterstützt, die von den Administrator\_innen angelegt werden können. Zusätzlich empfiehlt es sich eigene Handreichungen für die Editor\_innen zu verfassen.
+Wie die Felder zu befüllen sind, hängt ganz von der Konfiguration der einzelnen Datenbank ab. Im günstigsten Fall wird die Eingabe durch Hilfetexte unterstützt, die von den Administrator\_innen angelegt werden können. Zusätzlich empfiehlt es sich, eigene Handreichungen für die Editor\_innen zu verfassen.
 
 #### Verknüpfungen erstellen
 
 Sobald eine Entität vollständig angelegt und gespeichert wurde, kann sie verknüpft werden und erhält damit alle zusätzlichen Informationen. Auch die Einbeziehung von Abbildungen geschieht erst über die Verknüpfung einer Entität mit einer anderen vom Typ „Medium“. 
 
-Zum Anlegen der Verknüpfung wird die Ansicht der Entit geöffnet und das![Plus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png)-Icon unter der Überschrift $ / _Verknüpfungen_ aufgerufen. Anschließend öffnet sich ein Formular, mit folgenden Funktionen:
+Zum Anlegen der Verknüpfung wird die Ansicht der Entität geöffnet und das![Plus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png)-Icon unter der Überschrift $ / _Verknüpfungen_ aufgerufen. Anschließend öffnet sich ein Formular, mit folgenden Funktionen:
 
-* $ / _Relation_ : hier wird ausgewählt welcher Relation die neue konkrete Verknüpfung der Entitäten angehören soll
+* $ / _Relation_ : hier wird ausgewählt welcher Relation die neue konkrete Verknüpfung angehören soll
 * $ / _Entität_ : hier ist die Entität anzugeben, zu der die Verknüpfung führen soll, dabei wird die Suche nach der betreffenden Entität unterstützt, durch a) eine Suche nach Stichworten, b) eine Ansicht der zuletzt angesehenen Entitäten und c) einer Ansicht der zuletzt angelegten Entitäten
-* _Weitere Eigenschaften_ _Hinzufügen_ : $ <!--- Bitte ergänzen -->
+* _Weitere Eigenschaften_ _Hinzufügen_ : Hier können weitere Details zum Zusammenhang der beiden Entitäten angegeben werden, etwa: Die Seite auf der eine Abbildung in einer Literatur zu finden ist
 * _Datierung_ _Hinzufügen_ : ermöglicht genauere Angaben zur Datierung und ist besonders interessant für Datenbanken zu historischen und archäologischen Themen
 
 Das Anlegen der Verknüpfung wird mit dem ![Sichern-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-sichern.png) abgeschlossen. 
@@ -373,10 +390,9 @@ Jede bereits vorhandene Entität kann jederzeit bearbeitet werden. Auf der Ansic
 ConedaKOR vereinfacht die Dateneingabe zusätzlich, indem es am linken Bildschirmrand Funktionen anbietet, mit denen zuletzt eingegebene oder auch fehlerhaft eingegebene Entitäten leicht gefunden werden können.
 Es sind die:
 
-* _new entities_ / _Neue Entitäten_ : die $ zuletzt angelegten Entitäten <!--- @Moritz und @Thorsten: bitte Zahlenwert ergänzen --->
+* _new entities_ / _Neue Entitäten_ : die $ zuletzt angelegten Entitäten <!--- @Moritz und @Thorsten: bitte Zahlenwert ergänzen ---> <!-- Es sind einfach alle Entitäten nach absteigendem Erstellungszeitpunkt sortiert -->
 * _isolated entities_ / _Isolierte Enititäten_ : Entitäten, die keine Verknüpfungen aufweisen
-* $ / _Ungültige Entitäten_ : $$ <!--- @Moritz und @Thorsten: worum geht es dabei? --->
-
+* _Ungültige Entitäten_ : Entitäten, die durch automatisierte Importvorgänge angelegt wurden und die manueller Nacharbeit bedürfen
 
 ### Bilddateien hochladen
 
@@ -390,7 +406,7 @@ Für den Upload der Bilder sind folgende Schritte durchzuführen, die bestimmte 
 
 3. Ablage der hochgeladenen Bilder in einer „Gruppe“. ConedaKOR speichert automatisch die innerhalb eines Tages von einer Nutzer\_in hochgeladenen Bilddateien in einer _Eigenen Gruppe_, die mit dem Datum des Tages bezeichnet ist. Alternativ kann aber auch im Feld _Eigene Gruppe_ vor dem Hochladen eine bereits bestehende Gruppe ausgewählt werden oder eine eigene, mit einem frei zu vergebenden Namen erstellt werden.
 
-4. _Dateien hinzufügen_ : im Explorer-Verzeichnis können die Dateien per Klick ausgewählt werden und werden in einer Liste für den Upload eingetragen, die sich im zentralen Bildschirmbereich aufbaut. Die Liste kann bearbeitet werden, indem einzelne Einträge über ![X-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) gelöscht werden, oder auch die ganze Liste per _Liste leeren_ entfernt wird
+4. _Dateien hinzufügen_ : im Datei-Browser können die Dateien per Klick ausgewählt werden und werden in einer Liste für den Upload eingetragen, die sich im zentralen Bildschirmbereich aufbaut. Die Liste kann bearbeitet werden, indem einzelne Einträge über ![X-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) gelöscht werden, oder auch die ganze Liste per _Liste leeren_ entfernt wird
 
 5. _Upload_ / _Hochladen_ : alle in der Liste eingetragenen Dateien werden in die Gruppe geladen udn werden dadurch zu „Medien“. Sie können anschließend unter dem Menüpunkt „Neue Einträge“ im linken Bildschirmbereich gefunden werden. 
 
@@ -405,23 +421,24 @@ KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, 
 
 Die Zwischenablage ermöglicht bei der Eingabe bestimmte Funktionen auf eine ganze Anzahl von Entitäten anzuwenden.
 Über die am linken Bildschirmrand befindliche Funktion _Zwischenablage_ finden sich zwei Dropdownmenüs:
-Das Menü _Auswahl_ erlaubt es, in einem Klick ausschließlich Entitäten eines beliebigen Typs auszuwählen. Im Menüfeld ‚Aktion‘ können Sie die gewünschte Operation definieren, die sie
+Das Menü _Auswahl_ erlaubt es, in einem Klick ausschließlich Entitäten eines bestimmten Typs auszuwählen. Im Menüfeld ‚Aktion‘ können Sie die gewünschte Operation definieren, die sie
 mit den ausgewählten Entitäten dürchführen möchten. Über den Befehl ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png)
 wird diese Operation dann durchgeführt. Ein Beispiel:
   * Sie haben mehrere Werke eines Künstlers angelegt. Legen Sie jedes Werk in
     die Zwischenablage. Nach dem Anlegen (oder Suchen) der Entität des Künstlers
-    markieren Sie diese als ‚Aktuelle Entität‘. Nun wählen sie in der
+    markieren Sie diese als ‚Aktuelle Entität‘. Nun wählen Sie in der
     Zwischenablage entweder manuell über Häkchen oder über das Auswahlmenü die
     entsprechenden Werke aus. Im Dropdownmenü der Aktionen können sie durch die
     Auswahl ‚verknüpfen mit‘ alle ‚Werke‘ gleichzeitig mit der Entität der ‚Person‘
     verknüpfen. Achten Sie allerdings darauf, dass hier nur eine Relation ausgewählt
     werden kann und diese für alle ‚Werke‘ passen muss.
 
+<!-- die aktuelle Entität gibt's so nicht mehr -->
 
 *Entitäten, welche in der ‚Zwischenablage‘ gespeichert sind, können in Gruppen mit einer anderen Entität verknüpft werden.*
 
 Des Weiteren besteht über die Zwischenablage die Möglichkeit, Entitäten, welche versehentlich mehrfach zu
-dem selben Gegenstand angelegt wurden, zu einer einzigen Entität zusammenzuführen. Diese Operation
+demselben Gegenstand angelegt wurden, zu einer einzigen Entität zusammenzuführen. Diese Operation
 nennt sich ‚verschmelzen‘.
 
 
