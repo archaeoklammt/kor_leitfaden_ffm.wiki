@@ -22,27 +22,17 @@ Eine erste Übersicht zu Struktur und Funktionen von ConedaKOR bieten außerdem 
 
 Um ConedaKOR zunächst einmal auszuprobieren, bietet sich ein Betrieb in einem Dockercontainer und nur für einen Single-Account an. Dies wird im Video &A erläutert. Für den regulären Betrieb mit mehreren Nutzer-Accounts ist jedoch die Installation notwendig. Sie wird in der [Dokumentation für $Admins]() erläutert und erfordert gewisse Grundkenntnisse in &&&&&&.
 
-## Was ist die Idee von ConedaKOR?
+## Was ist die Idee von ConedaKOR und was sind die besonderen Merkmale ?
 
-### Graphdatenbanksystem
+ConedaKOR ist eine Software für die Archivierung, Verwaltung und Recherche von Bild- und Metadaten auf einer gemeinsamen, webbasierten Oberfläche. Konzeptuell ist ConedaKOR als Graphdatenbanksystem realisiert. Das bedeutet, in der Datenbank werden die eingegebenen Informationen als Entitäten und Beziehungen zwischen Entitäten verwaltet. Dabei sind die Entitäten Knoten und die Beziehungen Kanten in einem gemeinsamen Graph. Diese Struktur ist nicht nur sehr flexibel, sondern unterstützt das assoziative Suchen entlang der inhaltlichen Verknüpfung der Dateneinträge. Dies ist u.a. besonders interessant, wenn die Nutzer\_innen sich mittels der Datenbank neue Kenntnisse erschließen sollen.
 
-ConedaKOR ist eine Software für die Archivierung, Verwaltung und Recherche von Bild- und Metadaten auf einer gemeinsamen, webbasierten Oberfläche. Konzeptuell ist ConedaKOR als Graphdatenbanksystem realisiert. Das bedeutet, in der Datenbank werden die eingegebenen Informationen als Entitäten und Beziehungen zwischen Entitäten verwaltet. Dabei sind die Entitäten Knoten und die Beziehungen Kanten in einem gemeinsamen Graph. 
-
-Dank dieser Struktur kann sehr einfach z.B. zwischen einem Objekt als eine Entität eines Typs und z.B. den verschiedenen Abbildungen dieses Objekts als Entitäten eines weiteren Typs unterschieden werden. Ebenso können ein Konzept (z.B. ein Theaterstück, ein Typus, ein Motiv) und seine Realisierungen (Aufführungen eines Theaterstücks, Belegexemplare eines Typus, Anwendung des Motivs in einer Geschichte, einem Bild) getrennt angelegt und verwaltet werden. Die Entitäten werden dann mit einer Beziehung so verbunden, dass ihr Zusammenhang klar wird (etwa: B zeigt A, B gehört dem Typ A an; B ist Teil von A). Durch die Hinzunahme weiterer Entitäten und Entitätstypen entsteht so ein Geflecht aus Beziehungen, das nicht nur Informationen zur einzelnen Entität liefert, sondern auch ein interaktives Navigieren durch die Datenbank ermöglicht. Die Datenbank ConedaKOR basiert also auf einem System virtueller Entitäten, die durch Relationen miteinander verbunden sind.
+Die Gleiderung in Knoten und Kanten erlaubt z. B. auch eine einfache Unterscheidung zwischen einem Objekt als eine Entität eines Typs und den verschiedenen Abbildungen dieses Objekts als Entitäten eines weiteren Typs. Ebenso können ein Konzept (z.B. ein Theaterstück, ein Typus, ein Motiv) und seine Realisierungen (Aufführungen eines Theaterstücks, Belegexemplare eines Typus, Anwendung des Motivs in einer Geschichte, einem Bild) einzeln angelegt und verwaltet werden, während ihre inhaltliche Beziehung durch die Verknüpfung präsentiert wird. Durch die Hinzunahme weiterer Entitäten und Entitätstypen entsteht so ein Geflecht, das nicht nur Informationen zur einzelnen Entität liefert, sondern auch ein interaktives Navigieren durch die Datenbank ermöglicht. Die Datenbank ConedaKOR basiert also auf einem System virtueller Entitäten, die durch Relationen miteinander verbunden sind.
 
 Im Graphmodell von ConedaKOR sind diese Entitäten und Relationen typisiert, d. h. übergeordneten Typen zugeordnet. Dadurch können die möglichen Verknüpfungen im Graphen so gesteuert werden, dass keine unlogischen, fehlerhaften Angaben die spätere Nutzung erschweren. Dank weiterer freier Attribute können die Entitäten, mit zusätzlichen Informationen angereichert werden. Auch die Referenzierung auf kontrollierte Vokabulare, Normdaten oder Wikidata ist möglich (Video $C).
 
-#### Verschiedene Suchfunktionen für Nutzer\_innen unterschiedlicher Fachkenntnis
+Eine besondere Stärke von ConedaKOR liegt auf der Verwaltung von Bild- und Textdateien, die als eigener Entitätstyp (Medium) angelegt und verwaltet werden. Einem Objekt, einer Entität können verschiedene Medien zugeordnet werden, die alle jeweils eigene Metadaten zu ihrer Urheberschaft, Datierung und Vieles mehr aufweisen. Eine weitere spezifische Qualität von ConedaKOR ist die Unterstützung zur Verwendung von Normdaten, der Einbeziehung von Schemata wie CIDOC CRM und die Interaktion mit Wikidata.
 
-#### Besondere Komptenz in der Verwaltung von Bild- und Textmedien
-
-#### Flexible Struktur für große und kleine Projekte
-
-#### Zur Geschichte der Software ~~und ihren besonderen Stärken~~
-
-ConedaKOR ist anfänglich aus einem konkreten Anwendungsfall, der Organisation der Bilddatenbank des kunstgeschichtlichen Instituts der Goethe Universität Frankfurt, heraus entwickelt worden. Anschließend wurde die Software auch von anderen Institute der Kunstgeschichte und benachbarten Fachdisziplinen eingesetzt. ConedaKOR ist dabei aber keine Datenbanklösung für die Kunstgeschichte, sondern eine Software mit der ganz unabhängig vom Inhalt und der Fachrichtung Daten erfasst und verwaltet werden können. Besonders gut unterstützt ConedaKOR erstens die Verwaltung von Daten, zu denen es Abbildungen (oft mehr als eine) gibt, und zweitens die Verwendung von Normdaten, die Einbeziehung von Schemata und die Interaktion mit Wikidata.
-
-Für Projekte, in denen es besonders auch um die Arbeit mit Abbildungen geht, bietet ein Blick in den speziell für das kunstgeschichtliche Institut Frankfurt entwickelten [Leitfaden]() weitere Anregung zur Konfifuration von ConedaKOR und der Datenmodellierung.
+ConedaKOR ist anfänglich aus einem konkreten Anwendungsfall, der Organisation der Bilddatenbank des Kunstgeschichtlichen Instituts der Goethe Universität Frankfurt am Main, heraus entwickelt worden. Anschließend wurde die Software auch von anderen Institute der Kunstgeschichte und benachbarten Fachdisziplinen eingesetzt. ConedaKOR ist dabei aber keine Datenbanklösung für die Kunstgeschichte, sondern eine Software mit der ganz unabhängig vom Inhalt und der Fachrichtung Daten erfasst und verwaltet werden können. Besonders gut unterstützt ConedaKOR neben der Verwaltung von Medien die Verwaltung der benutzergruppen, mit denen ein vollständiger Seminarbetrieb mit verschiedenen Dozierenden abgebildet werden kann.
 
 ## Erste Orientierung GUI und Grundfunktionen
 
@@ -411,14 +401,11 @@ Die Medien stehen nun innerhalb der Sammlung und geordnet nach Gruppen für die 
 KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des ‚Mediums‘ angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/blaze/#entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zu der entsprechenden Entität ohne die Suchmaske bemühen zu müssen.-->
 
 
-## Nutzung der Zwischenablage
+### Zwischenablage
 
-Die Zwischenablage dient nicht nur als vorübergehende Sammlung von Entitäten,
-sondern kann auch dazu verwendet werden, Operationen mit mehreren Entitäten
-durchzuführen. Dies ist besonders bei der Eingabe nützlich.<br/>
-Unter der Zwischenablage finden sich zwei Dropdownmenüs:
-Das Menü ‚Auswahl‘ erlaubt es, in einem Klick ausschließlich Entitäten eines beliebigen
-Typs auszuwählen. Im Menüfeld ‚Aktion‘ können Sie die gewünschte Operation definieren, die sie
+Die Zwischenablage ermöglicht bei der Eingabe bestimmte Funktionen auf eine ganze Anzahl von Entitäten anzuwenden.
+Über die am linken Bildschirmrand befindliche Funktion _Zwischenablage_ finden sich zwei Dropdownmenüs:
+Das Menü _Auswahl_ erlaubt es, in einem Klick ausschließlich Entitäten eines beliebigen Typs auszuwählen. Im Menüfeld ‚Aktion‘ können Sie die gewünschte Operation definieren, die sie
 mit den ausgewählten Entitäten dürchführen möchten. Über den Befehl ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png)
 wird diese Operation dann durchgeführt. Ein Beispiel:
   * Sie haben mehrere Werke eines Künstlers angelegt. Legen Sie jedes Werk in
@@ -436,7 +423,6 @@ wird diese Operation dann durchgeführt. Ein Beispiel:
 Des Weiteren besteht über die Zwischenablage die Möglichkeit, Entitäten, welche versehentlich mehrfach zu
 dem selben Gegenstand angelegt wurden, zu einer einzigen Entität zusammenzuführen. Diese Operation
 nennt sich ‚verschmelzen‘.
-
 
 
 ## Die Datenbank zur Recherche nutzen 
@@ -476,26 +462,23 @@ Jede Entitätsseite bietet eine Übersicht aller bestehenden Verknüpfungen zu a
 
 ### Ordnen und Speichern der Ergebnisse
 
-Während der Recherche können Sie beliebig viele Entitäten in die Zwischenablage legen, um später einen schnellen Zugriff auf diese Entitäten zu haben. Sie können eine Entität sowohl über das Häkchen in der Suchergebnisliste (s. Abb. links) als auch über das Symbol auf der Entitätsseite (s. Abb. rechts) in die Zwischenablage legen.
-
-Um später die gefundenen Abbildungen gesammelt herunterladen zu können, ist es wichtig die Abbildungsentitäten, die ‚Medien‘, (nicht die Werkentitäten), in einer entsprechenden ‚Eigenen Gruppe‘ zu speichern. Das Ablegen von Entitäten in einer ‚Eigenen Gruppe‘ läuft über den Zwischenschritt der Speicherung in der Zwischenablage.
-Von dort können die Entitäten weiter in eine Gruppe verschoben werden. Wählen Sie dafür in der Zwischenablage sämtliche in die ‚Eigene Gruppe‘ zu verschiebenden Entitäten durch ein Häkchen vor den jeweiligen Entitäten aus und klicken dann im Dropdownmenü unter ‚Aktion‘ auf die Option ‚Eigenen Gruppe hinzufügen‘. Klicken Sie nun auf den ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png) Button. <br/>Sie können sich  über das „zip“-Symbol ![Zip-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-zip.png) 
-in der entsprechenden ‚Eigenen Gruppe‘ alle Abbildungen dieser Gruppe gesammelt in einer Zip-Datei ziehen.
-
-
-<br/>![Zwischenablage-Gruppe](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/eigene-gruppe-zfg.png)<br/>
-*Um Entitäten einer ‚Eigenen Gruppe‘ hinzuzufügen, ist die entsprechende Aktion in der Zwischenablage zu wählen.*
 
 **Die Ergebnisliste**<br/>
 Im rechten Bereich werden die Suchergebnisse aufgelistet. Unter dem Titel wird der Entitätstyp aufgeführt. Sind mehrere Entitäten gefunden worden, können Sie über die Pfeilsymbole rechts oben weiterblättern, es werden jeweils 10 Ergebnisse pro Seite angezeigt. Entitäten aus der Ergebnisliste der Suche können in die Zwischenablage aufgenommen werden, indem Sie in der Liste ein Häkchen im Kasten vor der Entität setzen.
 
 Die ‚Medien‘ selbst sind nicht eigenständig, sondern über mit ihnen verknüpfte Entitäten in den Suchergebnissen gelistet. Sind in einer Ergebnisliste Vorschauansichten von Bildmaterial zu sehen, dienen die entsprechenden Abbildungen aber als direkter Link zum ‚Medium‘, also der Bilddatei selbst; dies ist unabhängig davon, unter welchem Entitätstyp die Abbildung in den Suchergebnissen angezeigt wird.
 
-<br/>![Medium-Suche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/suche-reni-medium.png)<br/>
+#### Zwischenablage
+
+Die Zwischenablage ermöglicht das Sammeln beliebig vieler Entitäten im Verlauf der Recherche. Der Eintrag in die Zwischenablage erfolgt wahlweise über die Checkbox in der Ergebnisliste der Suche oder auch über die Checkbox auf der jeweiligen Entitätsansicht. Die Zwischenablage kann anschließend gesammelt heruntergeladen werden. Für Medien muss dabei ein Zwischenschritt vorgenommen werden, denn in der Zwischenablage sind die Entitäten eingetragen, nicht die mit ihnen verknüpften Medien.
 *In den Suchergebnissen angezeigten Entitäten zugehörige Abbildungen – ‚Medien‘ – (siehe Markierung) dienen als direkter Link zu der jeweiligen Bilddatei, nicht zu der entsprechend als Suchergebnis gelisteten Entität.*
 
----
+<!-- @Thorsten und @Moritz: das ist mir hier nich nicht ganz klar -->
+Um später die gefundenen Abbildungen gesammelt herunterladen zu können, ist es wichtig die Abbildungsentitäten, die ‚Medien‘, (nicht die Werkentitäten), in einer entsprechenden ‚Eigenen Gruppe‘ zu speichern. Das Ablegen von Entitäten in einer ‚Eigenen Gruppe‘ läuft über den Zwischenschritt der Speicherung in der Zwischenablage.
+Von dort können die Entitäten weiter in eine Gruppe verschoben werden. Wählen Sie dafür in der Zwischenablage sämtliche in die ‚Eigene Gruppe‘ zu verschiebenden Entitäten durch ein Häkchen vor den jeweiligen Entitäten aus und klicken dann im Dropdownmenü unter ‚Aktion‘ auf die Option ‚Eigenen Gruppe hinzufügen‘. Klicken Sie nun auf den ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png) Button. <br/>Sie können sich  über das „zip“-Symbol ![Zip-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-zip.png) 
+in der entsprechenden ‚Eigenen Gruppe‘ alle Abbildungen dieser Gruppe gesammelt in einer Zip-Datei ziehen.
 
+---
 
 ## Schnittstellen
 
