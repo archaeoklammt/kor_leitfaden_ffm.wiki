@@ -11,9 +11,8 @@ Dieser Leitfaden richtet sich an Wissenschaftler\_innen udn Institutionen, die i
 | Administrator\_in | Die Datenbank anlegen und grundlegend konfigurieren | Alles zur Konfiguration der Datenbank und der Modellierung der Daten |
 | Administrator\_innen | |alles zu der Verwaltung von Sammlungen und Verzeichnissen zur Strukturierung von Bereichen in der Datenbank | 
 | Editor\innen | Daten eingeben | Vorgehensweisen zur Eingabe und Pflege der Daten |
+| Editor\_innen & Nutzer\_innen | Schnittstellen | Information zu der OAIPMH und JSON Schnittstelle | 
 | Nutzer\_innen | In der Datenbank recherchieren | Informationen zur Suche und Verwaltung der Ergebnisse | 
-| Nutzer\_innen | Schnittstellen | Information zu der OAIPMH und JSON Schnittstelle | 
-
 
 Eine erste Übersicht zu Struktur und Funktionen von ConedaKOR bieten außerdem diese Videos:
 
@@ -113,6 +112,10 @@ Unter *Hilfe* können für einzelne Seiten von ConedaKOR individuelle Hilfetexte
 ### Strukturelemente
 
 Als Graphdatenbank verwaltet ConedaKOR die Informationen als Knoten (Entitäten) und Kanten (Beziehungen). Die Entitäten können verschiedenen Entitätstypen zugeordnet werden, für die jeweils ein spezifisches Set von Eigenschaften festgelegt wird. Die Verwendung der einzelnen Beziehungen kann ebenfalls auf bestimmte Entitätstypen eingeschränkt werden. Auf diese Weise wird die Eingabe der Daten mit Regeln versehen und entsprechend ihre spätere Abfrage erleichtert.
+
+Trotz dieser einfachen Grundelemente können auch komplexe Zusammenhänge in der Datenbank modelliert werden, wie es die Übersicht der  [verknüpfungsschemata](https://github.com/coneda/kor_leitfaden_ffm/wiki#verkn%C3%BCpfungsschemata) zur ConedaKOR-Installation des Kunstgeschichtlichen Instituts der Goethe-Universität Frankfurt am Main demonstriert. 
+
+Nicht alle Entitätstypen müssen auch mit konkreten Entitäten belegt werden, sondern können als abstrakte Begriffe die Anlage von Hierarchien der Entitätstypen ermöglichen. 
 
 ### Entität und Entitätstyp
 
@@ -268,6 +271,80 @@ Die Relationen können zudem untereinander in Hierarchien gegliedert werden, daz
 
 ---
 
+## Die Benutzung der Datenbank über Benutzergruppen, Verzeichnisse, Sammlungen und Gruppen steuern
+
+### Überblick
+
+Vielfach ist es ein großer Vorteil, wenn innerhalb der Datenbanken dauerhaft bzw. über einen längeren Zeitraum Auswahlen der Daten erstellt werden können. Sie erlauben, die Fokussierung auf nur einen bestimmten Themenbereich oder auch eine bestimmte Gruppe von Nutzer\_innen. Ein geläufiges Beispiel ist das Anlegen von Materialien für ein Seminarthema als Sammlung und die Zuweisung verschiedener solcher Sammlungen zu einer Dozentin und ihrem Team. Auch kann es bei der Eingabe und Pflege von Daten erforderlich werden, diese neuen Daten in Gruppen vorzuhalten, die dann in einem Workflow eingespeist werden.
+
+Sammlungen und Verzeichnisse können nur von Administrator\_innen angelegt, verändert und gelöscht werden. Gruppen in den einzelnen Sammlungen können auch von Editor\innen angelegt und verändert werden.
+
+## Benutzergruppen
+
+Hier lassen sich die oben schon erwähnten Benutzergruppen definieren. Ein/e
+Beutzer*in kann mehreren Gruppen angehören.
+
+Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
+![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
+![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
+und
+![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
+
+Eine Benutzergruppe legt einen _Name_ und eine optionale _Beschreibung_ fest.
+
+## Benutzerverwaltung
+
+Die Benutzerverwaltung erlaubt das Verwalten der Benutzer*innen, die sich an dieser
+Installation anmelden können. Benutzerkonten können nach einer bestimmten Zeit
+auslaufen.
+
+Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
+![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
+![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
+und
+![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
+Zusätzlich lassen sich über
+![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/three_bars.gif)
+die Anmeldeversuche des Benutzers zurücksetzen. Nach Klick auf
+![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/reset_password.gif)
+wird für den Benutzer das Passwort neu generiert und ihm per Email zugestellt.
+
+Für ein Benutzerkonto wird ein _Benutzername_ sowie eine Email-Adresse zwingend
+festgelegt. Der _Vollständige Name_ kann optional für eine bessere Anzeige auf
+Entitätsseiten und zur besseren Übersicht angebeben werden. Wenn _Eigene
+Sammlung_ angewählt ist, hat der/die Benutzer*in exklusiven Zugriff auf eine
+persönliche Sammlung (Die Berechtigungen dazu können über den Navigationspunkt
+„Sammlungen“ gesetzt werden). Über _Aktivierung_ kann optional eine Laufzeit des
+Kontos festgelegt werden. Nach dem Ablaufen müssen Benutzer*innen manuell erneuert
+werden. Über die _Gruppenzugehörigkeit_ wird der/die Benutzer*in einer oder mehreren
+Benutzergruppen zugeordnet. Zuletzt lassen sich für den/ die jeweiligen Nutzer*in
+administrative Rollen angeben, wodurch Zugriff auf den Navigationspunkt
+„Administration“ gewährt wird. 
+
+
+### Sammlungen
+
+Im linken Bildschirmbereich finden sich unter der Überschrift "Sammlungen" im default vier Funktionen zu ihrer Bearbeitung. 
+
+* $ / _Globale Sammlungen_: $
+* $ / _Eigene Sammlungen _: $ 
+* $ / _Freigegebene Sammlungen_ : $
+* $ / _Öffentlich freigegebene Sammlungen_ : $
+
+Für jede der vier Kategorien können Funktionen über folgende Icons aufgerufen werden:
+
+* ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif): Hinzufühgen einer Sammlung
+* ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif): Bearbeiten einer bestehenden Sammlung
+* ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif): Unwiederufliches Löschen einer Sammlung
+
+Für eine Sammlung muss ein eindeutiger _Name_ angegeben werden. Für jede Tätigkeit können dann eine oder mehrere Benutzergruppen angegeben werden, deren Nutzer zu dieser Tätigkeit berechtigt sein sollen. So lassen sich die Berechtigungen für das
+_Anzeigen_, _Bearbeien_, _Erstellen_ und _Löschen_ einschränken. Für das Anlegen und Bearbeiten von Verknüpfungen muss der Benutzer berechtigt sein, zumindest beide Entitäten anzuzeigen und eine von beiden zu bearbeiten. Über _Originale herunterladen_ kann das Herunterladen der hochgeladenen Medien in Original-Form erlaubt werden. Mit _Tagging_ können Benutzer*innen Entitäten verschlagworten, für die sie keine Bearbeitungsrechte haben.
+
+
+Um Entitäten einer Sammlung in eine andere zu verschieben kann das Icon ![Arrows right](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/arrows_right.gif) genutzt werden.
+
+---
+
 ## Daten eingeben
 
 ### Überblick
@@ -420,123 +497,14 @@ Die ‚Medien‘ selbst sind nicht eigenständig, sondern über mit ihnen verkn�
 ---
 
 
-
-
-## Verknüpfungsschemata
-
-#### Standardverknüpfungen
-<br/>![Standardwerk](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_standardwerk.png)
-
-#### Architektur
-* ##### Kirchenbauten
-<br/>![Kirchenbauten](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_kirchenbauten.png)
-
-* ##### Grundrisse / Schemata
-<br/>![Grundrisse](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_grundrisse.png)
-
-* ##### Gebäudestruktur
-<br/>![Gebäude](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_gebaeude.png)
-
-#### Besondere Werke
-* ##### Architekturfotografie
-<br/>![Architekturfotografie](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_arch_foto.png)
-
-* ##### Fresken
-<br/>![Fresken](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_fresken.png)
-
-* #### Buchmalerei, Handschriften
-<br/>![Buchmalerei](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_buchmalerei.png)
-
-#### Werk-Werk-Beziehungen
-* ##### Studien, Vorzeichnungen
-<br/>![Studien-Vorzeichnungen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_studien.png)
-
-* ##### Nachstiche, Nachzeichnungen
-<br/>![Stiche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_stiche.png)
-
-* ##### Grafik
-<br/>![Grafik](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_grafik.png)
-
-* ##### Vorbilder, Bildzitate
-<br/>![Vorbild](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_vorbild.png)
-
-
-
-
-
-
-## Sammlungen
-
-Über diesen Navigationspunkt lassen sich Sammlungen bearbeiten. Sammlungen sind
-als Instrument zur Rechteverwaltung gedacht. Es ist in den meisten Fällen nicht
-sinnvoll, darüber semantische Kategorisierungen vorzunehmen.
-
-Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
-![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
-![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
-und
-![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
-Über
-![Arrows right](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/arrows_right.gif)
-lassen sich die Entitäten einer Sammlung in eine andere verschieben.
-
-Für eine Sammlung muss ein eindeutiger _Name_ angegeben werden. Für jede
-Tätigkeit können dann eine oder mehrere Benutzergruppen angegeben werden, deren
-Nutzer zu dieser Tätigkeit berechtigt sein sollen. So lassen sich die Berechtigungen für das
-_Anzeigen_, _Bearbeten_, _Erstellen_ und _Löschen_ einschränken. Für das Anlegen
-und Bearbeiten von Verknüpfungen muss der Benutzer berechtigt sein, zumindest
-beide Entitäten anzuzeigen und eine von beiden zu bearbeiten. Über _Originale herunterladen_ kann das Herunterladen der hochgeladenen Medien in Original-Form erlaubt werden. Mit _Tagging_ können Benutzer*innen Entitäten verschlagworten, für die sie keine Bearbeitungsrechte haben.
-
-## Benutzergruppen
-
-Hier lassen sich die oben schon erwähnten Benutzergruppen definieren. Ein/e
-Beutzer*in kann mehreren Gruppen angehören.
-
-Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
-![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
-![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
-und
-![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
-
-Eine Benutzergruppe legt einen _Name_ und eine optionale _Beschreibung_ fest.
-
-## Benutzerverwaltung
-
-Die Benutzerverwaltung erlaubt das Verwalten der Benutzer*innen, die sich an dieser
-Installation anmelden können. Benutzerkonten können nach einer bestimmten Zeit
-auslaufen.
-
-Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
-![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
-![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif)
-und
-![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif).
-Zusätzlich lassen sich über
-![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/three_bars.gif)
-die Anmeldeversuche des Benutzers zurücksetzen. Nach Klick auf
-![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/reset_password.gif)
-wird für den Benutzer das Passwort neu generiert und ihm per Email zugestellt.
-
-Für ein Benutzerkonto wird ein _Benutzername_ sowie eine Email-Adresse zwingend
-festgelegt. Der _Vollständige Name_ kann optional für eine bessere Anzeige auf
-Entitätsseiten und zur besseren Übersicht angebeben werden. Wenn _Eigene
-Sammlung_ angewählt ist, hat der/die Benutzer*in exklusiven Zugriff auf eine
-persönliche Sammlung (Die Berechtigungen dazu können über den Navigationspunkt
-„Sammlungen“ gesetzt werden). Über _Aktivierung_ kann optional eine Laufzeit des
-Kontos festgelegt werden. Nach dem Ablaufen müssen Benutzer*innen manuell erneuert
-werden. Über die _Gruppenzugehörigkeit_ wird der/die Benutzer*in einer oder mehreren
-Benutzergruppen zugeordnet. Zuletzt lassen sich für den/ die jeweiligen Nutzer*in
-administrative Rollen angeben, wodurch Zugriff auf den Navigationspunkt
-„Administration“ gewährt wird. 
-
-# Schnittstellen
+## Schnittstellen
 
 Zur automatischen Eingabe und Ausgabe der Inhalte der ConedaKOR Installationen, können Schnittstellen verwendet werden.
 
-## OAI-PMH
+### OAI-PMH
 
 [OAI-PMH](https://www.openarchives.org/pmh/) ist ein Format, das hauptsächlich für die Archivierung und Migration von Metadaten eingesetzt wird. Dabei steht der verlässliche und wiederholbare Transfer im Vordergrund. Genaueres entnehmen Sie bitte der [Schnittstellen-Dokumentation](https://github.com/coneda/kor#oai-pmh).
 
-## JSON
+### JSON
 
 Seit Version 2.0.0 sind verschiedene Teile der Applikation über das Web-Interface hinaus auch über die JSON Schnittstelle steuerbar und abfragbar. Ab Version 4.0.0 verwendet auch das Web-Interface selbst diese Schnittstelle, wodurch sichergestellt ist, dass sie den Funktionsumfang von ConedaKOR vollständig abdeckt. Genaueres entnehmen Sie bitte der [Schnittstellen-Dokumentation](https://github.com/coneda/kor#rest-json).
