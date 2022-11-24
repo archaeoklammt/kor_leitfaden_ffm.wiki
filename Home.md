@@ -2,7 +2,7 @@
 
 ## Zielgruppe des Leitfadens
 
-Dieser Leitfaden richtet sich an Wissenschaftler\_innen udn Institutionen, die ihre Daten mit der Software ConedaKOR erfassen, verwalten und speichern möchten. CondeaKOR erlaubt ein granulares Rechtemanagment, das zwischen der Administration, dem Eingeben und Editieren von weiteren Datensätzen sowie schließlich der Suche in der Datenbank unterscheidet. Diese Rollen werden als _Administrator\_in_, _Editor\_in_ und _Nutzer\_in_ bezeichnet. Der Leitfaden ist in vier Abschnitte gegliedert, die sich auf die Bedarfe und Aufgaben dieser drei Rollen richten.
+Dieser Leitfaden richtet sich an Wissenschaftler\_innen und Institutionen, die ihre Daten mit der Software ConedaKOR erfassen, verwalten und speichern möchten. CondeaKOR erlaubt ein granulares Rechtemanagment, das zwischen der Administration, dem Eingeben und Editieren von weiteren Datensätzen sowie schließlich der Suche in der Datenbank unterscheidet. Diese Rollen werden als _Administrator\_in_, _Editor\_in_ und _Nutzer\_in_ bezeichnet. Der Leitfaden ist in vier Abschnitte gegliedert, die sich auf die Bedarfe und Aufgaben dieser drei Rollen richten.
 
 | Rolle | Abschnitt Leitfaden | Abstract |
 | --- |--- |--- |
@@ -26,19 +26,19 @@ Um ConedaKOR zunächst einmal auszuprobieren, bietet sich ein Betrieb in einem D
 
 ConedaKOR ist eine Software für die Archivierung, Verwaltung und Recherche von Bild- und Metadaten auf einer gemeinsamen, webbasierten Oberfläche. Konzeptuell ist ConedaKOR als Graphdatenbanksystem realisiert. Das bedeutet, in der Datenbank werden die eingegebenen Informationen als Entitäten und Beziehungen zwischen Entitäten verwaltet. Dabei sind die Entitäten Knoten und die Beziehungen Kanten in einem gemeinsamen Graph. Diese Struktur ist nicht nur sehr flexibel, sondern unterstützt das assoziative Suchen entlang der inhaltlichen Verknüpfung der Dateneinträge. Dies ist u.a. besonders interessant, wenn die Nutzer\_innen sich mittels der Datenbank neue Kenntnisse erschließen sollen.
 
-Die Gleiderung in Knoten und Kanten erlaubt z. B. auch eine einfache Unterscheidung zwischen einem Objekt als eine Entität eines Typs und den verschiedenen Abbildungen dieses Objekts als Entitäten eines weiteren Typs. Ebenso können ein Konzept (z.B. ein Theaterstück, ein Typus, ein Motiv) und seine Realisierungen (Aufführungen eines Theaterstücks, Belegexemplare eines Typus, Anwendung des Motivs in einer Geschichte, einem Bild) einzeln angelegt und verwaltet werden, während ihre inhaltliche Beziehung durch die Verknüpfung präsentiert wird. Durch die Hinzunahme weiterer Entitäten und Entitätstypen entsteht so ein Geflecht, das nicht nur Informationen zur einzelnen Entität liefert, sondern auch ein interaktives Navigieren durch die Datenbank ermöglicht. Die Datenbank ConedaKOR basiert also auf einem System virtueller Entitäten, die durch Relationen miteinander verbunden sind.
+Die Gliederung in Knoten und Kanten erlaubt z. B. auch eine einfache Unterscheidung zwischen einem Objekt als eine Entität eines Typs und den verschiedenen Abbildungen dieses Objekts als Entitäten eines weiteren Typs. Ebenso können ein Konzept (z.B. ein Theaterstück, ein Typus, ein Motiv) und seine Realisierungen (Aufführungen eines Theaterstücks, Belegexemplare eines Typus, Anwendung des Motivs in einer Geschichte, einem Bild) einzeln angelegt und verwaltet werden, während ihre inhaltliche Beziehung durch die Verknüpfung präsentiert wird. Durch die Hinzunahme weiterer Entitäten und Entitätstypen entsteht so ein Geflecht, das nicht nur Informationen zur einzelnen Entität liefert, sondern auch ein interaktives Navigieren durch die Datenbank ermöglicht. Die Datenbank ConedaKOR basiert also auf einem System virtueller Entitäten, die durch Relationen miteinander verbunden sind.
 
 Im Graphmodell von ConedaKOR sind diese Entitäten und Relationen typisiert, d. h. übergeordneten Typen zugeordnet. Dadurch können die möglichen Verknüpfungen im Graphen so gesteuert werden, dass keine unlogischen, fehlerhaften Angaben die spätere Nutzung erschweren. Dank weiterer freier Attribute können die Entitäten, mit zusätzlichen Informationen angereichert werden. Auch die Referenzierung auf kontrollierte Vokabulare, Normdaten oder Wikidata ist möglich (Video $C).
 
 Eine besondere Stärke von ConedaKOR liegt auf der Verwaltung von Bild- und Textdateien, die als eigener Entitätstyp (Medium) angelegt und verwaltet werden. Einem Objekt, einer Entität können verschiedene Medien zugeordnet werden, die alle jeweils eigene Metadaten zu ihrer Urheberschaft, Datierung und Vieles mehr aufweisen. Eine weitere spezifische Qualität von ConedaKOR ist die Unterstützung zur Verwendung von Normdaten, der Einbeziehung von Schemata wie CIDOC CRM und die Interaktion mit Wikidata.
 
-ConedaKOR ist anfänglich aus einem konkreten Anwendungsfall, der Organisation der Bilddatenbank des Kunstgeschichtlichen Instituts der Goethe Universität Frankfurt am Main, heraus entwickelt worden. Anschließend wurde die Software auch von anderen Institute der Kunstgeschichte und benachbarten Fachdisziplinen eingesetzt. ConedaKOR ist dabei aber keine Datenbanklösung für die Kunstgeschichte, sondern eine Software mit der ganz unabhängig vom Inhalt und der Fachrichtung Daten erfasst und verwaltet werden können. Besonders gut unterstützt ConedaKOR neben der Verwaltung von Medien die Verwaltung der benutzergruppen, mit denen ein vollständiger Seminarbetrieb mit verschiedenen Dozierenden abgebildet werden kann.
+ConedaKOR ist anfänglich aus einem konkreten Anwendungsfall, der Organisation der Bilddatenbank des Kunstgeschichtlichen Instituts der Goethe Universität Frankfurt am Main, heraus entwickelt worden. Anschließend wurde die Software auch von anderen Institute der Kunstgeschichte und benachbarten Fachdisziplinen eingesetzt. ConedaKOR ist dabei aber keine Datenbanklösung für die Kunstgeschichte, sondern eine Software mit der ganz unabhängig vom Inhalt und der Fachrichtung Daten erfasst und verwaltet werden können. Besonders gut unterstützt ConedaKOR neben der Verwaltung von Medien die Verwaltung der Benutzergruppen, mit denen ein vollständiger Seminarbetrieb mit verschiedenen Dozierenden abgebildet werden kann.
 
 ## Erste Orientierung GUI und Grundfunktionen
 
 ### _Graphical User Interface_ (GUI)
 Das GUI von KOR setzt sich zusammen aus dem Navigationsmenü am linken Bildschirmrand und dem Hauptfenster der jeweils ausgewählten Funktion im
-zentralen Bildschirmbereich. Oben rechts über dem Hauptfenster befindet sich die Anmeldung. Die Zusammensetzung der Funktionen im linken Bildschirmbereich richtet sich danach, über welche Rechte man verfügt (Adminstrator_in, Editor_in oder User_in). Allen gemeinsam sind links Funktionen zur Steuerung der Suchen, eine Zwischenablage und Hinweise zur Software und den Nutzungsbedingungen, ebenso wie Möglichkeit oben rechts nach dem Einloggen das eigene Profil anzupassen.
+zentralen Bildschirmbereich. Oben rechts über dem Hauptfenster befindet sich die Anmeldung. Die Zusammensetzung der Funktionen im linken Bildschirmbereich richtet sich danach, über welche Rechte man verfügt (Administrator\_in, Editor\_in oder User\_in). Allen gemeinsam sind links Funktionen zur Steuerung der Suchen, eine Zwischenablage und Hinweise zur Software und den Nutzungsbedingungen, ebenso wie Möglichkeit oben rechts nach dem Einloggen das eigene Profil anzupassen.
 
 Alle weitere Schaltflächen werden im Leitfaden im Zusammenhang mit den Funktionen erläutert.
 
@@ -63,27 +63,27 @@ Die allgemeinen Einstellungen sind in vier Kategorien eingeteilt, mit denen die 
 
 #### Personalisierung des Projekts 
 
-Unter **Seitenbetreiber** finden sich Optionen zum Branding der Installation:
+Unter __Seitenbetreiber_ finden sich Optionen zum Branding der Installation:
 
-* **_Name_**: Der Name der Institution oder Person, die für diese Installation und deren Inhalte verantwortlich ist.
-* **_Mailadresse_**: Diese Adresse wird vom System als Absenderadresse verwendet und dient außerdem als Zieladresse für den Navigationspunkt „Einen Fehler melden“.
-* **_Text für die Nutzungsbedingungen_** legt den Inhalt der Seite fest, die über den Navigationspunkt „Nutzungsbedingungen“ erreichbar ist.
-* **_Text für das Impressum_** legt den Inhalt der Seite fest, die über den Navigationspunkt „Impressum / Datenschutzerklärung“ erreichbar ist.
+* _Name_: Der Name der Institution oder Person, die für diese Installation und deren Inhalte verantwortlich ist.
+* _Mailadresse_: Diese Adresse wird vom System als Absenderadresse verwendet und dient außerdem als Zieladresse für den Navigationspunkt „Einen Fehler melden“.
+* _Text für die Nutzungsbedingungen_ legt den Inhalt der Seite fest, die über den Navigationspunkt „Nutzungsbedingungen“ erreichbar ist.
+* _Text für das Impressum_ legt den Inhalt der Seite fest, die über den Navigationspunkt „Impressum / Datenschutzerklärung“ erreichbar ist.
 
 #### Verbindung mit dem Server
 
-Unter **Server** muss die exakte URL angegeben werden, unter der diese Installation betrieben wird:
+Unter  _Server_ muss die exakte URL angegeben werden, unter der diese Installation betrieben wird:
 
-* für **_Protokoll_** ist zwischen ‚http‘ und ‚https‘ zu wählen.
-* **_Server_** entspricht dem DNS Namen der Installation.
-* der **_Port_** ergibt sich im default aus dem Protokoll (‚http -> 80‘, ‚https -> 443‘), dies kann aber individuell abgewandelt werden.
+* für _Protokoll_ ist zwischen ‚http‘ und ‚https‘ zu wählen.
+* _Server_ entspricht dem DNS Namen der Installation.
+* der _Port_ ergibt sich im default aus dem Protokoll (‚http -> 80‘, ‚https -> 443‘), dies kann aber individuell abgewandelt werden.
 
 #### Verhalten von ConedaKOR
 
 Unter *Anwendung* kann das Verhalten von ConedaKOR angepasst werden:
 
-* die _Voreingestellte Sprache_ wird für Besucher*innen ohne Anmeldung und neue Benutzer*innen angewendet.
-* nach erfolgreicher Anmeldung wird der Benutzer*innen auf die _Standardseite nach dem Login_ weitergeleitet. Der/die Benutzer*in hat in seinen/ ihren Profileinstellungen die Möglichkeit dies zu ändern.
+* die _Voreingestellte Sprache_ wird für Besucher\_innen ohne Anmeldung und neue Benutzer\_innen angewendet.
+* nach erfolgreicher Anmeldung wird der Benutzer\_innen auf die _Standardseite nach dem Login_ weitergeleitet. Der/die Benutzer*in hat in seinen/ ihren Profileinstellungen die Möglichkeit dies zu ändern.
 * _Maximale Größe für Download von Gruppen im Vordergrund in MB_: Gruppen aller Art lassen sich als Zip-Datei herunterladen. Erreicht die voraussichtliche Größe der Datei diesen Wert, so wird sie im Hintergrund erzeugt und der Benutzer erhält eine Email, wenn die Datei bereit steht.
 * die _Maximale Dateigröße für Uploads_ legt fest, welche Größe hochgeladene Medien maximal haben dürfen.
 * über _Anzahl der vorgehaltenen aktuellen Entitäten_ kann die Länge der Historie der aktuellen Entitäten im Sitzungsbereich angepasst werden.
@@ -148,7 +148,7 @@ ConedaKOR bietet im Default weitere Felder an, die eine Anpassung der Entitätst
 und die Feldbeschriftungen für den Namen und den eindeutigen Namen der Entitäten
 gesetzt werden.
 
-* _Schema_ und _Schema URL_ : Hiermait kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Typen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Wenn ein oder mehrere ‚Stammtypen‘ angegeben werden, kann eine Hierarchie von Entitätstypen erzeugt werden. Diese Struktur wird dann über die Schnittstellen mit ausgegeben. Dabei können Entitätstypen als ‚abstrakt‘ festgelegt werden und erfüllen damit eine Funktion zur hierarchischen Gliederung der Entitätstypen. Entprechend können zu "abstrakten" Entitätstypen auch keine Entitäten angelegt werden.
+* _Schema_ und _Schema URL_ : Hiermit kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Typen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Wenn ein oder mehrere ‚Stammtypen‘ angegeben werden, kann eine Hierarchie von Entitätstypen erzeugt werden. Diese Struktur wird dann über die Schnittstellen mit ausgegeben. Dabei können Entitätstypen als ‚abstrakt‘ festgelegt werden und erfüllen damit eine Funktion zur hierarchischen Gliederung der Entitätstypen. Entsprechend können zu "abstrakten" Entitätstypen auch keine Entitäten angelegt werden.
 
 #### Neue, eigene Felder definieren
 
@@ -176,7 +176,7 @@ Folgende Typen bietet ConedaKOR an:
 
 ##### Bezeichnung des Feldes
 
-ConedaKOR bietet detaillierte Möglichkeiten, um für die Maschine und die die unterschiedlichen Nutzergruppen jeweils einen angepassten Namen für das selbe Feld zu vergeben. Damit können bei der Eingabe der Daten projekt-interne Begriffe zur Bezeichnung des Feldes verwendet werden, während für die Nutzer\_innen ein anderer Begriff angezeigt wird.
+ConedaKOR bietet detaillierte Möglichkeiten, um für die Maschine und die die unterschiedlichen Nutzergruppen jeweils einen angepassten Namen für das selbe Feld zu vergeben. Damit können bei der Eingabe der Daten Projekt-interne Begriffe zur Bezeichnung des Feldes verwendet werden, während für die Nutzer\_innen ein anderer Begriff angezeigt wird.
 
 * _Name_: jedes neu angelegte Feld muss zunächst eine maschinenlesbare Bezeichnung erhalten. Dieser ist aus Kleinbuchstaben zu bilden und mehrere Wörter müssen per Unterstrich verbunden werden. 
 * _Label_ / _Attributname bei Entität_: hier wird die Bezeichnung festgelegt, die später auf der Entitässeite angezeigt wird 
@@ -192,7 +192,7 @@ Der Hilfetext kann genutzt werden, um Editor\_innen wie Nutzer\_innen weitere In
 
 Mit drei Checkboxen wird die Anzeige der Felder und ihr Verhalten gesteuert:
 
-* _is mandatory_: beim Anlegene iner Entität dieses Typs muss ein Wert angegeben werden, ansonsten kann der Eingabevorgang nocht abgeschlosssen werden
+* _is mandatory_: beim Anlegen  iner Entität dieses Typs muss ein Wert angegeben werden, ansonsten kann der Eingabevorgang nicht abgeschlossen werden
 * _visible on entity page_ : nur bei einem Check der Box wird das Feld und der eingebene Wert angezeigt 
 * _Identifier_:  Entitäten sind mit dem jeweiligen Feldwert über ‚/resolve//‘ auflösbar sind. Beispielsweise könnte eine Entität „Leonardo“ vom Typ „Person" mit einem Feld „gnd_id“, das als _Identifier_ typisiert ist, und Wert „118640445“ enthielte, über ‚/resolve/gnd_id/118640445‘ aufgefunden werden.
 
@@ -202,7 +202,7 @@ Generatoren sind eine Möglichkeit, die Werte der Entitäten in Links und andere
 
 Die Symbole zum Anlegen ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif), Bearbeiten ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) und Löschen ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif) entsprechen in ihrer Funktion denen oben beschriebenen (s. [Neue, eigene Felder definieren])
 
-Ein Generator benötigt eine maschinenlesbare Bezeichnung im Feld _Name_, die aus aus Kleinbuchstaben und Unterstrichen bestehen muss. Weiterhin musse eine _Generatorvorschrift_ eingefügt werden. Hier wird eine HTML-Vorlage angegeben, die mit Platzhaltern versehen werden kann. 
+Ein Generator benötigt eine maschinenlesbare Bezeichnung im Feld _Name_, die aus aus Kleinbuchstaben und Unterstrichen bestehen muss. Weiterhin muss eine _Generatorvorschrift_ eingefügt werden. Hier wird eine HTML-Vorlage angegeben, die mit Platzhaltern versehen werden kann. 
 
 Um bei obigem Beispiel zu bleiben:
 
@@ -223,7 +223,7 @@ $$$$
 
 #### Definition und Erklärung
 
-Wie unter [Strukturelemente] beschrieben sind Relationen das zweite Element, mit denen Informationen in ConedaKOR strukturiert werden. Wiederum unterscheidet ConedaKOR dabei zwischen dem Typ der Realtion und der konkreten Ansetzung zwischen zwei Entitäten, der Verknüpfung. Auch die Relationen sind in ConedaKOR typisiert. Mit dem Anlagen einer Relation kann deren Benennung festgelegt und zudem justiert werden, welche Entitätstypen miteinander verbunden werden können. Dies führt zu einer gleichmäßigen Anwendung der Verknüpfungen wzwischen den Entitäten und der späteren konfliktfreien Suche in der Datenbank.
+Wie unter [Strukturelemente] beschrieben sind Relationen das zweite Element, mit denen Informationen in ConedaKOR strukturiert werden. Wiederum unterscheidet ConedaKOR dabei zwischen dem Typ der Relation und der konkreten Ansetzung zwischen zwei Entitäten, der Verknüpfung. Auch die Relationen sind in ConedaKOR typisiert. Mit dem Anlagen einer Relation kann deren Benennung festgelegt und zudem justiert werden, welche Entitätstypen miteinander verbunden werden können. Dies führt zu einer gleichmäßigen Anwendung der Verknüpfungen zwischen den Entitäten und der späteren konfliktfreien Suche in der Datenbank.
 
 Die Verknüpfungen sind stets reversiv, das bedeutet die Verknüpfung der Entität A zu B kann ebenso von B zu A führen. Dies erfordert beim Anlegen der Relationen eine sprachliche Anpassungen, damit es verständlich bleibt (z: B. "ist Teil von" entspricht "hat Teil"). Ein und dieselbe Verknüpfung zweier Entitäten trägt also in der Ansicht einer der beiden entsprechend miteinander verknüpften Entitäten nicht eine identische Benennung, sondern diese richtet sich nach der jeweiligen Perspektive der Entität.
 
@@ -272,7 +272,7 @@ Sammlungen und Verzeichnisse können nur von Administrator\_innen angelegt, ver�
 ## Benutzergruppen
 
 Hier lassen sich die oben schon erwähnten Benutzergruppen definieren. Ein/e
-Beutzer*in kann mehreren Gruppen angehören.
+Benutzer\_in kann mehreren Gruppen angehören.
 
 Wieder sind die Symbole zum Anlegen, Bearbeiten und Löschen entsprechend
 ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif),
@@ -284,7 +284,7 @@ Eine Benutzergruppe legt einen _Name_ und eine optionale _Beschreibung_ fest.
 
 ## Benutzerverwaltung
 
-Die Benutzerverwaltung erlaubt das Verwalten der Benutzer*innen, die sich an dieser
+Die Benutzerverwaltung erlaubt das Verwalten der Benutzer\_innen, die sich an dieser
 Installation anmelden können. Benutzerkonten können nach einer bestimmten Zeit
 auslaufen.
 
@@ -328,7 +328,7 @@ Für jede der vier Kategorien können Funktionen über folgende Icons aufgerufen
 * ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif): Unwiederufliches Löschen einer Sammlung
 
 Für eine Sammlung muss ein eindeutiger _Name_ angegeben werden. Für jede Tätigkeit können dann eine oder mehrere Benutzergruppen angegeben werden, deren Nutzer zu dieser Tätigkeit berechtigt sein sollen. So lassen sich die Berechtigungen für das
-_Anzeigen_, _Bearbeien_, _Erstellen_ und _Löschen_ einschränken. Für das Anlegen und Bearbeiten von Verknüpfungen muss der Benutzer berechtigt sein, zumindest beide Entitäten anzuzeigen und eine von beiden zu bearbeiten. Über _Originale herunterladen_ kann das Herunterladen der hochgeladenen Medien in Original-Form erlaubt werden. Mit _Tagging_ können Benutzer*innen Entitäten verschlagworten, für die sie keine Bearbeitungsrechte haben.
+_Anzeigen_, _Bearbeiten_, _Erstellen_ und _Löschen_ einschränken. Für das Anlegen und Bearbeiten von Verknüpfungen muss der Benutzer berechtigt sein, zumindest beide Entitäten anzuzeigen und eine von beiden zu bearbeiten. Über _Originale herunterladen_ kann das Herunterladen der hochgeladenen Medien in Original-Form erlaubt werden. Mit _Tagging_ können Benutzer*innen Entitäten verschlagworten, für die sie keine Bearbeitungsrechte haben.
 
 
 Um Entitäten einer Sammlung in eine andere zu verschieben kann das Icon ![Arrows right](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/arrows_right.gif) genutzt werden.
@@ -351,7 +351,7 @@ Sind alle verpflichtenden Felder ausgefüllt, aber anschließend muss die Eingab
 
 Jede neu angelegte Entität erhält eine UUID. Die UUID ist eine automatisch generierte Zeichenfolge, die die Entität eindeutig und persistent identifiziert. Anhand der UUID lässt sich die Entität also unabhängig von Veränderungen in den Feldern Titel/Name und die Entitätsnummer (im Falle von Medien) immer finden. Sie wird auf der Entitätsseite unter den Stammdaten aufgeführt und kann sowohl über die _Einfache Suche_ als auch die _Expertensuche_ eingegeben werden.
 
-Wie die Felder zu befüllen sind, hängt ganz von der Konfoíguration der einzelnen Datenbank ab. Im günstigsten Fall wird die Eingabe durch Hilfetexte unterstützt, die von den Administrator \_innen angelegt werden können. Zusätzlich empfiehlt es sich eigene Handreichungen für die Editor\_innen zu verfassen.
+Wie die Felder zu befüllen sind, hängt ganz von der Konfiguration der einzelnen Datenbank ab. Im günstigsten Fall wird die Eingabe durch Hilfetexte unterstützt, die von den Administrator \_innen angelegt werden können. Zusätzlich empfiehlt es sich eigene Handreichungen für die Editor\_innen zu verfassen.
 
 #### Verknüpfungen erstellen
 
@@ -359,7 +359,7 @@ Sobald eine Entität vollständig angelegt und gespeichert wurde, kann sie verkn
 
 Zum Anlegen der Verknüpfung wird die Ansicht der Entit geöffnet und das![Plus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png)-Icon unter der Überschrift $ / _Verknüpfungen_ aufgerufen. Anschließend öffnet sich ein Formular, mit folgenden Funktionen:
 
-* $ / _Relation_ : hier wird asugewählt welcher Relation die neue konkrete Verknüpfung der Entitäten angehören soll
+* $ / _Relation_ : hier wird ausgewählt welcher Relation die neue konkrete Verknüpfung der Entitäten angehören soll
 * $ / _Entität_ : hier ist die Entität anzugeben, zu der die Verknüpfung führen soll, dabei wird die Suche nach der betreffenden Entität unterstützt, durch a) eine Suche nach Stichworten, b) eine Ansicht der zuletzt angesehenen Entitäten und c) einer Ansicht der zuletzt angelegten Entitäten
 * _Weitere Eigenschaften_ _Hinzufügen_ : $ <!--- Bitte ergänzen -->
 * _Datierung_ _Hinzufügen_ : ermöglicht genauere Angaben zur Datierung und ist besonders interessant für Datenbanken zu historischen und archäologischen Themen
@@ -380,7 +380,7 @@ Es sind die:
 
 ### Bilddateien hochladen
 
-Bevor Bild- aber auch Textdateien als Entitäten des Entitätstyps "Medium" zur Verknüpfung mit anderen Medien zur verfügung stehen, müssen sie  für ConedaKOR verfügbar werden. Dies geschieht durch den händischen Upload der Dateien. Die Medien werden dabei jeweils bestimmten Sammlungen zugeordnet, deren Verwaltung bei den Administrator\_innen liegt. Innerhalb der einzelnen Sammlung sind die Medien in Gruppen gegliedert, mit denen der Upload und die anschließende Verknüpfung innerhalb der Datenbank organisiert wird und so das Arbeiten mit verteilten Aufgaben erleichert.
+Bevor Bild- aber auch Textdateien als Entitäten des Entitätstyps "Medium" zur Verknüpfung mit anderen Medien zur Verfügung stehen, müssen sie  für ConedaKOR verfügbar werden. Dies geschieht durch den händischen Upload der Dateien. Die Medien werden dabei jeweils bestimmten Sammlungen zugeordnet, deren Verwaltung bei den Administrator\_innen liegt. Innerhalb der einzelnen Sammlung sind die Medien in Gruppen gegliedert, mit denen der Upload und die anschließende Verknüpfung innerhalb der Datenbank organisiert wird und so das Arbeiten mit verteilten Aufgaben erleichtert.
 
 Für den Upload der Bilder sind folgende Schritte durchzuführen, die bestimmte Routinen auslösen:
 
@@ -451,7 +451,7 @@ Folgende Funktionen stehen im Formular der einfachen Suche zur Verfügung:
 
 Mit der _Expertensuche_ kann definiert werden, welche Verbindung zwischen den Suchbegriffen bestehen soll. Die Expertensuche bietet zunächst die Möglichkeit, nach einer bestimmten Entität über einen Feldwert in einer ihrer Eigenschaften zu finden. Durch die Ergänzung von _weiteren Kriterien_ wird die Suchanfrage über bestimmte Beziehungen zu anderen Suchbegriffen spezifiziert.
 
-Bei einer Suche mit _weiteren Kriterien_ kann die obere Suchmaske auch leer gelassen werden und die Anfrage ausschließlich über die verknüpften Entitäten formuliert werden. Dabei ist zu beachten, dass das System die ‚weiteren Kriterien‘ auch sttes dann berücksichtigt, wenn dort im Namensfeld nichts eingetragen ist. Soll die Suche neu aufgebaut oder modifiziert werden, sind die _weiteren Kriterien_ zu entfernen. 
+Bei einer Suche mit _weiteren Kriterien_ kann die obere Suchmaske auch leer gelassen werden und die Anfrage ausschließlich über die verknüpften Entitäten formuliert werden. Dabei ist zu beachten, dass das System die ‚weiteren Kriterien‘ auch stets dann berücksichtigt, wenn dort im Namensfeld nichts eingetragen ist. Soll die Suche neu aufgebaut oder modifiziert werden, sind die _weiteren Kriterien_ zu entfernen. 
 
 
 #### Navigieren entlang der Verknüpfungen
@@ -473,7 +473,7 @@ Die ‚Medien‘ selbst sind nicht eigenständig, sondern über mit ihnen verkn�
 Die Zwischenablage ermöglicht das Sammeln beliebig vieler Entitäten im Verlauf der Recherche. Der Eintrag in die Zwischenablage erfolgt wahlweise über die Checkbox in der Ergebnisliste der Suche oder auch über die Checkbox auf der jeweiligen Entitätsansicht. Die Zwischenablage kann anschließend gesammelt heruntergeladen werden. Für Medien muss dabei ein Zwischenschritt vorgenommen werden, denn in der Zwischenablage sind die Entitäten eingetragen, nicht die mit ihnen verknüpften Medien.
 *In den Suchergebnissen angezeigten Entitäten zugehörige Abbildungen – ‚Medien‘ – (siehe Markierung) dienen als direkter Link zu der jeweiligen Bilddatei, nicht zu der entsprechend als Suchergebnis gelisteten Entität.*
 
-<!-- @Thorsten und @Moritz: das ist mir hier nich nicht ganz klar -->
+<!-- @Thorsten und @Moritz: das ist mir hier noch nicht ganz klar -->
 Um später die gefundenen Abbildungen gesammelt herunterladen zu können, ist es wichtig die Abbildungsentitäten, die ‚Medien‘, (nicht die Werkentitäten), in einer entsprechenden ‚Eigenen Gruppe‘ zu speichern. Das Ablegen von Entitäten in einer ‚Eigenen Gruppe‘ läuft über den Zwischenschritt der Speicherung in der Zwischenablage.
 Von dort können die Entitäten weiter in eine Gruppe verschoben werden. Wählen Sie dafür in der Zwischenablage sämtliche in die ‚Eigene Gruppe‘ zu verschiebenden Entitäten durch ein Häkchen vor den jeweiligen Entitäten aus und klicken dann im Dropdownmenü unter ‚Aktion‘ auf die Option ‚Eigenen Gruppe hinzufügen‘. Klicken Sie nun auf den ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png) Button. <br/>Sie können sich  über das „zip“-Symbol ![Zip-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-zip.png) 
 in der entsprechenden ‚Eigenen Gruppe‘ alle Abbildungen dieser Gruppe gesammelt in einer Zip-Datei ziehen.
