@@ -236,7 +236,7 @@ Die Relationen können über eine Anzahl von verpflichtenden und optionalen Feld
 * _Permitted type (from)_: hier wird über ein Dropdown Menü der Entitätstyp gewählt von dem aus die Relation erfolgt
 * _Permitted type (to)_: über ein Dropdown Menü wird der Entitätstyp ausgewählt zu dem die Verbindung aufgebaut wird
 
-##### optionale Felder
+##### Optionale Felder
 
 ConedaKOR unterstützt die Verwendung von Standards und Wikidata mit folgenden Funktionen:
 
@@ -292,109 +292,62 @@ Es sind die:
 * $ / _Ungültige Entitäten_ : $$ <!--- @Moritz und @Thorsten: worum geht es dabei? --->
 
 
+### Bilddateien hochladen
 
-<!--**Entitätsnummer**<br/>
+Bevor Bild- aber auch Textdateien als Entitäten des Entitätstyps "Medium" zur Verknüpfung mit anderen Medien zur verfügung stehen, müssen sie  für ConedaKOR verfügbar werden. Dies geschieht durch den händischen Upload der Dateien. Die Medien werden dabei jeweils bestimmten Sammlungen zugeordnet, deren Verwaltung bei den Administrator\_innen liegt. Innerhalb der einzelnen Sammlung sind die Medien in Gruppen gegliedert, mit denen der Upload und die anschließende Verknüpfung innerhalb der Datenbank organisiert wird und so das Arbeiten mit verteilten Aufgaben erleichert.
+
+Für den Upload der Bilder sind folgende Schritte durchzuführen, die bestimmte Routinen auslösen:
+
+1. _Multiupload_ öffnet im zentralen Bildschirmbereich die Funktion _Medien anlegen_
+
+2. Dropdownmenü _Sammlung_ : hier wird die Sammlung ausgewählt, in die die Abbildungen eingefügt werden sollen 
+
+3. Ablage der hochgeladenen Bilder in einer "Gruppe". CondeaKOR speichert automatisch die innerhalb eines Tages von einer Nutzer\_in hochgeladenen Bilddateien in einer _Eigenen Gruppe_, die mit dem Datum des Tages bezeichnet ist. Alternativ kann aber auch im Feld _Eigene Gruppe_ vor dem Hochladen eine bereits bestehende Gruppe ausgewählt werden oder eine eigene, mit einem frei zu vergebenden Namen erstellt werden.
+
+4. _Dateien hinzufügen_ : im Explorer-Verzeichnis können die Dateien per Klick ausgewählt werden und werden in einer Liste für den Upload eingetragen, die sich im zentralen Bildschirmbereich aufbaut. Die Liste kann bearbeitet werden, indem einzelne Einträge über ![X-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) gelöscht werden, oder auch die ganze Liste per _Liste leeren_ entfernt wird
+
+5. _Upload_ / _Hochladen_ : alle in der Liste eingetragenen Dateien werden in die Gruppe geladen udn werden dadurch zu "Medien". Sie können anschließend unter dem Menüpunkt "Neue Einträge" im linken Bildschirmbereich gefunden werden. 
+
+Die Medien stehen nun innerhalb der Sammlung und geordnet nach Gruppen für die weitere Verknüpfung bereit. 
+
+
+<!--@Moritz @Thorsten: ich weiß nicht so wirklich, was der Use Case ist und wohin das am besten gehört. **Entitätsnummer** 
 KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des ‚Mediums‘ angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/blaze/#entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zu der entsprechenden Entität ohne die Suchmaske bemühen zu müssen.-->
 
+## Die Datenbank zur Recherche nutzen 
+
+ConedaKOR ist entwickelt worden, um Nutzer\_innen unterschiedlicher Expertise bei der Suche nach Einträgen insbesondere aber Bildmaterial zu unterstützen. Entsprechend wird sowohl die eher klassische Suche über genaue Titel oder auch Stichworte in einem Suchschlitz, wie auch die Suche über eine Kombination von Werten in den verschiedenen Feldern ermöglicht. Zusätzlich eröffnet sich über das Navigieren entlang der Verknüpfungen die assoziative Suche im Sinne der Serendipität. 
 
 
+### Die einfache Suche
 
-##  Eingabemasken der Entitätstypen
+Die _Einfache Suche_ ist eine Ein-Feld-Suche. Das System sucht nach Übereinstimmungen der Suchbegriffe im Namen einer Entität und in den Namen der verknüpften Entitäten. Im Suchfeld können beliebig viele Begriffe kombiniert werden.
 
+Die Suchfunktion von ConedaKOR weist unabhängig von der jeweiligen Datenbank folgende Eigenschaften auf:
 
-### Allgemeine Felder
-
-  **Titel / Name**<br/>
-Das Feld ‚Titel / Name‘ identifiziert die Entität eindeutig im System.
-Ein Name kann so nicht zweimal in der Datenbank auftauchen.
-
-* Upload $$
-
-
-## In der Datenbank recherchieren
-
-
-# Bildrecherche
-
-Die Bildrecherche ist der $primäre Zweck der Datenbank ConedaKOR. Dabei soll das
-Bildmaterial zu Gegenständen der kunsthistorischen Wissenschaft mit möglichst
-umfassenden Informationen versehen und in entsprechend nachprüfbarer Weise
-zugänglich gemacht werden. Besonders wichtig ist dabei die Ermöglichung
-der gezielten Suche nach Abbildungen und deren eindeutige Identifizierung. Im
-Folgenden sollen daher die Möglichkeiten zur Bildrecherche mit ConedaKOR
-genauer erläutert werden.
-
-Das System stellt mehrere Möglichkeiten zum Suchen und Finden von Abbildungen und Informationen
-zur Verfügung. Je nach Zielsetzung der Recherche bieten sich unterschiedliche Strategien an. Grundsätzlich lässt sich zwischen der Suche über eine direkte Suchanfrage im Suchmenü, welche eine Ergebnisliste liefert, und der Navigation durch das System über die Entitäten und Verknüpfungen unterscheiden.
-
-
-## Die Einfache Suche
-
-Die Einfache Suche ist eine Ein-Feld-Suche. Das System sucht nach Übereinstimmungen
-der Suchbegriffe im Namen einer Entität und in den Namen der verknüpften Entitäten.
-
-Im Suchfeld können beliebig viele Begriffe kombiniert werden.
-Bereits bei der Eingabe des Suchbegriffs wird im Feld darunter dessen Trefferanzahl angezeigt. Jeder gewählte Begriff kann über das ![X-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) wieder entfernt werden, um die Suche zu modifizieren.
-Mit dem Befehl ‚zurücksetzen‘ startet eine neue Suchanfrage. Über das Menüfeld ‚Entitätstyp‘ lässt sich die Ergebnisliste auf einen bestimmten Typ einschränken. Dies bezieht sich nicht auf die Suchbegriffe, sondern dient nur als Filter für die Suchergebnisse.
-
-$Change Die Eingabe „Caravaggio“ und der Typ ‚Alle‘ liefert demnach unter anderem:
-  * Personen, die im Namen „Caravaggio“ tragen
-  * Personen, die als Autor einer Literatur mit Namen „Caravaggio“ auftreten
-  * Werke, die von einer Person mit Namen „Caravaggio“ geschaffen wurden
-  * Werke, die aus einer Literatur mit Namen „Caravaggio“ stammen
-
-
-**Zur Suchmaschine:**
-  * KOR unterstützt eine ‚Und‘-Suche, eine ‚Oder‘-Suche ist nicht möglich.
+  * Die _Und_-Suche zweier Begriffe ist möglich, eine _Oder_-Suche dagegen nicht
   * Groß- und Kleinschreibung wird nicht berücksichtigt, ausgenommen sind jedoch Sonderzeichen!
   * Das System sucht auch nach unvollständigen Worten. Bsp.: Die Eingabe „Pica“ führt u.a. zu „Picasso“ und „Picabia“.
 
-Zu empfehlen ist überdies die getrennte Eingabe der Suchbegriffe. Dies bedeutet,
-dass jedes Wort einzeln und nicht zusammen mit anderen Wörtern (durch Leerzeichen
-getrennt) zur Suche hinzugefügt werden sollte. Dabei ist es ratsam, nur nach
-Nomen zu suchen. Suchen Sie also nach Manets Frühstück im Grünen, sollten die
-Wörter „Manet“, „Frühstück“ und „Grünen“ jeweils einzeln eingegeben und gesucht
-werden. So können einzelne Suchbegriffe nachträglich auch wieder einzeln aus der
-Suche entfernt werden.
+Folgende Funktionen stehen im Formular der einfachen Suche zur Verfügung:
+
+* _Entitätstyp_ : schränkt die Suche nach den Begriffen auf die Entitäten des gewählten Typs ein
+*![X-Button](https://raw.githubusercontent.com/coneda/kor_lei) $ :  erlaubt das Löschen eines einzlenen Suchbegriffs, um die Abfrage anzupassen
+* _zurücksetzen_: löst eine neue Suchanfrage aus
+
+### Die Expertensuche
+
+Mit der _Expertensuche_ kann definiert werden, welche Verbindung zwischen den Suchbegriffen bestehen soll. Die Expertensuche bietet zunächst die Möglichkeit, nach einer bestimmten Entität über einen Feldwert in einer ihrer Eigenschaften zu finden. Durch die Ergänzung von _weiteren Kriterien_ wird die Suchanfrage über bestimmte Beziehungen zu anderen Suchbegriffen spezifiziert.
+
+Bei einer Suche mit _weiteren Kriterien_ kann die obere Suchmaske auch leer gelassen werden und die Anfrage ausschließlich über die verknüpften Entitäten formuliert werden. Dabei ist zu beachten, dass das System die ‚weiteren Kriterien‘ auch sttes dann berücksichtigt, wenn dort im Namensfeld nichts eingetragen ist. Soll die Suche neu aufgebaut oder modifiziert werden, sind die _weiteren Kriterien_ zu entfernen. 
 
 
-**Die Ergebnisliste**<br/>
-Im rechten Bereich werden die Suchergebnisse aufgelistet. Unter dem Titel wird der Entitätstyp aufgeführt. Sind mehrere Entitäten gefunden worden, können Sie über die Pfeilsymbole rechts oben weiterblättern, es werden jeweils 10 Ergebnisse pro Seite angezeigt. Entitäten aus der Ergebnisliste der Suche können in die Zwischenablage aufgenommen werden, indem Sie in der Liste ein Häkchen im Kasten vor der Entität setzen.
+## Navigieren entlang der Verknüpfungen
 
-Die ‚Medien‘ selbst sind nicht eigenständig, sondern über mit ihnen verknüpfte Entitäten in den Suchergebnissen gelistet. Sind in einer Ergebnisliste Vorschauansichten von Bildmaterial zu sehen, dienen die entsprechenden Abbildungen aber als direkter Link zum ‚Medium‘, also der Bilddatei selbst; dies ist unabhängig davon, unter welchem Entitätstyp die Abbildung in den Suchergebnissen angezeigt wird.
+Die Oberfläche von ConedaKOR ist darauf ausgelegt, dass die Nutzer\_innen assoziativ und geleitet von den Verknüpfungen zwischen den Entitäten suchen können. Dies ist besonders attraktiv für alle, die sich mit den Inhalten der Datenbank neu vertraut machen wollen, und nur bedingt über ausgedehnte Fachkenntnisse zu den Inhalten verfügen, die die Datenbank vorsieht.
 
-<br/>![Medium-Suche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/suche-reni-medium.png)<br/>
-*In den Suchergebnissen angezeigten Entitäten zugehörige Abbildungen – ‚Medien‘ – (siehe Markierung) dienen als direkter Link zu der jeweiligen Bilddatei, nicht zu der entsprechend als Suchergebnis gelisteten Entität.*
+Jede Entitätsseite bietet eine Übersicht aller bestehenden Verknüpfungen zu anderen Entitäten an, und öffnet diese jeweils auf einen Klick hin. betont werden mit dieser Suche vor allem Zusammenhänge zwischen Entitäten, die sich nur bedingt über die Titel, Urheberschaft oder ähnliches abbilden. 
 
-
-
-## Navigieren durch das System
-
-Das System und die Oberfläche von KOR ist darauf ausgelegt, dass sich der Benutzer
-innerhalb des Systems, d.h. von Entität zu Entität, frei bewegen kann. Die
-Verknüpfungen dienen dabei als Pfade, über die man zu den anderen Entitäten gelangen kann.
-Auf jeder Entitätsseite sehen Sie eine Übersicht über alle Verknüpfungen zu anderen
-Entitäten im System. Über einen Klick auf die jeweilige Entität gelangen Sie zur
-Ansichtseite dieser Entität und sehen wiederum weitere Verknüpfungen.
-
-Die Verknüpfungen bieten neben der reinen Information auch bei der Bildrecherche eine Alternative zu einer Suchanfrage über das Suchmenü. So können bspw. auf der Entitätsseite eines Künstlers alle mit dieser Person verknüpften Werke inklusive der zugehörigen Abbildungen angezeigt werden.
-
-
-*Auf der Entitätsseite einer Künstler-Person sind unter ‚hat geschaffen‘ alle ihre in der Datenbank verzeichneten Werke zu finden. Durch das Klicken auf das Symbol ![Ausklappen-Knopf](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-ausklappen.png) lassen sich Vorschauansichten der jeweils zu diesen Werken vorhandenen Bilddateien ausklappen.*
-
-## Expertensuche
-
-Bei der Expertensuche können Sie genau definieren, welche Verbindung zwischen
-den Suchbegriffen stehen soll. Die Expertensuche bietet zunächst die
-Möglichkeit, nach einer bestimmten Entität zu suchen und diese u.a. über eine
-Datierung zu definieren. Durch die Ergänzung von ‚weiteren Kriterien‘ können Sie die
-Suchanfrage über bestimmte Relationen zu anderen Suchbegriffen spezifizieren.
-Bei einer Suche mit ‚weiteren Kriterien‘ kann die obere Suchmaske auch leer
-gelassen werden und die Anfrage ausschließlich über die verknüpften Entitäten
-formuliert werden. Beachten Sie, dass das System die ‚weiteren Kriterien‘ auch
-berücksichtigen wird, wenn dort im Namensfeld nichts eingetragen ist. Entfernen
-Sie daher die ‚weiteren Kriterien‘, wenn Sie die Suche neu aufbauen oder
-modifizieren möchten.
 
 
 
@@ -410,40 +363,15 @@ in der entsprechenden ‚Eigenen Gruppe‘ alle Abbildungen dieser Gruppe gesamm
 <br/>![Zwischenablage-Gruppe](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/eigene-gruppe-zfg.png)<br/>
 *Um Entitäten einer ‚Eigenen Gruppe‘ hinzuzufügen, ist die entsprechende Aktion in der Zwischenablage zu wählen.*
 
+**Die Ergebnisliste**<br/>
+Im rechten Bereich werden die Suchergebnisse aufgelistet. Unter dem Titel wird der Entitätstyp aufgeführt. Sind mehrere Entitäten gefunden worden, können Sie über die Pfeilsymbole rechts oben weiterblättern, es werden jeweils 10 Ergebnisse pro Seite angezeigt. Entitäten aus der Ergebnisliste der Suche können in die Zwischenablage aufgenommen werden, indem Sie in der Liste ein Häkchen im Kasten vor der Entität setzen.
 
-# Eingabe
+Die ‚Medien‘ selbst sind nicht eigenständig, sondern über mit ihnen verknüpfte Entitäten in den Suchergebnissen gelistet. Sind in einer Ergebnisliste Vorschauansichten von Bildmaterial zu sehen, dienen die entsprechenden Abbildungen aber als direkter Link zum ‚Medium‘, also der Bilddatei selbst; dies ist unabhängig davon, unter welchem Entitätstyp die Abbildung in den Suchergebnissen angezeigt wird.
 
-## Bilddatei hochladen
+<br/>![Medium-Suche](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/suche-reni-medium.png)<br/>
+*In den Suchergebnissen angezeigten Entitäten zugehörige Abbildungen – ‚Medien‘ – (siehe Markierung) dienen als direkter Link zu der jeweiligen Bilddatei, nicht zu der entsprechend als Suchergebnis gelisteten Entität.*
 
-Mit einem Klick auf den Menüpunkt **Multiupload** öffnet sich im Hauptfenster die Funktion ‚Medien anlegen‘, welche das Hochladen von Bilddateien ermöglicht. Hierzu muss im Dropdownmenü ‚Sammlung‘ eine aufnehmende Sammlung für die hochzuladenden Abbildungen ausgewählt werden. Bei diesen Sammlungen gelten unterschiedliche Zugriffsrechte durch diverse Nutzergruppen, so dass mit dieser Auswahl auch der Zugriff auf das hochgeladene Medium entschieden wird.
-
-<br/>![Auswahl einer Sammlung](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/sammlungen.png)<br/>
-*Dieses Schema zeigt die standardmäßige Vorgehensweise bei der Sammlungszuordnung.*
-
-Das System speichert automatisch die innerhalb eines Tages durch einen „Nutzer B“ hochgeladenen Bilddateien in einer ‚Eigenen Gruppe‘, mit dem Datum des Tages als Namen. Im Feld ‚Eigene Gruppe‘ kann vor dem Hochladen ebenso eine Gruppe mit einem frei zu vergebenden Namen für den entsprechenden Datensatz gewählt oder erstellt werden.
-
-<br/>![Medium-anlegen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/med-an.png)<br/>
-*Die Funktion ‚Medien anlegen‘ im Hauptfenster.*
-
-Unter ‚Dateien hinzufügen‘ öffnet sich ein Fenster, in welchem die entsprechenden Bilddateien
-im Explorer-Verzeichnis gesucht, bzw. ausgewählt werden können. Durch einen Klick auf ![Datei-Öffnen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/dat-oeff.png) erscheinen die
-Dateien in einer Liste im rechten Feld des Hauptfensters oberhalb der Optionen ‚Hochladen‘ und ‚Liste leeren‘. Einzelne Dateien können nun durch das Symbol ![X-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-x.png) wieder aus der Upload-Liste entfernt werden.
-
-Nach einem Klick auf ‚Hochladen‘ gibt eine Fortschrittsanzeige den Verlauf des Uploads an. Fertig hochgeladene Dateien
-verschwinden aus der Upload-Liste und können dann unter ‚Neue Einträge‘ gefunden werden.
-Ist eine ‚Aktuelle Entität‘ ausgewählt, werden die Abbildungen beim Hochladen direkt mit der
-gewählten Entität verknüpft. Da in der Regel mehrere aus einer Literaturvorlage digital reproduzierten
-Abbildungen in einem Arbeitsschritt in die Datenbank geladen werden, empfiehlt es sich,
-vor dem Hochladen die entsprechende Literatur ggf. neu anzulegen und als ‚Aktuelle Entität‘ zu markieren.
-
-
-## Entitäten und Verknüpfungen
-
-
-
-
-
-
+---
 
 
 
