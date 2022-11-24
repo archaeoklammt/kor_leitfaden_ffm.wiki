@@ -2,7 +2,18 @@
 
 ## Zielgruppe des Leitfadens
 
-Dieser Leitfaden richtet sich an Nutzer_innen, die ihre Daten mit der Software ConedaKOR erfassen, verwalten und speichern möchten. CondeaKOR erlaubt ein granulares Rechtemanagment, das zwischen der Administration, dem Eingeben und Editieren von weiteren Datensätzen sowie schließlich der Suche in der Datenbank unterscheidet. Diese Rollen werden als _Administrator\_in_, _Editor\_in_ und _Nutzer\_in_ bezeichnet.
+Dieser Leitfaden richtet sich an Wissenschaftler\_innen udn Institutionen, die ihre Daten mit der Software ConedaKOR erfassen, verwalten und speichern möchten. CondeaKOR erlaubt ein granulares Rechtemanagment, das zwischen der Administration, dem Eingeben und Editieren von weiteren Datensätzen sowie schließlich der Suche in der Datenbank unterscheidet. Diese Rollen werden als _Administrator\_in_, _Editor\_in_ und _Nutzer\_in_ bezeichnet. Der Leitfaden ist in vier Abschnitte gegliedert, die sich auf die Bedarfe und Aufgaben dieser drei Rollen richten.
+
+| Rolle | Abschnitt Leitfaden | Abstract |
+| --- |--- |--- |
+| alle | Was ist die Idee von ConedaKOR? | allgemein zu ConedaKOR|
+| alle | Erste Orientierung GUI und Grundfunktionen | Einstieg |
+| Administrator\_in | Die Datenbank anlegen und grundlegend konfigurieren | Alles zur Konfiguration der Datenbank und der Modellierung der Daten |
+| Administrator\_innen | |alles zu der Verwaltung von Sammlungen und Verzeichnissen zur Strukturierung von Bereichen in der Datenbank | 
+| Editor\innen | Daten eingeben | Vorgehensweisen zur Eingabe und Pflege der Daten |
+| Nutzer\_innen | In der Datenbank recherchieren | Informationen zur Suche und Verwaltung der Ergebnisse | 
+| Nutzer\_innen | Schnittstellen | Information zu der OAIPMH und JSON Schnittstelle | 
+
 
 Eine erste Übersicht zu Struktur und Funktionen von ConedaKOR bieten außerdem diese Videos:
 
@@ -14,13 +25,21 @@ Um ConedaKOR zunächst einmal auszuprobieren, bietet sich ein Betrieb in einem D
 
 ## Was ist die Idee von ConedaKOR?
 
+### Graphdatenbanksystem
+
 ConedaKOR ist eine Software für die Archivierung, Verwaltung und Recherche von Bild- und Metadaten auf einer gemeinsamen, webbasierten Oberfläche. Konzeptuell ist ConedaKOR als Graphdatenbanksystem realisiert. Das bedeutet, in der Datenbank werden die eingegebenen Informationen als Entitäten und Beziehungen zwischen Entitäten verwaltet. Dabei sind die Entitäten Knoten und die Beziehungen Kanten in einem gemeinsamen Graph. 
 
 Dank dieser Struktur kann sehr einfach z.B. zwischen einem Objekt als eine Entität eines Typs und z.B. den verschiedenen Abbildungen dieses Objekts als Entitäten eines weiteren Typs unterschieden werden. Ebenso können ein Konzept (z.B. ein Theaterstück, ein Typus, ein Motiv) und seine Realisierungen (Aufführungen eines Theaterstücks, Belegexemplare eines Typus, Anwendung des Motivs in einer Geschichte, einem Bild) getrennt angelegt und verwaltet werden. Die Entitäten werden dann mit einer Beziehung so verbunden, dass ihr Zusammenhang klar wird (etwa: B zeigt A, B gehört dem Typ A an; B ist Teil von A). Durch die Hinzunahme weiterer Entitäten und Entitätstypen entsteht so ein Geflecht aus Beziehungen, das nicht nur Informationen zur einzelnen Entität liefert, sondern auch ein interaktives Navigieren durch die Datenbank ermöglicht. Die Datenbank ConedaKOR basiert also auf einem System virtueller Entitäten, die durch Relationen miteinander verbunden sind.
 
 Im Graphmodell von ConedaKOR sind diese Entitäten und Relationen typisiert, d. h. übergeordneten Typen zugeordnet. Dadurch können die möglichen Verknüpfungen im Graphen so gesteuert werden, dass keine unlogischen, fehlerhaften Angaben die spätere Nutzung erschweren. Dank weiterer freier Attribute können die Entitäten, mit zusätzlichen Informationen angereichert werden. Auch die Referenzierung auf kontrollierte Vokabulare, Normdaten oder Wikidata ist möglich (Video $C).
 
-### Zur Geschichte der Software und ihren besonderen Stärken
+#### Verschiedene Suchfunktionen für Nutzer\_innen unterschiedlicher Fachkenntnis
+
+#### Besondere Komptenz in der Verwaltung von Bild- und Textmedien
+
+#### Flexible Struktur für große und kleine Projekte
+
+#### Zur Geschichte der Software ~~und ihren besonderen Stärken~~
 
 ConedaKOR ist anfänglich aus einem konkreten Anwendungsfall, der Organisation der Bilddatenbank des kunstgeschichtlichen Instituts der Goethe Universität Frankfurt, heraus entwickelt worden. Anschließend wurde die Software auch von anderen Institute der Kunstgeschichte und benachbarten Fachdisziplinen eingesetzt. ConedaKOR ist dabei aber keine Datenbanklösung für die Kunstgeschichte, sondern eine Software mit der ganz unabhängig vom Inhalt und der Fachrichtung Daten erfasst und verwaltet werden können. Besonders gut unterstützt ConedaKOR erstens die Verwaltung von Daten, zu denen es Abbildungen (oft mehr als eine) gibt, und zweitens die Verwendung von Normdaten, die Einbeziehung von Schemata und die Interaktion mit Wikidata.
 
@@ -314,12 +333,42 @@ Die Medien stehen nun innerhalb der Sammlung und geordnet nach Gruppen für die 
 <!--@Moritz @Thorsten: ich weiß nicht so wirklich, was der Use Case ist und wohin das am besten gehört. **Entitätsnummer** 
 KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des ‚Mediums‘ angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/blaze/#entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zu der entsprechenden Entität ohne die Suchmaske bemühen zu müssen.-->
 
+
+## Nutzung der Zwischenablage
+
+Die Zwischenablage dient nicht nur als vorübergehende Sammlung von Entitäten,
+sondern kann auch dazu verwendet werden, Operationen mit mehreren Entitäten
+durchzuführen. Dies ist besonders bei der Eingabe nützlich.<br/>
+Unter der Zwischenablage finden sich zwei Dropdownmenüs:
+Das Menü ‚Auswahl‘ erlaubt es, in einem Klick ausschließlich Entitäten eines beliebigen
+Typs auszuwählen. Im Menüfeld ‚Aktion‘ können Sie die gewünschte Operation definieren, die sie
+mit den ausgewählten Entitäten dürchführen möchten. Über den Befehl ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png)
+wird diese Operation dann durchgeführt. Ein Beispiel:
+  * Sie haben mehrere Werke eines Künstlers angelegt. Legen Sie jedes Werk in
+    die Zwischenablage. Nach dem Anlegen (oder Suchen) der Entität des Künstlers
+    markieren Sie diese als ‚Aktuelle Entität‘. Nun wählen sie in der
+    Zwischenablage entweder manuell über Häkchen oder über das Auswahlmenü die
+    entsprechenden Werke aus. Im Dropdownmenü der Aktionen können sie durch die
+    Auswahl ‚verknüpfen mit‘ alle ‚Werke‘ gleichzeitig mit der Entität der ‚Person‘
+    verknüpfen. Achten Sie allerdings darauf, dass hier nur eine Relation ausgewählt
+    werden kann und diese für alle ‚Werke‘ passen muss.
+
+<br/>![Optionen-Zwischenablage](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/opt-zwsal.png)<br/>
+*Entitäten, welche in der ‚Zwischenablage‘ gespeichert sind, können in Gruppen mit einer anderen Entität verknüpft werden.*
+
+Des Weiteren besteht über die Zwischenablage die Möglichkeit, Entitäten, welche versehentlich mehrfach zu
+dem selben Gegenstand angelegt wurden, zu einer einzigen Entität zusammenzuführen. Diese Operation
+nennt sich ‚verschmelzen‘.
+
+
+
 ## Die Datenbank zur Recherche nutzen 
 
 ConedaKOR ist entwickelt worden, um Nutzer\_innen unterschiedlicher Expertise bei der Suche nach Einträgen insbesondere aber Bildmaterial zu unterstützen. Entsprechend wird sowohl die eher klassische Suche über genaue Titel oder auch Stichworte in einem Suchschlitz, wie auch die Suche über eine Kombination von Werten in den verschiedenen Feldern ermöglicht. Zusätzlich eröffnet sich über das Navigieren entlang der Verknüpfungen die assoziative Suche im Sinne der Serendipität. 
 
+### Verschiedene Formen der Suche
 
-### Die einfache Suche
+#### Die einfache Suche
 
 Die _Einfache Suche_ ist eine Ein-Feld-Suche. Das System sucht nach Übereinstimmungen der Suchbegriffe im Namen einer Entität und in den Namen der verknüpften Entitäten. Im Suchfeld können beliebig viele Begriffe kombiniert werden.
 
@@ -335,23 +384,20 @@ Folgende Funktionen stehen im Formular der einfachen Suche zur Verfügung:
 *![X-Button](https://raw.githubusercontent.com/coneda/kor_lei) $ :  erlaubt das Löschen eines einzlenen Suchbegriffs, um die Abfrage anzupassen
 * _zurücksetzen_: löst eine neue Suchanfrage aus
 
-### Die Expertensuche
+#### Die Expertensuche
 
 Mit der _Expertensuche_ kann definiert werden, welche Verbindung zwischen den Suchbegriffen bestehen soll. Die Expertensuche bietet zunächst die Möglichkeit, nach einer bestimmten Entität über einen Feldwert in einer ihrer Eigenschaften zu finden. Durch die Ergänzung von _weiteren Kriterien_ wird die Suchanfrage über bestimmte Beziehungen zu anderen Suchbegriffen spezifiziert.
 
 Bei einer Suche mit _weiteren Kriterien_ kann die obere Suchmaske auch leer gelassen werden und die Anfrage ausschließlich über die verknüpften Entitäten formuliert werden. Dabei ist zu beachten, dass das System die ‚weiteren Kriterien‘ auch sttes dann berücksichtigt, wenn dort im Namensfeld nichts eingetragen ist. Soll die Suche neu aufgebaut oder modifiziert werden, sind die _weiteren Kriterien_ zu entfernen. 
 
 
-## Navigieren entlang der Verknüpfungen
+#### Navigieren entlang der Verknüpfungen
 
 Die Oberfläche von ConedaKOR ist darauf ausgelegt, dass die Nutzer\_innen assoziativ und geleitet von den Verknüpfungen zwischen den Entitäten suchen können. Dies ist besonders attraktiv für alle, die sich mit den Inhalten der Datenbank neu vertraut machen wollen, und nur bedingt über ausgedehnte Fachkenntnisse zu den Inhalten verfügen, die die Datenbank vorsieht.
 
 Jede Entitätsseite bietet eine Übersicht aller bestehenden Verknüpfungen zu anderen Entitäten an, und öffnet diese jeweils auf einen Klick hin. betont werden mit dieser Suche vor allem Zusammenhänge zwischen Entitäten, die sich nur bedingt über die Titel, Urheberschaft oder ähnliches abbilden. 
 
-
-
-
-## Ordnen und Speichern der Ergebnisse
+### Ordnen und Speichern der Ergebnisse
 
 Während der Recherche können Sie beliebig viele Entitäten in die Zwischenablage legen, um später einen schnellen Zugriff auf diese Entitäten zu haben. Sie können eine Entität sowohl über das Häkchen in der Suchergebnisliste (s. Abb. links) als auch über das Symbol auf der Entitätsseite (s. Abb. rechts) in die Zwischenablage legen.
 
@@ -414,32 +460,6 @@ Die ‚Medien‘ selbst sind nicht eigenständig, sondern über mit ihnen verkn�
 * ##### Vorbilder, Bildzitate
 <br/>![Vorbild](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/vs_vorbild.png)
 
-
-## Nutzung der Zwischenablage
-
-Die Zwischenablage dient nicht nur als vorübergehende Sammlung von Entitäten,
-sondern kann auch dazu verwendet werden, Operationen mit mehreren Entitäten
-durchzuführen. Dies ist besonders bei der Eingabe nützlich.<br/>
-Unter der Zwischenablage finden sich zwei Dropdownmenüs:
-Das Menü ‚Auswahl‘ erlaubt es, in einem Klick ausschließlich Entitäten eines beliebigen
-Typs auszuwählen. Im Menüfeld ‚Aktion‘ können Sie die gewünschte Operation definieren, die sie
-mit den ausgewählten Entitäten dürchführen möchten. Über den Befehl ![Senden-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-send.png)
-wird diese Operation dann durchgeführt. Ein Beispiel:
-  * Sie haben mehrere Werke eines Künstlers angelegt. Legen Sie jedes Werk in
-    die Zwischenablage. Nach dem Anlegen (oder Suchen) der Entität des Künstlers
-    markieren Sie diese als ‚Aktuelle Entität‘. Nun wählen sie in der
-    Zwischenablage entweder manuell über Häkchen oder über das Auswahlmenü die
-    entsprechenden Werke aus. Im Dropdownmenü der Aktionen können sie durch die
-    Auswahl ‚verknüpfen mit‘ alle ‚Werke‘ gleichzeitig mit der Entität der ‚Person‘
-    verknüpfen. Achten Sie allerdings darauf, dass hier nur eine Relation ausgewählt
-    werden kann und diese für alle ‚Werke‘ passen muss.
-
-<br/>![Optionen-Zwischenablage](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/opt-zwsal.png)<br/>
-*Entitäten, welche in der ‚Zwischenablage‘ gespeichert sind, können in Gruppen mit einer anderen Entität verknüpft werden.*
-
-Des Weiteren besteht über die Zwischenablage die Möglichkeit, Entitäten, welche versehentlich mehrfach zu
-dem selben Gegenstand angelegt wurden, zu einer einzigen Entität zusammenzuführen. Diese Operation
-nennt sich ‚verschmelzen‘.
 
 
 
