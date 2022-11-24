@@ -195,31 +195,13 @@ Ein Generator benötigt eine maschinenlesbare Bezeichnung im Feld _Name_, die au
 Um bei obigem Beispiel zu bleiben:
 
 ```html
-<a
-  ng-if="entity.dataset.viaf_id"
-  href='https://viaf.org/viaf/{{entity.dataset.viaf_id}}'
-  target='_blank'
->» Viaf.org</a>
-```
-
-Mit ``{{entity.dataset.<Feldname>}}`` kann also ein spezieller Feldwert eingesetzt werden. Das HTML-Attribut ``ng-if`` prüft zunächst, ob der Feldwert gesetzt ist und blendet das `a`-Element sonst aus.
-
-**[Ab Version 4.0]** gilt hierfür folgendes Format:
-
-```html
-<a if={entity.dataset.viaf_id} 
-   href='https://viaf.org/viaf/{entity.dataset.viaf_id}'   
-   target='_blank'
->» Wikidata</a>
-```
-
-**[Ab Version 4.0.1]** gilt hierfür folgendes Format:
-
-```html
 <% if (entity.dataset.wikidata_id) { %>
    <a href="https://viaf.org/viaf/<%= entity.dataset.viaf_id %>" target="_blank">» Viaf</a>
 <% } %>
 ```
+
+Mit ``{{entity.dataset.<Feldname>}}`` kann also ein spezieller Feldwert eingesetzt werden. Das HTML-Attribut ``ng-if`` prüft zunächst, ob der Feldwert gesetzt ist und blendet das `a`-Element sonst aus.
+
 
 #### Wikidata LookUp
 
@@ -265,22 +247,56 @@ Die Relationen können zudem untereinander in Hierarchien gegliedert werden, daz
 * _Stammtyp_ / _parent relation_: die hier angelegteHierarchie wird bei der Abfrage der Daten über die Schnittstellen relevant. Dabei ist darauf zu achten, dass die vom Stammtyp bereits eingeschränkte Kombinationen von erlaubten Entitätstypen durch die Relation nicht erweitert werden darf. Somit spielt die Hierarchie der Relationen mit der der Entitätstypen zusammen.
 * _abstract_: diese Relation ermöglicht das Einfügen von Stufen in der Hierarchie, die selbst aber nicht als konkrete Verknüpfungen zwischen Entitäten angelegt werden können. Sie dienen nur der Gliederung in komplexen Datenmodellen.
 
+---
 
 ## Daten eingeben
 
+### Überblick
+
+Die Dateinagbae erfordert die berechtigung als Editor\_in.
+
+Daten werden in ConedaKOR in Entitäten und ihre Vernüpfungen gegliedert (s. dazu auch [Was ist die Idee von ConedaKOR?]()). Entitätstypen und vorgegebene Relationen unterstützen dabei, die einzelnen Entitäten und Verknüpfungen richtig anzulegen. Weil ConedaKOR anfänglich für den Aufbau einer Bilddatenbank entwickelt wurde, gibt es eine erweiterte Funktionalität zum Upload von Bildern, die dann stets dem Entitätstyp "Medium" zugeordnet werden.
+
 #### Entität anlegen
 
-Entitäten können von allen Editor\_innen angelegt werden. 
+Das Anlegen einer Entität wird über die Funktion _Entität anlegen_ / _Create Entity_ ausgelöst, die sich am linken Bildschirmrand findet. Im Dropdownmenü wird die gewünschte Entität ausgewählt und anschließend öffnet sich im zentralen Bildschirmbereich ein Formular, das alle Felder zur Eingabe von Werten des jeweiligen Entitätstyps enthält. Erst wenn die Eingabe vollständig ist, wird die Entität gepeichert. 
+
+Sind alle verpflichtenden Felder ausgefüllt, aber anschließend muss die Eingabe unterbrochen werden, kann die Entität gespeichert werden (_save_) und zu einem späteren Zeitpunkt neu bearbeitet werden.
+
 Jede neu angelegte Entität erhält eine UUID. Die UUID ist eine automatisch generierte Zeichenfolge, die die Entität eindeutig und persistent identifiziert. Anhand der UUID lässt sich die Entität also unabhängig von Veränderungen in den Feldern Titel/Name und die Entitätsnummer (im Falle von Medien) immer finden. Sie wird auf der Entitätsseite unter den Stammdaten aufgeführt und kann sowohl über die _Einfache Suche_ als auch die _Expertensuche_ eingegeben werden.
 
-Um eine Entität anzulegen, muss unter "Create Entity" der entsprechende Entitätstyp ausgewählt werden, für den der neue Eintrag erzeugt werden soll. Anschließend öffnet sich im zentralen Bildschirmbereich die Eingabemaske,in die nun die Einträge vorgenommen werden. 
+Wie die Felder zu befüllen sind, hängt ganz von der Konfoíguration der einzelnen Datenbank ab. Im günstigsten Fall wird die Eingabe durch Hilfetexte unterstützt, die von den Administrator \_innen angelegt werden können. Zusätzlich empfiehlt es sich eigene Handreichungen für die Editor\_innen zu verfassen.
+
+#### Verknüpfungen erstellen
+
+Sobald eine Entität vollständig angelegt und gespeichert wurde, kann sie verknüpft werden und erhält damit alle zusätzlichen Informationen. Auch die Einbeziehung von Abbildungen geschieht erst über die Verknüpfung einer Entität mit einer anderen vom Typ "Medium". 
+
+Zum Anlegen der Verknüpfung wird die Ansicht der Entit geöffnet und das![Plus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png)-Icon unter der Überschrift $ / _Verknüpfungen_ aufgerufen. Anschließend öffnet sich ein Formular, mit folgenden Funktionen:
+
+* $ / _Relation_ : hier wird asugewählt welcher Relation die neue konkrete Verknüpfung der Entitäten angehören soll
+* $ / _Entität_ : hier ist die Entität anzugeben, zu der die Verknüpfung führen soll, dabei wird die Suche nach der betreffenden Entität unterstützt, durch a) eine Suche nach Stichworten, b) eine Ansicht der zuletzt angesehenen Entitäten und c) einer Ansicht der zuletzt angelegten Entitäten
+* _Weitere Eigenschaften_ _Hinzufügen_ : $ <!--- Bitte ergänzen -->
+* _Datierung_ _Hinzufügen_ : ermöglicht genauere Angaben zur Datierung und ist besonders interessant für Datenbanken zu historischen und archäologischen Themen
+
+Das Anlegen der Verknüpfung wird mit dem ![Sichern-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-sichern.png) abgeschlossen. 
+
+#### Entität bearbeiten
+
+Jede bereits vorhandene Entität kann jederzeit bearbeitet werden. Auf der Ansichtsseite der Entität wird über das Icon ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) das Eingabeformular aufgerufen.
+
+ConedaKOR vereinfacht die Dateneingabe zusätzlich, indem es am linken Bildschirmrand Funktionen anbietet, mit denen zuletzt eingegebene oder auch fehlerhaft eingegebene Entitäten leicht gefunden werden können.
+Es sind die:
+
+* _new entities_ / _Neue Entitäten_ : die $ zuletzt angelegten Entitäten <!--- @Moritz und @Thorsten: bitte Zahlenwert ergänzen --->
+* _isolated entities_ / _Isolierte Enititäten_ : Entitäten, die keine Verknüpfungen aufweisen
+* $ / _Ungültige Entitäten_ : $$ <!--- @Moritz und @Thorsten: worum geht es dabei? --->
+
+
 
 <!--**Entitätsnummer**<br/>
 KOR gibt zur Identifikation im Browser jeder Entität eine fortlaufende Nummer, diese wird in der Ansicht des ‚Mediums‘ angezeigt und ist im Adressfeld des Browsers sichtbar (kor.uni-frankfurt.de/blaze/#entities/**49413**). Über die Eingabe einer Nummer im Adressfeld gelangt man also auch zu der entsprechenden Entität ohne die Suchmaske bemühen zu müssen.-->
 
-#### Entität bearbeiten
 
-Eine bereits bestehende Entität kann bearbeitet, indem auf der Ansichtsseite der Entität das Symbol des Pen-Button aktiviert wird, und die Eingabemaske erscheint.
 
 
 ##  Eingabemasken der Entitätstypen
@@ -423,24 +439,10 @@ vor dem Hochladen die entsprechende Literatur ggf. neu anzulegen und als ‚Aktu
 
 ## Entitäten und Verknüpfungen
 
-**Entität anlegen**<br/>
-Um eine neue Entität anzulegen, klicken Sie im Navigationsmenü auf ‚Entität anlegen‘‚
-und wählen aus dem Dropdownmenü die gewünschte Entität. Im Hauptfenster öffnet
-sich daraufhin die Eingabemaske. <br/>
-
-<br/>![Entität-Anlegen-Menü](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/ea-ent-menu.png)<br/>
 
 
-**Verknüpfungen erstellen**<br/>
-In der Ansicht einer Entität als Nutzer A können Sie durch das Klicken auf das Symbol ![Plus-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-plus.png)
-neben ‚Verknüpfungen‘ die Maske zum Einrichten von Verknüpfungen öffnen. Unter ‚Relation‘ wählen Sie die Art der Verknüpfung aus.
-Unter dem Menüpunkt ‚Ziel‘ können Sie zwischen drei verschiedenen Wegen auswählen, wie eine Zielentität mit der offenen Entität durch eine neue Verknüpfung verbunden werden soll: a) Eine Suche nach Stichworten, b) eine Ansicht zuletzt angesehener Entitäten und c) eine Ansicht der zuletzt angelegten Entitäten. Weitere Eigenschaften und eine spezielle Zeitangabe zur Verknüpfung können durch den Klick auf ![Hinzufügen-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-hinz.png)
-angegeben werden.
 
-<br/>![Entität-Verknüpfung](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/ent-bearb.png)<br/>
-*Eine Entität des Typs ‚Werk‘ mit geöffneter Verknüpfungsmaske.*
 
-Die Verknüpfung wird durch ![Sichern-Button](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/button-sichern.png) angelegt.
 
 
 
