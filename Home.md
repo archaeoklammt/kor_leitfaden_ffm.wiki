@@ -103,7 +103,7 @@ Unter *Hilfe* können für einzelne Seiten von ConedaKOR individuelle Hilfetexte
 
 Als Graphdatenbank verwaltet ConedaKOR die Informationen als Knoten (Entitäten) und Kanten (Beziehungen). Die Entitäten können verschiedenen Entitätstypen zugeordnet werden, für die jeweils ein spezifisches Set von Eigenschaften festgelegt wird. Die Verwendung der einzelnen Beziehungen kann ebenfalls auf bestimmte Entitätstypen eingeschränkt werden. Auf diese Weise wird die Eingabe der Daten mit Regeln versehen und entsprechend ihre spätere Abfrage erleichtert.
 
-Trotz dieser einfachen Grundelemente können auch komplexe Zusammenhänge in der Datenbank modelliert werden, wie es die Übersicht der  [verknüpfungsschemata](https://github.com/coneda/kor_leitfaden_ffm/wiki#verkn%C3%BCpfungsschemata) zur ConedaKOR-Installation des Kunstgeschichtlichen Instituts der Goethe-Universität Frankfurt am Main demonstriert. 
+Trotz dieser einfachen Grundelemente können auch komplexe Zusammenhänge in der Datenbank modelliert werden, wie es die Übersicht der  [Verknüpfungsschemata](https://github.com/coneda/kor_leitfaden_ffm/wiki#verkn%C3%BCpfungsschemata) zur ConedaKOR-Installation des Kunstgeschichtlichen Instituts der Goethe-Universität Frankfurt am Main demonstriert. 
 
 Nicht alle Entitätstypen müssen auch mit konkreten Entitäten belegt werden, sondern können als abstrakte Begriffe die Anlage von Hierarchien der Entitätstypen ermöglichen. 
 
@@ -417,7 +417,7 @@ wird diese Operation dann durchgeführt. Ein Beispiel:
     verknüpfen. Achten Sie allerdings darauf, dass hier nur eine Relation ausgewählt
     werden kann und diese für alle ‚Werke‘ passen muss.
 
-<br/>![Optionen-Zwischenablage](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/opt-zwsal.png)<br/>
+
 *Entitäten, welche in der ‚Zwischenablage‘ gespeichert sind, können in Gruppen mit einer anderen Entität verknüpft werden.*
 
 Des Weiteren besteht über die Zwischenablage die Möglichkeit, Entitäten, welche versehentlich mehrfach zu
