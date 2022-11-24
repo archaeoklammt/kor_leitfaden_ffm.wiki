@@ -269,7 +269,7 @@ Vielfach ist es ein großer Vorteil, wenn innerhalb der Datenbanken dauerhaft bz
 
 Sammlungen und Verzeichnisse können nur von Administrator\_innen angelegt, verändert und gelöscht werden. Gruppen in den einzelnen Sammlungen können auch von Editor\innen angelegt und verändert werden.
 
-## Benutzergruppen
+### Benutzergruppen
 
 Hier lassen sich die oben schon erwähnten Benutzergruppen definieren. Ein/e
 Benutzer\_in kann mehreren Gruppen angehören.
@@ -282,7 +282,7 @@ und
 
 Eine Benutzergruppe legt einen _Name_ und eine optionale _Beschreibung_ fest.
 
-## Benutzerverwaltung
+### Benutzerverwaltung
 
 Die Benutzerverwaltung erlaubt das Verwalten der Benutzer\_innen, die sich an dieser
 Installation anmelden können. Benutzerkonten können nach einer bestimmten Zeit
