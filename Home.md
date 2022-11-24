@@ -148,7 +148,7 @@ ConedaKOR bietet im Default weitere Felder an, die eine Anpassung der Entitätst
 und die Feldbeschriftungen für den Namen und den eindeutigen Namen der Entitäten
 gesetzt werden.
 
-* _Schema_ und _Schema URL_ : Hiermit kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Typen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Wenn ein oder mehrere ‚Stammtypen‘ angegeben werden, kann eine Hierarchie von Entitätstypen erzeugt werden. Diese Struktur wird dann über die Schnittstellen mit ausgegeben. Dabei können Entitätstypen als ‚abstrakt‘ festgelegt werden und erfüllen damit eine Funktion zur hierarchischen Gliederung der Entitätstypen. Entsprechend können zu "abstrakten" Entitätstypen auch keine Entitäten angelegt werden.
+* _Schema_ und _Schema URL_ : Hiermit kann eine Kategorisierung vorgenommen werden, wenn etwa gleichnamige Typen aus verschiedenen Schemata (zum Beispiel CIDOC CRM) zum Einsatz kommen sollen. Wenn ein oder mehrere ‚Stammtypen‘ angegeben werden, kann eine Hierarchie von Entitätstypen erzeugt werden. Diese Struktur wird dann über die Schnittstellen mit ausgegeben. Dabei können Entitätstypen als ‚abstrakt‘ festgelegt werden und erfüllen damit eine Funktion zur hierarchischen Gliederung der Entitätstypen. Entsprechend können zu „abstrakten“ Entitätstypen auch keine Entitäten angelegt werden.
 
 #### Neue, eigene Felder definieren
 
@@ -168,7 +168,7 @@ Für jedes Feld muss der _Typ_ bestimmt werden, der einschränkt, welche Werte s
 
 Folgende Typen bietet ConedaKOR an:
 * _string_: ein Text oder eine Zahl, die aber vom System nicht als Zahlenwert behandelt wird. der Text kann maximal §§ Zeichen lang sein und enthält keine Umbrüche, Kursiv-Setzungen oder ähnliches
-*  _ISBN_: dieser Feldtyp ist für die Eingabe von ISBN Nummern ("$$$-$$$-$$$$") gedacht
+*  _ISBN_: dieser Feldtyp ist für die Eingabe von ISBN Nummern („$$$-$$$-$$$$“) gedacht
 * _multi-line text_: Eintrag eines mehrzeiligen Textes ist möglich
 * _select_: $$$
 * _regex_: erlaubt in einem zusätzlichen Feld einen [regulären Ausdruck](https://rubular.com/) einzugeben, mit dem die Eingabe validiert wird
@@ -194,11 +194,11 @@ Mit drei Checkboxen wird die Anzeige der Felder und ihr Verhalten gesteuert:
 
 * _is mandatory_: beim Anlegen  iner Entität dieses Typs muss ein Wert angegeben werden, ansonsten kann der Eingabevorgang nicht abgeschlossen werden
 * _visible on entity page_ : nur bei einem Check der Box wird das Feld und der eingebene Wert angezeigt 
-* _Identifier_:  Entitäten sind mit dem jeweiligen Feldwert über ‚/resolve//‘ auflösbar sind. Beispielsweise könnte eine Entität „Leonardo“ vom Typ „Person" mit einem Feld „gnd_id“, das als _Identifier_ typisiert ist, und Wert „118640445“ enthielte, über ‚/resolve/gnd_id/118640445‘ aufgefunden werden.
+* _Identifier_:  Entitäten sind mit dem jeweiligen Feldwert über ‚/resolve//‘ auflösbar sind. Beispielsweise könnte eine Entität „Leonardo“ vom Typ „Person“ mit einem Feld „gnd_id“, das als _Identifier_ typisiert ist, und Wert „118640445“ enthielte, über ‚/resolve/gnd_id/118640445‘ aufgefunden werden.
 
 #### Generatoren definieren um Verlinkungen zu ermöglichen
 
-Generatoren sind eine Möglichkeit, die Werte der Entitäten in Links und andere HTML-Snippets umzuwandeln. Damit ist es etwa möglich, den Wert "76353174" in einem Feld „viaf_id“ als Link zum Eintrag bei [Viaf.org](https://viaf.org/) anzuzeigen also als [https://viaf.org/viaf/76353174](https://viaf.org/viaf/76353174).
+Generatoren sind eine Möglichkeit, die Werte der Entitäten in Links und andere HTML-Snippets umzuwandeln. Damit ist es etwa möglich, den Wert „76353174“ in einem Feld „viaf_id“ als Link zum Eintrag bei [Viaf.org](https://viaf.org/) anzuzeigen also als [https://viaf.org/viaf/76353174](https://viaf.org/viaf/76353174).
 
 Die Symbole zum Anlegen ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif), Bearbeiten ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif) und Löschen ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif) entsprechen in ihrer Funktion denen oben beschriebenen (s. [Neue, eigene Felder definieren])
 
@@ -314,7 +314,7 @@ administrative Rollen angeben, wodurch Zugriff auf den Navigationspunkt
 
 ### Sammlungen
 
-Im linken Bildschirmbereich finden sich unter der Überschrift "Sammlungen" im default vier Funktionen zu ihrer Bearbeitung. 
+Im linken Bildschirmbereich finden sich unter der Überschrift „Sammlungen“ im default vier Funktionen zu ihrer Bearbeitung. 
 
 * $ / _Globale Sammlungen_: $
 * $ / _Eigene Sammlungen _: $ 
