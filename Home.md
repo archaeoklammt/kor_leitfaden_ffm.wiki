@@ -30,9 +30,9 @@ Die Gliederung in Knoten und Kanten erlaubt z. B. auch eine einfache Unterscheid
 
 Im Graphmodell von ConedaKOR sind diese Entitäten und Verknüpfungen typisiert, d. h. übergeordneten Typen zugeordnet. Dadurch können die möglichen Verknüpfungen im Graphen so gesteuert werden, dass keine unlogischen, fehlerhaften Angaben die spätere Nutzung erschweren. Dank weiterer freier Attribute können die Entitäten, mit zusätzlichen Informationen angereichert werden. Auch die Referenzierung auf kontrollierte Vokabulare, Normdaten oder Wikidata ist möglich (Video $C).
 
-Eine besondere Stärke von ConedaKOR liegt auf der Verwaltung von Bild- und Textdateien, die als eigener Entitätstyp (Medium) angelegt und verwaltet werden. Einem Objekt, einer Entität können verschiedene Medien zugeordnet werden, die alle jeweils eigene Metadaten zu ihrer Urheberschaft, Datierung und Vieles mehr aufweisen. Eine weitere spezifische Qualität von ConedaKOR ist die Unterstützung zur Verwendung von Normdaten, der Einbeziehung von Schemata wie CIDOC CRM und die Interaktion mit Wikidata.
+Eine besondere Stärke von ConedaKOR liegt auf der Verwaltung von Bild- und Textdateien, die als eigener Entitätstyp (Medium) angelegt und verwaltet werden. Einem Objekt, einer Entität können verschiedene Medien zugeordnet werden, die alle jeweils eigene Metadaten zu ihrer Urheberschaft, Datierung und Vieles mehr aufweisen. Eine weitere spezifische Qualität von ConedaKOR ist die Unterstützung zur Verwendung von Normdaten, der Einbeziehung von Schemata wie [CIDOC CRM](https://www.cidoc-crm.org/) und die Interaktion mit Wikidata.
 
-ConedaKOR ist anfänglich aus einem konkreten Anwendungsfall, der Organisation der Bilddatenbank des Kunstgeschichtlichen Instituts der Goethe Universität Frankfurt am Main, heraus entwickelt worden. Anschließend wurde die Software auch von anderen Institute der Kunstgeschichte und benachbarten Fachdisziplinen eingesetzt. ConedaKOR ist dabei aber keine Datenbanklösung für die Kunstgeschichte, sondern eine Software mit der ganz unabhängig vom Inhalt und der Fachrichtung Daten erfasst und verwaltet werden können. Besonders gut unterstützt ConedaKOR neben der Verwaltung von Medien die Verwaltung der Benutzergruppen, mit denen ein vollständiger Seminarbetrieb mit verschiedenen Dozierenden abgebildet werden kann.
+ConedaKOR ist anfänglich aus einem konkreten Anwendungsfall, der Organisation der Bilddatenbank des Kunstgeschichtlichen Instituts der Goethe Universität Frankfurt am Main, heraus entwickelt worden. Anschließend wurde die Software auch von anderen Institute der Kunstgeschichte und benachbarten Fachdisziplinen eingesetzt. ConedaKOR ist dabei aber keine Datenbanklösung ausschließlich für die Kunstgeschichte, sondern eine Software mit der ganz unabhängig vom Inhalt und der Fachrichtung Daten erfasst und verwaltet werden können. Besonders gut unterstützt ConedaKOR neben der Verwaltung von Medien die Verwaltung der Benutzergruppen, mit denen ein vollständiger Seminarbetrieb mit verschiedenen Dozierenden abgebildet werden kann.
 
 ## Erste Orientierung GUI und Grundfunktionen
 
@@ -69,7 +69,7 @@ Unter __Seitenbetreiber_ finden sich Optionen zum Branding der Installation:
 * _Text für die Nutzungsbedingungen_ legt den Inhalt der Seite fest, die über den Navigationspunkt „Nutzungsbedingungen“ erreichbar ist.
 * _Text für das Impressum_ legt den Inhalt der Seite fest, die über den Navigationspunkt „Impressum / Datenschutzerklärung“ erreichbar ist.
 
-<!-- die Feldbezeichnungen sind nicht die aktuellen, zum Beispiel: "Name" heisst im Frontend "Betreiber-Organisation" -->
+<!-- die Feldbezeichnungen sind nicht die aktuellen, zum Beispiel: „Name“ heisst im Frontend "Betreiber-Organisation" -->
 
 #### Verbindung mit dem Server
 
@@ -91,11 +91,11 @@ Unter *Anwendung* kann das Verhalten von ConedaKOR angepasst werden:
 * _Primäre Verknüpfungen_ und _Sekundäre Verknüpfungen_ bilden gemeinsam die Beschriftung von Medien in Galerie-Ansichten (etwa unter „Neue Einträge“). Die über diese Relationen Verknüpften Entitäten werden unter dem Medium angezeigt.
 * über _Titel der Willkommensseite_ und _Text der Willkommensseite_ lässt sich der Begrüßungstext der Willkommensseite ändern.
 
-<!-- "Anzahl der vorgehaltenen aktuellen Entitäten" gibt's nicht mehr  -->
+<!-- „Anzahl der vorgehaltenen aktuellen Entitäten“ gibt's nicht mehr  -->
 
 #### Hilfefunktionen anpassen
 
-Unter *Hilfe* können für einzelne Seiten von ConedaKOR individuelle Hilfetexte eingebunden werden. Diese Hilfe ist für Benutzer*innen über das ‚Fragezeichen‘ in der oberen rechten Ecke erreichbar.
+Unter *Hilfe* können für einzelne Seiten von ConedaKOR individuelle Hilfetexte eingebunden werden. Diese Hilfe ist für Benutzer\_innen über das ‚Fragezeichen‘ in der oberen rechten Ecke erreichbar.
 
 * wenn _Genereller Hilftetext (/static/help)_ befüllt wird, wird ein zusätzlicher Navigationspunkt „Hilfe“ eingeblendet, der zu einer Seite mit diesem Inhalt führt.
 * die anderen Punkte sind sind nach der jeweiligen Seite benannt.
@@ -118,9 +118,9 @@ Die Benutzerverwaltung erlaubt das Verwalten der Benutzer\_innen, die sich an di
 
 Folgende Icons führen zu Funktionen der Benutzerverwaltung
 
-* ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif): Anlegen eines neuen Benutzeraccounts
+* ![Plus](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/plus.gif): Anlegen eines neuen Benutzer\_innenaccounts
 * ![Pen](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/pen.gif): Bearbeitung eines bestehenden Accounts
-* ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif): Unwiederrufliches Löschen eines Benutzeraccounts
+* ![X](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/x.gif): Unwiederrufliches Löschen eines Benutzer\_innenaccounts
 * ![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/three_bars.gif): Zurücksetzen der Anmeldeversuche des Benutzers 
 * ![Three bars](https://raw.githubusercontent.com/coneda/kor_leitfaden_ffm/master/wiki/reset_password.gif): Generierung eines neuen Passwortes, dass der Benutzer\_in per Email zugestellt wird
 
@@ -162,8 +162,8 @@ Für jede der vier Kategorien können Funktionen über folgende Icons aufgerufen
 
 <!-- Das hieß mal Gruppe, jetzt heißt es Sammlung und ist ein Feature zur semantischen Kategorisierung der Entities -->
 
-Für eine Sammlung muss ein eindeutiger _Name_ angegeben werden. Für jede Tätigkeit können dann eine oder mehrere Benutzergruppen angegeben werden, deren Nutzer zu dieser Tätigkeit berechtigt sein sollen. So lassen sich die Berechtigungen für das
-_Anzeigen_, _Bearbeiten_, _Erstellen_ und _Löschen_ einschränken. Für das Anlegen und Bearbeiten von Verknüpfungen muss der Benutzer berechtigt sein, zumindest beide Entitäten anzuzeigen und eine von beiden zu bearbeiten. Über _Originale herunterladen_ kann das Herunterladen der hochgeladenen Medien in Original-Form erlaubt werden. Mit _Tagging_ können Benutzer*innen Entitäten verschlagworten, für die sie keine Bearbeitungsrechte haben.
+Für eine Sammlung muss ein eindeutiger _Name_ angegeben werden. Für jede Tätigkeit können dann eine oder mehrere Benutzer\_innengruppen angegeben werden, deren Nutzer zu dieser Tätigkeit berechtigt sein sollen. So lassen sich die Berechtigungen für das
+_Anzeigen_, _Bearbeiten_, _Erstellen_ und _Löschen_ einschränken. Für das Anlegen und Bearbeiten von Verknüpfungen muss der/die Benutzer\_in berechtigt sein, zumindest beide Entitäten anzuzeigen und eine von beiden zu bearbeiten. Über _Originale herunterladen_ kann das Herunterladen der hochgeladenen Medien in Original-Form erlaubt werden. Mit _Tagging_ können Benutzer\_innen Entitäten verschlagworten, für die sie keine Bearbeitungsrechte haben.
 
 <!-- dieser Absatz gilt für die (mittlerweile sogenannten) Domänen  -->
 
@@ -188,7 +188,7 @@ Nicht alle Entitätstypen müssen auch mit konkreten Entitäten belegt werden, s
 
 #### Definition und Erklärung
 
-In ConedaKOR entsprechen die Entitäten den virtuellen Erscheinungsformen der auch real voneinander zu unterscheidenden Gegenstände oder Kategorien wissenschaftlicher Arbeit (z. B. Werke, Abbildungen, Urheber_innen, Sekundärliteratur).
+In ConedaKOR entsprechen die Entitäten den virtuellen Erscheinungsformen der auch real voneinander zu unterscheidenden Gegenstände oder Kategorien wissenschaftlicher Arbeit (z. B. Werke, Abbildungen, Urheber\_innen, Sekundärliteratur).
 
 Entitäten sind die Träger von Informationen, die auf zweierlei Art und Weise angezeigt werden: 
 * I. als Eigenschaften der einzelnen Entität (hier kann man auch von Metadaten sprechen)
