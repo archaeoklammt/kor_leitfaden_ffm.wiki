@@ -1,3 +1,5 @@
+ATTENTION: FÜR DIE VEREINFACHTE ZUSAMMENARBEIT WIRD DAS DOKUMENT AKTUELL NICHT IN GITHUB VERSIONIERT
+
 # Leitfaden: Mit der Datenbanksoftware ConedaKOR Daten erfassen, verwalten und durchsuchen
 
 ## Zielgruppe des Leitfadens
